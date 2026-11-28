@@ -1,14 +1,21 @@
 {
   "code": "00991A",
   "name": "主動復華未來50",
-  "asof": "20261128",
+  "asof": "20261129",
   "data_status": "fresh",
   "source_kind": "official",
   "source_name": "投信官方持股頁",
   "source_url": "https://www.fhtrust.com.tw/ETF/etf_detail/ETF23#stockhold",
   "date_basis": "crawl_date",
-  "unchanged": false,
+  "unchanged": true,
   "history": [
+    {
+      "date": "20261129",
+      "previous_date": "20261128",
+      "status": "unchanged",
+      "comparable": false,
+      "changes": []
+    },
     {
       "date": "20261128",
       "previous_date": "20261127",
@@ -1016,16 +1023,9 @@
           "delta_lots": 10.0
         }
       ]
-    },
-    {
-      "date": "20261117",
-      "previous_date": "20261116",
-      "status": "changed",
-      "comparable": true,
-      "changes": []
     }
   ],
-  "previous_date": "20261127",
+  "previous_date": "20261128",
   "official_url": "https://www.fhtrust.com.tw/ETF/etf_detail/ETF23#stockhold",
   "holdings": [
     {
@@ -1479,131 +1479,10 @@
       "quantity_unit": null
     }
   ],
-  "changes": [
-    {
-      "code": "2618",
-      "name": "長榮航空",
-      "shares": 3000000,
-      "weight": "0.213%",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null,
-      "previous_shares": 0,
-      "delta_shares": 3000000,
-      "delta_lots": 3000.0
-    },
-    {
-      "code": "1477",
-      "name": "聚陽實業",
-      "shares": 500000,
-      "weight": "0.184%",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null,
-      "previous_shares": 0,
-      "delta_shares": 500000,
-      "delta_lots": 500.0
-    },
-    {
-      "code": "3026",
-      "name": "禾伸堂企",
-      "shares": 2200000,
-      "weight": "1.216%",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null,
-      "previous_shares": 2700000,
-      "delta_shares": -500000,
-      "delta_lots": -500.0
-    },
-    {
-      "code": "2327",
-      "name": "國巨股份",
-      "shares": 0,
-      "weight": "0.150%",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null,
-      "previous_shares": 300000,
-      "delta_shares": -300000,
-      "delta_lots": -300.0
-    },
-    {
-      "code": "2404",
-      "name": "漢唐集成",
-      "shares": 150000,
-      "weight": "0.218%",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null,
-      "previous_shares": 0,
-      "delta_shares": 150000,
-      "delta_lots": 150.0
-    },
-    {
-      "code": "3665",
-      "name": "貿聯-KY",
-      "shares": 810000,
-      "weight": "2.130%",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null,
-      "previous_shares": 676000,
-      "delta_shares": 134000,
-      "delta_lots": 134.0
-    },
-    {
-      "code": "2368",
-      "name": "金像電子",
-      "shares": 1450000,
-      "weight": "2.108%",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null,
-      "previous_shares": 1350000,
-      "delta_shares": 100000,
-      "delta_lots": 100.0
-    },
-    {
-      "code": "7769",
-      "name": "鴻勁精密",
-      "shares": 0,
-      "weight": "0.185%",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null,
-      "previous_shares": 40000,
-      "delta_shares": -40000,
-      "delta_lots": -40.0
-    },
-    {
-      "code": "3443",
-      "name": "創意電子",
-      "shares": 0,
-      "weight": "0.238%",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null,
-      "previous_shares": 30000,
-      "delta_shares": -30000,
-      "delta_lots": -30.0
-    },
-    {
-      "code": "5274",
-      "name": "信驊科技",
-      "shares": 155500,
-      "weight": "2.337%",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null,
-      "previous_shares": 140500,
-      "delta_shares": 15000,
-      "delta_lots": 15.0
-    }
-  ],
-  "comparable": true,
-  "added_shares": 3899000,
-  "reduced_shares": 870000,
+  "changes": [],
+  "comparable": false,
+  "added_shares": null,
+  "reduced_shares": null,
   "comparison_note": "持股快照差異不是實際成交紀錄，可能包含申贖、分割或資料修正；海外持股不換算台股張數。",
   "profit_note": "基金及成分股實際買進成本未提供，無法由持股快照計算基金目前獲利。可另外輸入個人持倉成本試算。"
 }

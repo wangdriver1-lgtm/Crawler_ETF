@@ -1,14 +1,21 @@
 {
   "code": "00993A",
   "name": "主動安聯台灣",
-  "asof": "20261128",
+  "asof": "20261129",
   "data_status": "fresh",
   "source_kind": "official",
   "source_name": "投信官方持股頁",
   "source_url": "https://etf.allianzgi.com.tw/etf-info/E0002?tab=4",
   "date_basis": "crawl_date",
-  "unchanged": false,
+  "unchanged": true,
   "history": [
+    {
+      "date": "20261129",
+      "previous_date": "20261128",
+      "status": "unchanged",
+      "comparable": false,
+      "changes": []
+    },
     {
       "date": "20261128",
       "previous_date": "20261127",
@@ -1129,16 +1136,9 @@
           "delta_lots": 1.0
         }
       ]
-    },
-    {
-      "date": "20261117",
-      "previous_date": "20261116",
-      "status": "changed",
-      "comparable": true,
-      "changes": []
     }
   ],
-  "previous_date": "20261127",
+  "previous_date": "20261128",
   "official_url": "https://etf.allianzgi.com.tw/etf-info/E0002?tab=4",
   "holdings": [
     {
@@ -1593,9 +1593,9 @@
     }
   ],
   "changes": [],
-  "comparable": true,
-  "added_shares": 0,
-  "reduced_shares": 0,
+  "comparable": false,
+  "added_shares": null,
+  "reduced_shares": null,
   "comparison_note": "持股快照差異不是實際成交紀錄，可能包含申贖、分割或資料修正；海外持股不換算台股張數。",
   "profit_note": "基金及成分股實際買進成本未提供，無法由持股快照計算基金目前獲利。可另外輸入個人持倉成本試算。"
 }

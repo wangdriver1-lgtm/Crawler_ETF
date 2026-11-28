@@ -1,14 +1,21 @@
 {
   "code": "00985A",
   "name": "主動野村台灣50",
-  "asof": "20261128",
+  "asof": "20261129",
   "data_status": "fresh",
   "source_kind": "official",
   "source_name": "投信官方持股頁",
   "source_url": "https://www.nomurafunds.com.tw/ETFWEB/product-description?fundNo=00985A&tab=Shareholding",
   "date_basis": "crawl_date",
-  "unchanged": false,
+  "unchanged": true,
   "history": [
+    {
+      "date": "20261129",
+      "previous_date": "20261128",
+      "status": "unchanged",
+      "comparable": false,
+      "changes": []
+    },
     {
       "date": "20261128",
       "previous_date": "20261127",
@@ -1015,16 +1022,9 @@
       "status": "source_changed",
       "comparable": false,
       "changes": []
-    },
-    {
-      "date": "20261113",
-      "previous_date": "20261112",
-      "status": "source_changed",
-      "comparable": false,
-      "changes": []
     }
   ],
-  "previous_date": "20261127",
+  "previous_date": "20261128",
   "official_url": "https://www.nomurafunds.com.tw/ETFWEB/product-description?fundNo=00985A&tab=Shareholding",
   "holdings": [
     {
@@ -1478,83 +1478,10 @@
       "quantity_unit": null
     }
   ],
-  "changes": [
-    {
-      "code": "2344",
-      "name": "華邦電子",
-      "shares": 6701000,
-      "weight": "",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null,
-      "previous_shares": 3766000,
-      "delta_shares": 2935000,
-      "delta_lots": 2935.0
-    },
-    {
-      "code": "3036",
-      "name": "文曄科技",
-      "shares": 4791000,
-      "weight": "",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null,
-      "previous_shares": 3696000,
-      "delta_shares": 1095000,
-      "delta_lots": 1095.0
-    },
-    {
-      "code": "2408",
-      "name": "南亞科技",
-      "shares": 3530000,
-      "weight": "",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null,
-      "previous_shares": 2440000,
-      "delta_shares": 1090000,
-      "delta_lots": 1090.0
-    },
-    {
-      "code": "6285",
-      "name": "啟碁科技",
-      "shares": 2334000,
-      "weight": "",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null,
-      "previous_shares": 1790000,
-      "delta_shares": 544000,
-      "delta_lots": 544.0
-    },
-    {
-      "code": "3711",
-      "name": "日月光投資控股",
-      "shares": 1210000,
-      "weight": "",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null,
-      "previous_shares": 704000,
-      "delta_shares": 506000,
-      "delta_lots": 506.0
-    },
-    {
-      "code": "3653",
-      "name": "健策精密工業",
-      "shares": 124000,
-      "weight": "",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null,
-      "previous_shares": 287000,
-      "delta_shares": -163000,
-      "delta_lots": -163.0
-    }
-  ],
-  "comparable": true,
-  "added_shares": 6170000,
-  "reduced_shares": 163000,
+  "changes": [],
+  "comparable": false,
+  "added_shares": null,
+  "reduced_shares": null,
   "comparison_note": "持股快照差異不是實際成交紀錄，可能包含申贖、分割或資料修正；海外持股不換算台股張數。",
   "profit_note": "基金及成分股實際買進成本未提供，無法由持股快照計算基金目前獲利。可另外輸入個人持倉成本試算。"
 }
