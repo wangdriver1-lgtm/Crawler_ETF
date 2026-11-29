@@ -1,7 +1,7 @@
 {
   "code": "00999A",
   "name": "主動野村臺灣高息",
-  "asof": "20261129",
+  "asof": "20261130",
   "data_status": "fresh",
   "source_kind": "official",
   "source_name": "投信官方持股頁",
@@ -9,6 +9,13 @@
   "date_basis": "crawl_date",
   "unchanged": true,
   "history": [
+    {
+      "date": "20261130",
+      "previous_date": "20261129",
+      "status": "unchanged",
+      "comparable": false,
+      "changes": []
+    },
     {
       "date": "20261129",
       "previous_date": "20261128",
@@ -337,29 +344,9 @@
       "status": "unchanged",
       "comparable": false,
       "changes": []
-    },
-    {
-      "date": "20261117",
-      "previous_date": "20261116",
-      "status": "changed",
-      "comparable": true,
-      "changes": [
-        {
-          "code": "TX",
-          "name": "台灣證交所加權股價指數",
-          "shares": 30,
-          "weight": "",
-          "lot_size": null,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 45,
-          "delta_shares": -15,
-          "delta_lots": null
-        }
-      ]
     }
   ],
-  "previous_date": "20261128",
+  "previous_date": "20261129",
   "official_url": "https://www.nomurafunds.com.tw/ETFWEB/product-description?fundNo=00999A&tab=Shareholding",
   "holdings": [
     {

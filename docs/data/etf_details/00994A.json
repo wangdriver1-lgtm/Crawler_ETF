@@ -1,7 +1,7 @@
 {
   "code": "00994A",
   "name": "主動第一金台股優",
-  "asof": "20261129",
+  "asof": "20261130",
   "data_status": "fresh",
   "source_kind": "official",
   "source_name": "投信官方持股頁",
@@ -9,6 +9,13 @@
   "date_basis": "crawl_date",
   "unchanged": true,
   "history": [
+    {
+      "date": "20261130",
+      "previous_date": "20261129",
+      "status": "unchanged",
+      "comparable": false,
+      "changes": []
+    },
     {
       "date": "20261129",
       "previous_date": "20261128",
@@ -485,65 +492,9 @@
           "delta_lots": 4.0
         }
       ]
-    },
-    {
-      "date": "20261118",
-      "previous_date": "20261117",
-      "status": "changed",
-      "comparable": true,
-      "changes": [
-        {
-          "code": "2891",
-          "name": "中信金",
-          "shares": 302000,
-          "weight": "0.83",
-          "lot_size": 1000,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 202000,
-          "delta_shares": 100000,
-          "delta_lots": 100.0
-        },
-        {
-          "code": "3711",
-          "name": "日月光投控",
-          "shares": 107002,
-          "weight": "1.98",
-          "lot_size": 1000,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 137002,
-          "delta_shares": -30000,
-          "delta_lots": -30.0
-        },
-        {
-          "code": "8021",
-          "name": "尖點",
-          "shares": 0,
-          "weight": "0.31",
-          "lot_size": 1000,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 27000,
-          "delta_shares": -27000,
-          "delta_lots": -27.0
-        },
-        {
-          "code": "2059",
-          "name": "川湖",
-          "shares": 7001,
-          "weight": "1.64",
-          "lot_size": 1000,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 13001,
-          "delta_shares": -6000,
-          "delta_lots": -6.0
-        }
-      ]
     }
   ],
-  "previous_date": "20261128",
+  "previous_date": "20261129",
   "official_url": "https://www.fsitc.com.tw/FundDetail.aspx?ID=182#TabLinkdivEditTab3",
   "holdings": [
     {

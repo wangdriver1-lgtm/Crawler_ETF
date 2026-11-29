@@ -1,7 +1,7 @@
 {
   "code": "00986A",
   "name": "主動台新龍頭成長",
-  "asof": "20261129",
+  "asof": "20261130",
   "data_status": "fresh",
   "source_kind": "official",
   "source_name": "投信官方持股頁",
@@ -9,6 +9,13 @@
   "date_basis": "crawl_date",
   "unchanged": true,
   "history": [
+    {
+      "date": "20261130",
+      "previous_date": "20261129",
+      "status": "unchanged",
+      "comparable": false,
+      "changes": []
+    },
     {
       "date": "20261129",
       "previous_date": "20261128",
@@ -181,53 +188,9 @@
       "status": "changed",
       "comparable": true,
       "changes": []
-    },
-    {
-      "date": "20261118",
-      "previous_date": "20261116",
-      "status": "changed",
-      "comparable": true,
-      "changes": [
-        {
-          "code": "NVDA US",
-          "name": "輝達",
-          "shares": 2000,
-          "weight": "2.2489%",
-          "lot_size": null,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 5000,
-          "delta_shares": -3000,
-          "delta_lots": null
-        },
-        {
-          "code": "MSFT US",
-          "name": "Microsoft Corp",
-          "shares": 1400,
-          "weight": "5.2224%",
-          "lot_size": null,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 1200,
-          "delta_shares": 200,
-          "delta_lots": null
-        },
-        {
-          "code": "GEV US",
-          "name": "奇異維諾瓦公司",
-          "shares": 400,
-          "weight": "2.1995%",
-          "lot_size": null,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 500,
-          "delta_shares": -100,
-          "delta_lots": null
-        }
-      ]
     }
   ],
-  "previous_date": "20261128",
+  "previous_date": "20261129",
   "official_url": "https://www.tsit.com.tw/ETF/Home/ETFSeriesDetail/00986A",
   "holdings": [
     {
