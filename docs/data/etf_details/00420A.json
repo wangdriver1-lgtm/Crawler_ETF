@@ -7,14 +7,51 @@
   "source_name": "投信官方持股頁",
   "source_url": "https://www.nomurafunds.com.tw/ETFWEB/product-description?fundNo=00420A&tab=Shareholding",
   "date_basis": "crawl_date",
-  "unchanged": true,
+  "unchanged": false,
   "history": [
     {
       "date": "20261130",
       "previous_date": "20261129",
-      "status": "unchanged",
-      "comparable": false,
-      "changes": []
+      "status": "changed",
+      "comparable": true,
+      "changes": [
+        {
+          "code": "8035 JP",
+          "name": "東京威力科創",
+          "shares": 14200,
+          "weight": "",
+          "lot_size": null,
+          "reported_quantity": null,
+          "quantity_unit": null,
+          "previous_shares": 18200,
+          "delta_shares": -4000,
+          "delta_lots": null
+        },
+        {
+          "code": "005930 KS",
+          "name": "三星電子",
+          "shares": 5319,
+          "weight": "",
+          "lot_size": null,
+          "reported_quantity": null,
+          "quantity_unit": null,
+          "previous_shares": 6397,
+          "delta_shares": -1078,
+          "delta_lots": null
+        },
+        {
+          "code": "000660 KS",
+          "name": "愛思開海力士公司",
+          "shares": 918,
+          "weight": "",
+          "lot_size": null,
+          "reported_quantity": null,
+          "quantity_unit": null,
+          "previous_shares": 1117,
+          "delta_shares": -199,
+          "delta_lots": null
+        }
+      ]
     },
     {
       "date": "20261129",
@@ -841,15 +878,6 @@
       "quantity_unit": null
     },
     {
-      "code": "3037",
-      "name": "欣興電子",
-      "shares": 63000,
-      "weight": "",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null
-    },
-    {
       "code": "009150 KS",
       "name": "三星電機",
       "shares": 2042,
@@ -859,54 +887,18 @@
       "quantity_unit": null
     },
     {
+      "code": "3037",
+      "name": "欣興電子",
+      "shares": 63000,
+      "weight": "",
+      "lot_size": 1000,
+      "reported_quantity": null,
+      "quantity_unit": null
+    },
+    {
       "code": "2454",
       "name": "聯發科技",
       "shares": 9000,
-      "weight": "",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null
-    },
-    {
-      "code": "8035 JP",
-      "name": "東京威力科創",
-      "shares": 18200,
-      "weight": "",
-      "lot_size": null,
-      "reported_quantity": null,
-      "quantity_unit": null
-    },
-    {
-      "code": "3081",
-      "name": "聯亞光電工業",
-      "shares": 19000,
-      "weight": "",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null
-    },
-    {
-      "code": "000660 KS",
-      "name": "愛思開海力士公司",
-      "shares": 1117,
-      "weight": "",
-      "lot_size": null,
-      "reported_quantity": null,
-      "quantity_unit": null
-    },
-    {
-      "code": "005930 KS",
-      "name": "三星電子",
-      "shares": 6397,
-      "weight": "",
-      "lot_size": null,
-      "reported_quantity": null,
-      "quantity_unit": null
-    },
-    {
-      "code": "2383",
-      "name": "台光電子材料",
-      "shares": 7000,
       "weight": "",
       "lot_size": 1000,
       "reported_quantity": null,
@@ -922,9 +914,63 @@
       "quantity_unit": null
     },
     {
+      "code": "3081",
+      "name": "聯亞光電工業",
+      "shares": 19000,
+      "weight": "",
+      "lot_size": 1000,
+      "reported_quantity": null,
+      "quantity_unit": null
+    },
+    {
+      "code": "2383",
+      "name": "台光電子材料",
+      "shares": 7000,
+      "weight": "",
+      "lot_size": 1000,
+      "reported_quantity": null,
+      "quantity_unit": null
+    },
+    {
+      "code": "000660 KS",
+      "name": "愛思開海力士公司",
+      "shares": 918,
+      "weight": "",
+      "lot_size": null,
+      "reported_quantity": null,
+      "quantity_unit": null
+    },
+    {
+      "code": "8035 JP",
+      "name": "東京威力科創",
+      "shares": 14200,
+      "weight": "",
+      "lot_size": null,
+      "reported_quantity": null,
+      "quantity_unit": null
+    },
+    {
+      "code": "005930 KS",
+      "name": "三星電子",
+      "shares": 5319,
+      "weight": "",
+      "lot_size": null,
+      "reported_quantity": null,
+      "quantity_unit": null
+    },
+    {
       "code": "6861 JP",
       "name": "Keyence Corp",
       "shares": 6600,
+      "weight": "",
+      "lot_size": null,
+      "reported_quantity": null,
+      "quantity_unit": null
+    },
+    {
+      "code": "4004 JP",
+      "name": "Resonac",
+      "shares": 7600,
       "weight": "",
       "lot_size": null,
       "reported_quantity": null,
@@ -936,15 +982,6 @@
       "shares": 38000,
       "weight": "",
       "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null
-    },
-    {
-      "code": "4004 JP",
-      "name": "Resonac",
-      "shares": 7600,
-      "weight": "",
-      "lot_size": null,
       "reported_quantity": null,
       "quantity_unit": null
     },
@@ -967,15 +1004,6 @@
       "quantity_unit": null
     },
     {
-      "code": "3443",
-      "name": "創意電子",
-      "shares": 3000,
-      "weight": "",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null
-    },
-    {
       "code": "5801 JP",
       "name": "古河電氣工業",
       "shares": 40700,
@@ -985,9 +1013,9 @@
       "quantity_unit": null
     },
     {
-      "code": "2368",
-      "name": "金像電子（股）公司",
-      "shares": 13000,
+      "code": "3443",
+      "name": "創意電子",
+      "shares": 3000,
       "weight": "",
       "lot_size": 1000,
       "reported_quantity": null,
@@ -1003,15 +1031,6 @@
       "quantity_unit": null
     },
     {
-      "code": "2455",
-      "name": "全新光電科技",
-      "shares": 41000,
-      "weight": "",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null
-    },
-    {
       "code": "095340 KS",
       "name": "ISC",
       "shares": 4160,
@@ -1021,18 +1040,18 @@
       "quantity_unit": null
     },
     {
-      "code": "4958",
-      "name": "臻鼎科技控股",
-      "shares": 27000,
+      "code": "2368",
+      "name": "金像電子（股）公司",
+      "shares": 13000,
       "weight": "",
       "lot_size": 1000,
       "reported_quantity": null,
       "quantity_unit": null
     },
     {
-      "code": "5274",
-      "name": "信驊科技",
-      "shares": 1000,
+      "code": "2455",
+      "name": "全新光電科技",
+      "shares": 41000,
       "weight": "",
       "lot_size": 1000,
       "reported_quantity": null,
@@ -1048,6 +1067,24 @@
       "quantity_unit": null
     },
     {
+      "code": "5274",
+      "name": "信驊科技",
+      "shares": 1000,
+      "weight": "",
+      "lot_size": 1000,
+      "reported_quantity": null,
+      "quantity_unit": null
+    },
+    {
+      "code": "4958",
+      "name": "臻鼎科技控股",
+      "shares": 27000,
+      "weight": "",
+      "lot_size": 1000,
+      "reported_quantity": null,
+      "quantity_unit": null
+    },
+    {
       "code": "2059",
       "name": "川湖科技",
       "shares": 1000,
@@ -1057,10 +1094,47 @@
       "quantity_unit": null
     }
   ],
-  "changes": [],
-  "comparable": false,
-  "added_shares": null,
-  "reduced_shares": null,
+  "changes": [
+    {
+      "code": "8035 JP",
+      "name": "東京威力科創",
+      "shares": 14200,
+      "weight": "",
+      "lot_size": null,
+      "reported_quantity": null,
+      "quantity_unit": null,
+      "previous_shares": 18200,
+      "delta_shares": -4000,
+      "delta_lots": null
+    },
+    {
+      "code": "005930 KS",
+      "name": "三星電子",
+      "shares": 5319,
+      "weight": "",
+      "lot_size": null,
+      "reported_quantity": null,
+      "quantity_unit": null,
+      "previous_shares": 6397,
+      "delta_shares": -1078,
+      "delta_lots": null
+    },
+    {
+      "code": "000660 KS",
+      "name": "愛思開海力士公司",
+      "shares": 918,
+      "weight": "",
+      "lot_size": null,
+      "reported_quantity": null,
+      "quantity_unit": null,
+      "previous_shares": 1117,
+      "delta_shares": -199,
+      "delta_lots": null
+    }
+  ],
+  "comparable": true,
+  "added_shares": 0,
+  "reduced_shares": 5277,
   "comparison_note": "持股快照差異不是實際成交紀錄，可能包含申贖、分割或資料修正；海外持股不換算台股張數。",
   "profit_note": "基金及成分股實際買進成本未提供，無法由持股快照計算基金目前獲利。可另外輸入個人持倉成本試算。"
 }

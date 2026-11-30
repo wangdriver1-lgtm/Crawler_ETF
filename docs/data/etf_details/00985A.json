@@ -7,14 +7,75 @@
   "source_name": "投信官方持股頁",
   "source_url": "https://www.nomurafunds.com.tw/ETFWEB/product-description?fundNo=00985A&tab=Shareholding",
   "date_basis": "crawl_date",
-  "unchanged": true,
+  "unchanged": false,
   "history": [
     {
       "date": "20261130",
       "previous_date": "20261129",
-      "status": "unchanged",
-      "comparable": false,
-      "changes": []
+      "status": "changed",
+      "comparable": true,
+      "changes": [
+        {
+          "code": "1101",
+          "name": "臺灣水泥",
+          "shares": 5197000,
+          "weight": "",
+          "lot_size": 1000,
+          "reported_quantity": null,
+          "quantity_unit": null,
+          "previous_shares": 176000,
+          "delta_shares": 5021000,
+          "delta_lots": 5021.0
+        },
+        {
+          "code": "2344",
+          "name": "華邦電子",
+          "shares": 4270000,
+          "weight": "",
+          "lot_size": 1000,
+          "reported_quantity": null,
+          "quantity_unit": null,
+          "previous_shares": 6701000,
+          "delta_shares": -2431000,
+          "delta_lots": -2431.0
+        },
+        {
+          "code": "2408",
+          "name": "南亞科技",
+          "shares": 1953000,
+          "weight": "",
+          "lot_size": 1000,
+          "reported_quantity": null,
+          "quantity_unit": null,
+          "previous_shares": 3530000,
+          "delta_shares": -1577000,
+          "delta_lots": -1577.0
+        },
+        {
+          "code": "3711",
+          "name": "日月光投資控股",
+          "shares": 1659000,
+          "weight": "",
+          "lot_size": 1000,
+          "reported_quantity": null,
+          "quantity_unit": null,
+          "previous_shares": 1210000,
+          "delta_shares": 449000,
+          "delta_lots": 449.0
+        },
+        {
+          "code": "6442",
+          "name": "光紅建聖",
+          "shares": 781000,
+          "weight": "",
+          "lot_size": 1000,
+          "reported_quantity": null,
+          "quantity_unit": null,
+          "previous_shares": 478000,
+          "delta_shares": 303000,
+          "delta_lots": 303.0
+        }
+      ]
     },
     {
       "date": "20261129",
@@ -1037,15 +1098,6 @@
       "quantity_unit": null
     },
     {
-      "code": "2408",
-      "name": "南亞科技",
-      "shares": 3530000,
-      "weight": "",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null
-    },
-    {
       "code": "2308",
       "name": "台達電子工業",
       "shares": 926000,
@@ -1073,6 +1125,15 @@
       "quantity_unit": null
     },
     {
+      "code": "3711",
+      "name": "日月光投資控股",
+      "shares": 1659000,
+      "weight": "",
+      "lot_size": 1000,
+      "reported_quantity": null,
+      "quantity_unit": null
+    },
+    {
       "code": "3036",
       "name": "文曄科技",
       "shares": 4791000,
@@ -1091,9 +1152,9 @@
       "quantity_unit": null
     },
     {
-      "code": "2059",
-      "name": "川湖科技",
-      "shares": 103000,
+      "code": "6442",
+      "name": "光紅建聖",
+      "shares": 781000,
       "weight": "",
       "lot_size": 1000,
       "reported_quantity": null,
@@ -1109,18 +1170,9 @@
       "quantity_unit": null
     },
     {
-      "code": "2376",
-      "name": "技嘉科技",
-      "shares": 2621000,
-      "weight": "",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null
-    },
-    {
-      "code": "2344",
-      "name": "華邦電子",
-      "shares": 6701000,
+      "code": "2059",
+      "name": "川湖科技",
+      "shares": 103000,
       "weight": "",
       "lot_size": 1000,
       "reported_quantity": null,
@@ -1130,6 +1182,15 @@
       "code": "2345",
       "name": "智邦科技",
       "shares": 441000,
+      "weight": "",
+      "lot_size": 1000,
+      "reported_quantity": null,
+      "quantity_unit": null
+    },
+    {
+      "code": "2376",
+      "name": "技嘉科技",
+      "shares": 2621000,
       "weight": "",
       "lot_size": 1000,
       "reported_quantity": null,
@@ -1154,27 +1215,9 @@
       "quantity_unit": null
     },
     {
-      "code": "3711",
-      "name": "日月光投資控股",
-      "shares": 1210000,
-      "weight": "",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null
-    },
-    {
-      "code": "3653",
-      "name": "健策精密工業",
-      "shares": 124000,
-      "weight": "",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null
-    },
-    {
-      "code": "2454",
-      "name": "聯發科技",
-      "shares": 163000,
+      "code": "2408",
+      "name": "南亞科技",
+      "shares": 1953000,
       "weight": "",
       "lot_size": 1000,
       "reported_quantity": null,
@@ -1190,9 +1233,27 @@
       "quantity_unit": null
     },
     {
+      "code": "2454",
+      "name": "聯發科技",
+      "shares": 163000,
+      "weight": "",
+      "lot_size": 1000,
+      "reported_quantity": null,
+      "quantity_unit": null
+    },
+    {
       "code": "3081",
       "name": "聯亞光電工業",
       "shares": 423000,
+      "weight": "",
+      "lot_size": 1000,
+      "reported_quantity": null,
+      "quantity_unit": null
+    },
+    {
+      "code": "3653",
+      "name": "健策精密工業",
+      "shares": 124000,
       "weight": "",
       "lot_size": 1000,
       "reported_quantity": null,
@@ -1235,15 +1296,6 @@
       "quantity_unit": null
     },
     {
-      "code": "6442",
-      "name": "光紅建聖",
-      "shares": 478000,
-      "weight": "",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null
-    },
-    {
       "code": "3665",
       "name": "貿聯控股（BizLink Holding In",
       "shares": 267000,
@@ -1253,9 +1305,9 @@
       "quantity_unit": null
     },
     {
-      "code": "1605",
-      "name": "華新麗華",
-      "shares": 15455000,
+      "code": "2344",
+      "name": "華邦電子",
+      "shares": 4270000,
       "weight": "",
       "lot_size": 1000,
       "reported_quantity": null,
@@ -1274,6 +1326,15 @@
       "code": "6488",
       "name": "環球晶圓",
       "shares": 844000,
+      "weight": "",
+      "lot_size": 1000,
+      "reported_quantity": null,
+      "quantity_unit": null
+    },
+    {
+      "code": "1605",
+      "name": "華新麗華",
+      "shares": 15455000,
       "weight": "",
       "lot_size": 1000,
       "reported_quantity": null,
@@ -1325,15 +1386,6 @@
       "quantity_unit": null
     },
     {
-      "code": "6446",
-      "name": "藥華醫藥",
-      "shares": 206000,
-      "weight": "",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null
-    },
-    {
       "code": "7750",
       "name": "新代科技",
       "shares": 199000,
@@ -1343,9 +1395,27 @@
       "quantity_unit": null
     },
     {
+      "code": "6446",
+      "name": "藥華醫藥",
+      "shares": 206000,
+      "weight": "",
+      "lot_size": 1000,
+      "reported_quantity": null,
+      "quantity_unit": null
+    },
+    {
       "code": "3189",
       "name": "景碩科技",
       "shares": 361000,
+      "weight": "",
+      "lot_size": 1000,
+      "reported_quantity": null,
+      "quantity_unit": null
+    },
+    {
+      "code": "1101",
+      "name": "臺灣水泥",
+      "shares": 5197000,
       "weight": "",
       "lot_size": 1000,
       "reported_quantity": null,
@@ -1397,15 +1467,6 @@
       "quantity_unit": null
     },
     {
-      "code": "2412",
-      "name": "中華電信",
-      "shares": 253000,
-      "weight": "",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null
-    },
-    {
       "code": "4904",
       "name": "遠傳電信",
       "shares": 421000,
@@ -1415,9 +1476,9 @@
       "quantity_unit": null
     },
     {
-      "code": "1301",
-      "name": "台灣塑膠工業",
-      "shares": 403000,
+      "code": "2412",
+      "name": "中華電信",
+      "shares": 253000,
       "weight": "",
       "lot_size": 1000,
       "reported_quantity": null,
@@ -1427,6 +1488,15 @@
       "code": "2377",
       "name": "微星科技",
       "shares": 186000,
+      "weight": "",
+      "lot_size": 1000,
+      "reported_quantity": null,
+      "quantity_unit": null
+    },
+    {
+      "code": "1301",
+      "name": "台灣塑膠工業",
+      "shares": 403000,
       "weight": "",
       "lot_size": 1000,
       "reported_quantity": null,
@@ -1467,21 +1537,73 @@
       "lot_size": 1000,
       "reported_quantity": null,
       "quantity_unit": null
-    },
+    }
+  ],
+  "changes": [
     {
       "code": "1101",
       "name": "臺灣水泥",
-      "shares": 176000,
+      "shares": 5197000,
       "weight": "",
       "lot_size": 1000,
       "reported_quantity": null,
-      "quantity_unit": null
+      "quantity_unit": null,
+      "previous_shares": 176000,
+      "delta_shares": 5021000,
+      "delta_lots": 5021.0
+    },
+    {
+      "code": "2344",
+      "name": "華邦電子",
+      "shares": 4270000,
+      "weight": "",
+      "lot_size": 1000,
+      "reported_quantity": null,
+      "quantity_unit": null,
+      "previous_shares": 6701000,
+      "delta_shares": -2431000,
+      "delta_lots": -2431.0
+    },
+    {
+      "code": "2408",
+      "name": "南亞科技",
+      "shares": 1953000,
+      "weight": "",
+      "lot_size": 1000,
+      "reported_quantity": null,
+      "quantity_unit": null,
+      "previous_shares": 3530000,
+      "delta_shares": -1577000,
+      "delta_lots": -1577.0
+    },
+    {
+      "code": "3711",
+      "name": "日月光投資控股",
+      "shares": 1659000,
+      "weight": "",
+      "lot_size": 1000,
+      "reported_quantity": null,
+      "quantity_unit": null,
+      "previous_shares": 1210000,
+      "delta_shares": 449000,
+      "delta_lots": 449.0
+    },
+    {
+      "code": "6442",
+      "name": "光紅建聖",
+      "shares": 781000,
+      "weight": "",
+      "lot_size": 1000,
+      "reported_quantity": null,
+      "quantity_unit": null,
+      "previous_shares": 478000,
+      "delta_shares": 303000,
+      "delta_lots": 303.0
     }
   ],
-  "changes": [],
-  "comparable": false,
-  "added_shares": null,
-  "reduced_shares": null,
+  "comparable": true,
+  "added_shares": 5773000,
+  "reduced_shares": 4008000,
   "comparison_note": "持股快照差異不是實際成交紀錄，可能包含申贖、分割或資料修正；海外持股不換算台股張數。",
   "profit_note": "基金及成分股實際買進成本未提供，無法由持股快照計算基金目前獲利。可另外輸入個人持倉成本試算。"
 }
