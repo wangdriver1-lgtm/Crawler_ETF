@@ -1,14 +1,21 @@
 {
   "code": "00401A",
   "name": "主動摩根台灣鑫收",
-  "asof": "20261130",
+  "asof": "20261201",
   "data_status": "fresh",
   "source_kind": "official",
   "source_name": "投信官方持股頁",
   "source_url": "https://am.jpmorgan.com/tw/zh/asset-management/twetf/products/jpmorgan-taiwan-taiwan-equity-high-income-active-etf-tw00000401a1#/portfolio",
   "date_basis": "crawl_date",
-  "unchanged": false,
+  "unchanged": true,
   "history": [
+    {
+      "date": "20261201",
+      "previous_date": "20261130",
+      "status": "unchanged",
+      "comparable": false,
+      "changes": []
+    },
     {
       "date": "20261130",
       "previous_date": "20261129",
@@ -844,41 +851,9 @@
           "delta_lots": 3.3
         }
       ]
-    },
-    {
-      "date": "20261119",
-      "previous_date": "20261118",
-      "status": "changed",
-      "comparable": true,
-      "changes": [
-        {
-          "code": "1477",
-          "name": "聚陽實業",
-          "shares": 319600,
-          "weight": "1.8218%",
-          "lot_size": 1000,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 256000,
-          "delta_shares": 63600,
-          "delta_lots": 63.6
-        },
-        {
-          "code": "3653",
-          "name": "健策精密工業",
-          "shares": 9300,
-          "weight": "1.0816%",
-          "lot_size": 1000,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 6000,
-          "delta_shares": 3300,
-          "delta_lots": 3.3
-        }
-      ]
     }
   ],
-  "previous_date": "20261129",
+  "previous_date": "20261130",
   "official_url": "https://am.jpmorgan.com/tw/zh/asset-management/twetf/products/jpmorgan-taiwan-taiwan-equity-high-income-active-etf-tw00000401a1#/portfolio",
   "holdings": [
     {
@@ -1377,83 +1352,10 @@
       "quantity_unit": null
     }
   ],
-  "changes": [
-    {
-      "code": "5347",
-      "name": "世界先進積體電路",
-      "shares": 637000,
-      "weight": "1.8982%",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null,
-      "previous_shares": 318000,
-      "delta_shares": 319000,
-      "delta_lots": 319.0
-    },
-    {
-      "code": "6531",
-      "name": "愛普",
-      "shares": 0,
-      "weight": "0.8613%",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null,
-      "previous_shares": 69000,
-      "delta_shares": -69000,
-      "delta_lots": -69.0
-    },
-    {
-      "code": "2455",
-      "name": "全新光電科技",
-      "shares": 108000,
-      "weight": "0.7902%",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null,
-      "previous_shares": 175000,
-      "delta_shares": -67000,
-      "delta_lots": -67.0
-    },
-    {
-      "code": "6669",
-      "name": "緯穎",
-      "shares": 59600,
-      "weight": "2.398%",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null,
-      "previous_shares": 36600,
-      "delta_shares": 23000,
-      "delta_lots": 23.0
-    },
-    {
-      "code": "7856",
-      "name": "漢測",
-      "shares": 0,
-      "weight": "0.4305%",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null,
-      "previous_shares": 11700,
-      "delta_shares": -11700,
-      "delta_lots": -11.7
-    },
-    {
-      "code": "6223",
-      "name": "旺矽科技",
-      "shares": 16800,
-      "weight": "1.6831%",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null,
-      "previous_shares": 21800,
-      "delta_shares": -5000,
-      "delta_lots": -5.0
-    }
-  ],
-  "comparable": true,
-  "added_shares": 342000,
-  "reduced_shares": 152700,
+  "changes": [],
+  "comparable": false,
+  "added_shares": null,
+  "reduced_shares": null,
   "comparison_note": "持股快照差異不是實際成交紀錄，可能包含申贖、分割或資料修正；海外持股不換算台股張數。",
   "profit_note": "基金及成分股實際買進成本未提供，無法由持股快照計算基金目前獲利。可另外輸入個人持倉成本試算。"
 }

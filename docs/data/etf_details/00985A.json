@@ -1,14 +1,21 @@
 {
   "code": "00985A",
   "name": "主動野村台灣50",
-  "asof": "20261130",
+  "asof": "20261201",
   "data_status": "fresh",
   "source_kind": "official",
   "source_name": "投信官方持股頁",
   "source_url": "https://www.nomurafunds.com.tw/ETFWEB/product-description?fundNo=00985A&tab=Shareholding",
   "date_basis": "crawl_date",
-  "unchanged": false,
+  "unchanged": true,
   "history": [
+    {
+      "date": "20261201",
+      "previous_date": "20261130",
+      "status": "unchanged",
+      "comparable": false,
+      "changes": []
+    },
     {
       "date": "20261130",
       "previous_date": "20261129",
@@ -979,113 +986,9 @@
           "delta_lots": 50.0
         }
       ]
-    },
-    {
-      "date": "20261119",
-      "previous_date": "20261118",
-      "status": "changed",
-      "comparable": true,
-      "changes": [
-        {
-          "code": "2609",
-          "name": "陽明海運",
-          "shares": 2002000,
-          "weight": "",
-          "lot_size": 1000,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 4298000,
-          "delta_shares": -2296000,
-          "delta_lots": -2296.0
-        },
-        {
-          "code": "2603",
-          "name": "長榮海運",
-          "shares": 465000,
-          "weight": "",
-          "lot_size": 1000,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 996000,
-          "delta_shares": -531000,
-          "delta_lots": -531.0
-        },
-        {
-          "code": "3105",
-          "name": "穩懋半導體",
-          "shares": 665000,
-          "weight": "",
-          "lot_size": 1000,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 267000,
-          "delta_shares": 398000,
-          "delta_lots": 398.0
-        },
-        {
-          "code": "2327",
-          "name": "國巨",
-          "shares": 1407000,
-          "weight": "",
-          "lot_size": 1000,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 1182000,
-          "delta_shares": 225000,
-          "delta_lots": 225.0
-        },
-        {
-          "code": "6446",
-          "name": "藥華醫藥",
-          "shares": 337000,
-          "weight": "",
-          "lot_size": 1000,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 460000,
-          "delta_shares": -123000,
-          "delta_lots": -123.0
-        },
-        {
-          "code": "8996",
-          "name": "高力熱處理工業",
-          "shares": 432000,
-          "weight": "",
-          "lot_size": 1000,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 335000,
-          "delta_shares": 97000,
-          "delta_lots": 97.0
-        },
-        {
-          "code": "8046",
-          "name": "南亞電路板",
-          "shares": 484000,
-          "weight": "",
-          "lot_size": 1000,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 421000,
-          "delta_shares": 63000,
-          "delta_lots": 63.0
-        },
-        {
-          "code": "CDF",
-          "name": "台積電期貨",
-          "shares": 0,
-          "weight": "",
-          "lot_size": null,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 95,
-          "delta_shares": -95,
-          "delta_lots": null
-        }
-      ]
     }
   ],
-  "previous_date": "20261129",
+  "previous_date": "20261130",
   "official_url": "https://www.nomurafunds.com.tw/ETFWEB/product-description?fundNo=00985A&tab=Shareholding",
   "holdings": [
     {
@@ -1539,71 +1442,10 @@
       "quantity_unit": null
     }
   ],
-  "changes": [
-    {
-      "code": "1101",
-      "name": "臺灣水泥",
-      "shares": 5197000,
-      "weight": "",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null,
-      "previous_shares": 176000,
-      "delta_shares": 5021000,
-      "delta_lots": 5021.0
-    },
-    {
-      "code": "2344",
-      "name": "華邦電子",
-      "shares": 4270000,
-      "weight": "",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null,
-      "previous_shares": 6701000,
-      "delta_shares": -2431000,
-      "delta_lots": -2431.0
-    },
-    {
-      "code": "2408",
-      "name": "南亞科技",
-      "shares": 1953000,
-      "weight": "",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null,
-      "previous_shares": 3530000,
-      "delta_shares": -1577000,
-      "delta_lots": -1577.0
-    },
-    {
-      "code": "3711",
-      "name": "日月光投資控股",
-      "shares": 1659000,
-      "weight": "",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null,
-      "previous_shares": 1210000,
-      "delta_shares": 449000,
-      "delta_lots": 449.0
-    },
-    {
-      "code": "6442",
-      "name": "光紅建聖",
-      "shares": 781000,
-      "weight": "",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null,
-      "previous_shares": 478000,
-      "delta_shares": 303000,
-      "delta_lots": 303.0
-    }
-  ],
-  "comparable": true,
-  "added_shares": 5773000,
-  "reduced_shares": 4008000,
+  "changes": [],
+  "comparable": false,
+  "added_shares": null,
+  "reduced_shares": null,
   "comparison_note": "持股快照差異不是實際成交紀錄，可能包含申贖、分割或資料修正；海外持股不換算台股張數。",
   "profit_note": "基金及成分股實際買進成本未提供，無法由持股快照計算基金目前獲利。可另外輸入個人持倉成本試算。"
 }

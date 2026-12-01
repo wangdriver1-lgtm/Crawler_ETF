@@ -1,7 +1,7 @@
 {
   "code": "00420A",
   "name": "主動野村亞洲科技",
-  "asof": "20261130",
+  "asof": "20261201",
   "data_status": "fresh",
   "source_kind": "official",
   "source_name": "投信官方持股頁",
@@ -9,6 +9,194 @@
   "date_basis": "crawl_date",
   "unchanged": false,
   "history": [
+    {
+      "date": "20261201",
+      "previous_date": "20261130",
+      "status": "changed",
+      "comparable": true,
+      "changes": [
+        {
+          "code": "3037",
+          "name": "欣興電子",
+          "shares": 56000,
+          "weight": "",
+          "lot_size": 1000,
+          "reported_quantity": null,
+          "quantity_unit": null,
+          "previous_shares": 63000,
+          "delta_shares": -7000,
+          "delta_lots": -7.0
+        },
+        {
+          "code": "5801 JP",
+          "name": "古河電氣工業",
+          "shares": 36400,
+          "weight": "",
+          "lot_size": null,
+          "reported_quantity": null,
+          "quantity_unit": null,
+          "previous_shares": 40700,
+          "delta_shares": -4300,
+          "delta_lots": null
+        },
+        {
+          "code": "2455",
+          "name": "全新光電科技",
+          "shares": 37000,
+          "weight": "",
+          "lot_size": 1000,
+          "reported_quantity": null,
+          "quantity_unit": null,
+          "previous_shares": 41000,
+          "delta_shares": -4000,
+          "delta_lots": -4.0
+        },
+        {
+          "code": "5803 JP",
+          "name": "藤倉",
+          "shares": 26100,
+          "weight": "",
+          "lot_size": null,
+          "reported_quantity": null,
+          "quantity_unit": null,
+          "previous_shares": 29300,
+          "delta_shares": -3200,
+          "delta_lots": null
+        },
+        {
+          "code": "4958",
+          "name": "臻鼎科技控股",
+          "shares": 24000,
+          "weight": "",
+          "lot_size": 1000,
+          "reported_quantity": null,
+          "quantity_unit": null,
+          "previous_shares": 27000,
+          "delta_shares": -3000,
+          "delta_lots": -3.0
+        },
+        {
+          "code": "6981 JP",
+          "name": "村田製作所",
+          "shares": 22500,
+          "weight": "",
+          "lot_size": null,
+          "reported_quantity": null,
+          "quantity_unit": null,
+          "previous_shares": 25400,
+          "delta_shares": -2900,
+          "delta_lots": null
+        },
+        {
+          "code": "2308",
+          "name": "台達電子工業",
+          "shares": 13000,
+          "weight": "",
+          "lot_size": 1000,
+          "reported_quantity": null,
+          "quantity_unit": null,
+          "previous_shares": 15000,
+          "delta_shares": -2000,
+          "delta_lots": -2.0
+        },
+        {
+          "code": "8035 JP",
+          "name": "東京威力科創",
+          "shares": 12600,
+          "weight": "",
+          "lot_size": null,
+          "reported_quantity": null,
+          "quantity_unit": null,
+          "previous_shares": 14200,
+          "delta_shares": -1600,
+          "delta_lots": null
+        },
+        {
+          "code": "6857 JP",
+          "name": "愛德萬測試",
+          "shares": 9200,
+          "weight": "",
+          "lot_size": null,
+          "reported_quantity": null,
+          "quantity_unit": null,
+          "previous_shares": 10400,
+          "delta_shares": -1200,
+          "delta_lots": null
+        },
+        {
+          "code": "4004 JP",
+          "name": "Resonac",
+          "shares": 6800,
+          "weight": "",
+          "lot_size": null,
+          "reported_quantity": null,
+          "quantity_unit": null,
+          "previous_shares": 7600,
+          "delta_shares": -800,
+          "delta_lots": null
+        },
+        {
+          "code": "6861 JP",
+          "name": "Keyence Corp",
+          "shares": 5800,
+          "weight": "",
+          "lot_size": null,
+          "reported_quantity": null,
+          "quantity_unit": null,
+          "previous_shares": 6600,
+          "delta_shares": -800,
+          "delta_lots": null
+        },
+        {
+          "code": "005930 KS",
+          "name": "三星電子",
+          "shares": 4725,
+          "weight": "",
+          "lot_size": null,
+          "reported_quantity": null,
+          "quantity_unit": null,
+          "previous_shares": 5319,
+          "delta_shares": -594,
+          "delta_lots": null
+        },
+        {
+          "code": "095340 KS",
+          "name": "ISC",
+          "shares": 3714,
+          "weight": "",
+          "lot_size": null,
+          "reported_quantity": null,
+          "quantity_unit": null,
+          "previous_shares": 4160,
+          "delta_shares": -446,
+          "delta_lots": null
+        },
+        {
+          "code": "009150 KS",
+          "name": "三星電機",
+          "shares": 1825,
+          "weight": "",
+          "lot_size": null,
+          "reported_quantity": null,
+          "quantity_unit": null,
+          "previous_shares": 2042,
+          "delta_shares": -217,
+          "delta_lots": null
+        },
+        {
+          "code": "000660 KS",
+          "name": "愛思開海力士公司",
+          "shares": 818,
+          "weight": "",
+          "lot_size": null,
+          "reported_quantity": null,
+          "quantity_unit": null,
+          "previous_shares": 918,
+          "delta_shares": -100,
+          "delta_lots": null
+        }
+      ]
+    },
     {
       "date": "20261130",
       "previous_date": "20261129",
@@ -847,7 +1035,7 @@
       "changes": []
     }
   ],
-  "previous_date": "20261129",
+  "previous_date": "20261130",
   "official_url": "https://www.nomurafunds.com.tw/ETFWEB/product-description?fundNo=00420A&tab=Shareholding",
   "holdings": [
     {
@@ -862,7 +1050,7 @@
     {
       "code": "6857 JP",
       "name": "愛德萬測試",
-      "shares": 10400,
+      "shares": 9200,
       "weight": "",
       "lot_size": null,
       "reported_quantity": null,
@@ -880,7 +1068,7 @@
     {
       "code": "009150 KS",
       "name": "三星電機",
-      "shares": 2042,
+      "shares": 1825,
       "weight": "",
       "lot_size": null,
       "reported_quantity": null,
@@ -889,7 +1077,7 @@
     {
       "code": "3037",
       "name": "欣興電子",
-      "shares": 63000,
+      "shares": 56000,
       "weight": "",
       "lot_size": 1000,
       "reported_quantity": null,
@@ -901,15 +1089,6 @@
       "shares": 9000,
       "weight": "",
       "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null
-    },
-    {
-      "code": "6981 JP",
-      "name": "村田製作所",
-      "shares": 25400,
-      "weight": "",
-      "lot_size": null,
       "reported_quantity": null,
       "quantity_unit": null
     },
@@ -934,7 +1113,16 @@
     {
       "code": "000660 KS",
       "name": "愛思開海力士公司",
-      "shares": 918,
+      "shares": 818,
+      "weight": "",
+      "lot_size": null,
+      "reported_quantity": null,
+      "quantity_unit": null
+    },
+    {
+      "code": "6981 JP",
+      "name": "村田製作所",
+      "shares": 22500,
       "weight": "",
       "lot_size": null,
       "reported_quantity": null,
@@ -943,7 +1131,7 @@
     {
       "code": "8035 JP",
       "name": "東京威力科創",
-      "shares": 14200,
+      "shares": 12600,
       "weight": "",
       "lot_size": null,
       "reported_quantity": null,
@@ -952,25 +1140,7 @@
     {
       "code": "005930 KS",
       "name": "三星電子",
-      "shares": 5319,
-      "weight": "",
-      "lot_size": null,
-      "reported_quantity": null,
-      "quantity_unit": null
-    },
-    {
-      "code": "6861 JP",
-      "name": "Keyence Corp",
-      "shares": 6600,
-      "weight": "",
-      "lot_size": null,
-      "reported_quantity": null,
-      "quantity_unit": null
-    },
-    {
-      "code": "4004 JP",
-      "name": "Resonac",
-      "shares": 7600,
+      "shares": 4725,
       "weight": "",
       "lot_size": null,
       "reported_quantity": null,
@@ -986,11 +1156,20 @@
       "quantity_unit": null
     },
     {
-      "code": "2308",
-      "name": "台達電子工業",
-      "shares": 15000,
+      "code": "4004 JP",
+      "name": "Resonac",
+      "shares": 6800,
       "weight": "",
-      "lot_size": 1000,
+      "lot_size": null,
+      "reported_quantity": null,
+      "quantity_unit": null
+    },
+    {
+      "code": "6861 JP",
+      "name": "Keyence Corp",
+      "shares": 5800,
+      "weight": "",
+      "lot_size": null,
       "reported_quantity": null,
       "quantity_unit": null
     },
@@ -1004,15 +1183,6 @@
       "quantity_unit": null
     },
     {
-      "code": "5801 JP",
-      "name": "古河電氣工業",
-      "shares": 40700,
-      "weight": "",
-      "lot_size": null,
-      "reported_quantity": null,
-      "quantity_unit": null
-    },
-    {
       "code": "3443",
       "name": "創意電子",
       "shares": 3000,
@@ -1022,20 +1192,20 @@
       "quantity_unit": null
     },
     {
-      "code": "5803 JP",
-      "name": "藤倉",
-      "shares": 29300,
+      "code": "5801 JP",
+      "name": "古河電氣工業",
+      "shares": 36400,
       "weight": "",
       "lot_size": null,
       "reported_quantity": null,
       "quantity_unit": null
     },
     {
-      "code": "095340 KS",
-      "name": "ISC",
-      "shares": 4160,
+      "code": "2308",
+      "name": "台達電子工業",
+      "shares": 13000,
       "weight": "",
-      "lot_size": null,
+      "lot_size": 1000,
       "reported_quantity": null,
       "quantity_unit": null
     },
@@ -1049,18 +1219,27 @@
       "quantity_unit": null
     },
     {
-      "code": "2455",
-      "name": "全新光電科技",
-      "shares": 41000,
+      "code": "5803 JP",
+      "name": "藤倉",
+      "shares": 26100,
       "weight": "",
-      "lot_size": 1000,
+      "lot_size": null,
       "reported_quantity": null,
       "quantity_unit": null
     },
     {
-      "code": "3653",
-      "name": "健策精密工業",
-      "shares": 2000,
+      "code": "095340 KS",
+      "name": "ISC",
+      "shares": 3714,
+      "weight": "",
+      "lot_size": null,
+      "reported_quantity": null,
+      "quantity_unit": null
+    },
+    {
+      "code": "2455",
+      "name": "全新光電科技",
+      "shares": 37000,
       "weight": "",
       "lot_size": 1000,
       "reported_quantity": null,
@@ -1076,9 +1255,18 @@
       "quantity_unit": null
     },
     {
+      "code": "3653",
+      "name": "健策精密工業",
+      "shares": 2000,
+      "weight": "",
+      "lot_size": 1000,
+      "reported_quantity": null,
+      "quantity_unit": null
+    },
+    {
       "code": "4958",
       "name": "臻鼎科技控股",
-      "shares": 27000,
+      "shares": 24000,
       "weight": "",
       "lot_size": 1000,
       "reported_quantity": null,
@@ -1096,45 +1284,189 @@
   ],
   "changes": [
     {
-      "code": "8035 JP",
-      "name": "東京威力科創",
-      "shares": 14200,
+      "code": "3037",
+      "name": "欣興電子",
+      "shares": 56000,
+      "weight": "",
+      "lot_size": 1000,
+      "reported_quantity": null,
+      "quantity_unit": null,
+      "previous_shares": 63000,
+      "delta_shares": -7000,
+      "delta_lots": -7.0
+    },
+    {
+      "code": "5801 JP",
+      "name": "古河電氣工業",
+      "shares": 36400,
       "weight": "",
       "lot_size": null,
       "reported_quantity": null,
       "quantity_unit": null,
-      "previous_shares": 18200,
+      "previous_shares": 40700,
+      "delta_shares": -4300,
+      "delta_lots": null
+    },
+    {
+      "code": "2455",
+      "name": "全新光電科技",
+      "shares": 37000,
+      "weight": "",
+      "lot_size": 1000,
+      "reported_quantity": null,
+      "quantity_unit": null,
+      "previous_shares": 41000,
       "delta_shares": -4000,
+      "delta_lots": -4.0
+    },
+    {
+      "code": "5803 JP",
+      "name": "藤倉",
+      "shares": 26100,
+      "weight": "",
+      "lot_size": null,
+      "reported_quantity": null,
+      "quantity_unit": null,
+      "previous_shares": 29300,
+      "delta_shares": -3200,
+      "delta_lots": null
+    },
+    {
+      "code": "4958",
+      "name": "臻鼎科技控股",
+      "shares": 24000,
+      "weight": "",
+      "lot_size": 1000,
+      "reported_quantity": null,
+      "quantity_unit": null,
+      "previous_shares": 27000,
+      "delta_shares": -3000,
+      "delta_lots": -3.0
+    },
+    {
+      "code": "6981 JP",
+      "name": "村田製作所",
+      "shares": 22500,
+      "weight": "",
+      "lot_size": null,
+      "reported_quantity": null,
+      "quantity_unit": null,
+      "previous_shares": 25400,
+      "delta_shares": -2900,
+      "delta_lots": null
+    },
+    {
+      "code": "2308",
+      "name": "台達電子工業",
+      "shares": 13000,
+      "weight": "",
+      "lot_size": 1000,
+      "reported_quantity": null,
+      "quantity_unit": null,
+      "previous_shares": 15000,
+      "delta_shares": -2000,
+      "delta_lots": -2.0
+    },
+    {
+      "code": "8035 JP",
+      "name": "東京威力科創",
+      "shares": 12600,
+      "weight": "",
+      "lot_size": null,
+      "reported_quantity": null,
+      "quantity_unit": null,
+      "previous_shares": 14200,
+      "delta_shares": -1600,
+      "delta_lots": null
+    },
+    {
+      "code": "6857 JP",
+      "name": "愛德萬測試",
+      "shares": 9200,
+      "weight": "",
+      "lot_size": null,
+      "reported_quantity": null,
+      "quantity_unit": null,
+      "previous_shares": 10400,
+      "delta_shares": -1200,
+      "delta_lots": null
+    },
+    {
+      "code": "4004 JP",
+      "name": "Resonac",
+      "shares": 6800,
+      "weight": "",
+      "lot_size": null,
+      "reported_quantity": null,
+      "quantity_unit": null,
+      "previous_shares": 7600,
+      "delta_shares": -800,
+      "delta_lots": null
+    },
+    {
+      "code": "6861 JP",
+      "name": "Keyence Corp",
+      "shares": 5800,
+      "weight": "",
+      "lot_size": null,
+      "reported_quantity": null,
+      "quantity_unit": null,
+      "previous_shares": 6600,
+      "delta_shares": -800,
       "delta_lots": null
     },
     {
       "code": "005930 KS",
       "name": "三星電子",
-      "shares": 5319,
+      "shares": 4725,
       "weight": "",
       "lot_size": null,
       "reported_quantity": null,
       "quantity_unit": null,
-      "previous_shares": 6397,
-      "delta_shares": -1078,
+      "previous_shares": 5319,
+      "delta_shares": -594,
+      "delta_lots": null
+    },
+    {
+      "code": "095340 KS",
+      "name": "ISC",
+      "shares": 3714,
+      "weight": "",
+      "lot_size": null,
+      "reported_quantity": null,
+      "quantity_unit": null,
+      "previous_shares": 4160,
+      "delta_shares": -446,
+      "delta_lots": null
+    },
+    {
+      "code": "009150 KS",
+      "name": "三星電機",
+      "shares": 1825,
+      "weight": "",
+      "lot_size": null,
+      "reported_quantity": null,
+      "quantity_unit": null,
+      "previous_shares": 2042,
+      "delta_shares": -217,
       "delta_lots": null
     },
     {
       "code": "000660 KS",
       "name": "愛思開海力士公司",
-      "shares": 918,
+      "shares": 818,
       "weight": "",
       "lot_size": null,
       "reported_quantity": null,
       "quantity_unit": null,
-      "previous_shares": 1117,
-      "delta_shares": -199,
+      "previous_shares": 918,
+      "delta_shares": -100,
       "delta_lots": null
     }
   ],
   "comparable": true,
   "added_shares": 0,
-  "reduced_shares": 5277,
+  "reduced_shares": 32157,
   "comparison_note": "持股快照差異不是實際成交紀錄，可能包含申贖、分割或資料修正；海外持股不換算台股張數。",
   "profit_note": "基金及成分股實際買進成本未提供，無法由持股快照計算基金目前獲利。可另外輸入個人持倉成本試算。"
 }

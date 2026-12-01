@@ -1,14 +1,21 @@
 {
   "code": "00994A",
   "name": "主動第一金台股優",
-  "asof": "20261130",
+  "asof": "20261201",
   "data_status": "fresh",
   "source_kind": "official",
   "source_name": "投信官方持股頁",
   "source_url": "https://www.fsitc.com.tw/FundDetail.aspx?ID=182#TabLinkdivEditTab3",
   "date_basis": "crawl_date",
-  "unchanged": false,
+  "unchanged": true,
   "history": [
+    {
+      "date": "20261201",
+      "previous_date": "20261130",
+      "status": "unchanged",
+      "comparable": false,
+      "changes": []
+    },
     {
       "date": "20261130",
       "previous_date": "20261129",
@@ -509,89 +516,9 @@
           "delta_lots": -7.001
         }
       ]
-    },
-    {
-      "date": "20261119",
-      "previous_date": "20261118",
-      "status": "changed",
-      "comparable": true,
-      "changes": [
-        {
-          "code": "3026",
-          "name": "禾伸堂",
-          "shares": 0,
-          "weight": "1.11",
-          "lot_size": 1000,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 75000,
-          "delta_shares": -75000,
-          "delta_lots": -75.0
-        },
-        {
-          "code": "6274",
-          "name": "台燿",
-          "shares": 67002,
-          "weight": "1.80",
-          "lot_size": 1000,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 100002,
-          "delta_shares": -33000,
-          "delta_lots": -33.0
-        },
-        {
-          "code": "6223",
-          "name": "旺矽",
-          "shares": 5000,
-          "weight": "0.77",
-          "lot_size": 1000,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 0,
-          "delta_shares": 5000,
-          "delta_lots": 5.0
-        },
-        {
-          "code": "3017",
-          "name": "奇鋐",
-          "shares": 83500,
-          "weight": "7.94",
-          "lot_size": 1000,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 79500,
-          "delta_shares": 4000,
-          "delta_lots": 4.0
-        },
-        {
-          "code": "3661",
-          "name": "世芯-KY",
-          "shares": 14000,
-          "weight": "1.94",
-          "lot_size": 1000,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 10000,
-          "delta_shares": 4000,
-          "delta_lots": 4.0
-        },
-        {
-          "code": "6510",
-          "name": "精測",
-          "shares": 28000,
-          "weight": "2.86",
-          "lot_size": 1000,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 24000,
-          "delta_shares": 4000,
-          "delta_lots": 4.0
-        }
-      ]
     }
   ],
-  "previous_date": "20261129",
+  "previous_date": "20261130",
   "official_url": "https://www.fsitc.com.tw/FundDetail.aspx?ID=182#TabLinkdivEditTab3",
   "holdings": [
     {
@@ -847,18 +774,18 @@
       "quantity_unit": null
     },
     {
-      "code": "5434",
-      "name": "崇越",
-      "shares": 50000,
+      "code": "2303",
+      "name": "聯電",
+      "shares": 240000,
       "weight": "0.74",
       "lot_size": 1000,
       "reported_quantity": null,
       "quantity_unit": null
     },
     {
-      "code": "2303",
-      "name": "聯電",
-      "shares": 240000,
+      "code": "5434",
+      "name": "崇越",
+      "shares": 50000,
       "weight": "0.74",
       "lot_size": 1000,
       "reported_quantity": null,
@@ -910,107 +837,10 @@
       "quantity_unit": null
     }
   ],
-  "changes": [
-    {
-      "code": "4904",
-      "name": "遠傳",
-      "shares": 0,
-      "weight": "0.46",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null,
-      "previous_shares": 123001,
-      "delta_shares": -123001,
-      "delta_lots": -123.001
-    },
-    {
-      "code": "3711",
-      "name": "日月光投控",
-      "shares": 166002,
-      "weight": "3.16",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null,
-      "previous_shares": 137002,
-      "delta_shares": 29000,
-      "delta_lots": 29.0
-    },
-    {
-      "code": "6213",
-      "name": "聯茂",
-      "shares": 25000,
-      "weight": "0.38",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null,
-      "previous_shares": 0,
-      "delta_shares": 25000,
-      "delta_lots": 25.0
-    },
-    {
-      "code": "1560",
-      "name": "中砂",
-      "shares": 20000,
-      "weight": "0.49",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null,
-      "previous_shares": 0,
-      "delta_shares": 20000,
-      "delta_lots": 20.0
-    },
-    {
-      "code": "3665",
-      "name": "貿聯-KY",
-      "shares": 14000,
-      "weight": "0.86",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null,
-      "previous_shares": 7000,
-      "delta_shares": 7000,
-      "delta_lots": 7.0
-    },
-    {
-      "code": "2345",
-      "name": "智邦",
-      "shares": 28000,
-      "weight": "1.53",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null,
-      "previous_shares": 22000,
-      "delta_shares": 6000,
-      "delta_lots": 6.0
-    },
-    {
-      "code": "6223",
-      "name": "旺矽",
-      "shares": 10000,
-      "weight": "1.46",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null,
-      "previous_shares": 5000,
-      "delta_shares": 5000,
-      "delta_lots": 5.0
-    },
-    {
-      "code": "6669",
-      "name": "緯穎",
-      "shares": 15000,
-      "weight": "0.88",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null,
-      "previous_shares": 10000,
-      "delta_shares": 5000,
-      "delta_lots": 5.0
-    }
-  ],
-  "comparable": true,
-  "added_shares": 97000,
-  "reduced_shares": 123001,
+  "changes": [],
+  "comparable": false,
+  "added_shares": null,
+  "reduced_shares": null,
   "comparison_note": "持股快照差異不是實際成交紀錄，可能包含申贖、分割或資料修正；海外持股不換算台股張數。",
   "profit_note": "基金及成分股實際買進成本未提供，無法由持股快照計算基金目前獲利。可另外輸入個人持倉成本試算。"
 }
