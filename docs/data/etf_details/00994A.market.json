@@ -1,17 +1,30 @@
 {
   "code": "00994A",
   "quote": {
-    "date": "20261130",
-    "close": 12.77,
-    "change": 0.76,
-    "volume": 4305971,
+    "date": "20261201",
+    "close": 13.16,
+    "change": 0.39,
+    "volume": 2835600,
     "currency": "TWD",
     "source": "https://openapi.twse.com.tw/v1/exchangeReport/STOCK_DAY_ALL"
   },
   "quote_status": "ok",
-  "dividends": [],
-  "dividend_status": "unavailable",
+  "dividends": [
+    {
+      "ex_date": "115年09月18日",
+      "record_date": "115年09月26日",
+      "pay_date": "115年10月15日",
+      "cash_per_unit": 0.257
+    },
+    {
+      "ex_date": "115年06月18日",
+      "record_date": "115年06月27日",
+      "pay_date": "115年07月13日",
+      "cash_per_unit": 0.462
+    }
+  ],
+  "dividend_status": "ok",
   "dividend_source": "https://www.twse.com.tw/zh/products/securities/etf/products/div.html",
   "dividend_period": "2025/01/01–2026/12/31",
-  "retrieved_at": "2026-12-01T11:25:33.752611+08:00"
+  "retrieved_at": "2026-12-02T19:30:52.829259+08:00"
 }

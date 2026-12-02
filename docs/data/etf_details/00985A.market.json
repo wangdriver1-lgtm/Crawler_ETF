@@ -1,17 +1,24 @@
 {
   "code": "00985A",
   "quote": {
-    "date": "20261130",
-    "close": 18.0,
-    "change": 1.16,
-    "volume": 15122858,
+    "date": "20261201",
+    "close": 18.46,
+    "change": 0.46,
+    "volume": 12649971,
     "currency": "TWD",
     "source": "https://openapi.twse.com.tw/v1/exchangeReport/STOCK_DAY_ALL"
   },
   "quote_status": "ok",
-  "dividends": [],
-  "dividend_status": "unavailable",
+  "dividends": [
+    {
+      "ex_date": "115年10月19日",
+      "record_date": "115年10月25日",
+      "pay_date": "115年11月13日",
+      "cash_per_unit": 2.15
+    }
+  ],
+  "dividend_status": "ok",
   "dividend_source": "https://www.twse.com.tw/zh/products/securities/etf/products/div.html",
   "dividend_period": "2025/01/01–2026/12/31",
-  "retrieved_at": "2026-12-01T11:25:17.140180+08:00"
+  "retrieved_at": "2026-12-02T19:30:47.386102+08:00"
 }
