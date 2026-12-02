@@ -2497,7 +2497,7 @@ def main():
 
     流程：
         1. 對 ETF_CONFIG 中每檔 ETF 執行 scrape_etf
-        2. 將每檔結果存成個別 JSON（檔名帶日期，最多保留 20 天）
+        2. 將每檔結果存成個別 JSON（檔名帶日期，最多保留 40 份）
         3. 彙總成 all_stocks_<日期>.json 與 all_stocks.json
         4. 依股票代號彙總所有 ETF 的股數 → stock_shares_summary_<日期>.json
         5. 與前一份 summary 比對 → stock_shares_diff_<日期>.json
@@ -2691,8 +2691,8 @@ def _run_crawler(today: str, log_path: str) -> int:
     os.makedirs(debug_dir, exist_ok=True)
 
     # 1. 每個 ETF 個別保存（檔名加上日期，例如 stocks_00980A_20260428.json）
-    #    並保留近 20 天，超過則刪除（每個股票代號一組獨立保留）
-    KEEP_DAYS = 20
+    #    保留 40 份，涵蓋 30 個日曆日及比較基準；完整日檔另存於 etf/。
+    KEEP_DAYS = 40
     for etf_code, data in all_stocks.items():
         if etf_code not in fresh_codes:
             continue

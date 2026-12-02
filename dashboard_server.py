@@ -12,6 +12,7 @@ import urllib.error
 import urllib.request
 from urllib.parse import urlparse
 from etf_details import get_etf_details, market_details
+from stock_activity import build_stock_activity
 
 DOCS = Path(__file__).resolve().parent / "docs"
 DEFAULT_MODEL = "gemini-3.8-flash"
@@ -195,6 +196,11 @@ class DashboardHandler(SimpleHTTPRequestHandler):
     def do_GET(self):
         if not self.local_request():
             return self.json_response(403, {"error": "僅允許本機同源請求。"})
+        if urlparse(self.path).path == '/api/stock-activity':
+            try:
+                return self.json_response(200, build_stock_activity())
+            except (OSError, ValueError):
+                return self.json_response(502, {'error': '近 30 日持股增減資料讀取失敗，請稍後重試。'})
         if urlparse(self.path).path == "/api/ai-status":
             return self.json_response(200, {"configured": bool(os.environ.get("GEMINI_API_KEY", "").strip()),
                                             "provider": "Google AI Studio", "model": os.environ.get("GEMINI_MODEL", DEFAULT_MODEL)})

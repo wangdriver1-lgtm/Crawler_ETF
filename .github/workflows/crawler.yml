@@ -137,6 +137,9 @@ jobs:
       - name: 匯出 ETF 詳細資料
         run: python etf_details.py --export docs/data/etf_details --market
 
+      - name: 匯出近 30 日個股增減統計
+        run: python stock_activity.py --export docs/data
+
       - name: 提交更新到 GitHub
         if: github.event_name != 'push'
         run: |

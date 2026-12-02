@@ -155,6 +155,16 @@ class DashboardHttpTests(unittest.TestCase):
         status, _ = self.request("POST", "/api/analyze-stock", "bad-json", {"Content-Type": "application/json"})
         self.assertEqual(status, 400)
 
+    def test_stock_activity_route_and_read_failure(self):
+        with patch.object(dashboard, 'build_stock_activity', return_value={'stocks': [], 'window_days': 30}):
+            status, body = self.request('GET', '/api/stock-activity')
+            self.assertEqual(status, 200)
+            self.assertEqual(json.loads(body)['window_days'], 30)
+        with patch.object(dashboard, 'build_stock_activity', side_effect=ValueError('bad date')):
+            status, body = self.request('GET', '/api/stock-activity')
+            self.assertEqual(status, 502)
+            self.assertIn('error', json.loads(body))
+
     def test_etf_snapshot_and_market_routes(self):
         with patch.object(dashboard, "get_etf_details", return_value={"code":"00980A","holdings":[]}), \
                 patch.object(dashboard, "market_details", return_value={"quote":None,"dividend_status":"unavailable"}):

@@ -33,8 +33,9 @@ function loadHtml(file) {
         document, window: { addEventListener() {} }, Date: SourceOnlyDate,
     });
     const html = fs.readFileSync(file, 'utf8');
-    for (const match of html.matchAll(/<script>([\s\S]*?)<\/script>/g)) {
-        vm.runInContext(match[1], context, { filename: file });
+    for (const match of html.matchAll(/<script(?:\s+src="([^"]+)"[^>]*)?>([\s\S]*?)<\/script>/g)) {
+        const script = match[1] ? fs.readFileSync(path.join(path.dirname(file), match[1]), 'utf8') : match[2];
+        vm.runInContext(script, context, { filename: match[1] || file });
     }
     return { context, elements };
 }
@@ -97,6 +98,64 @@ if (process.argv[2]) {
     report.context.openStockModal('2330');
     assert.match(report.elements.get('modalBody').innerHTML, /<td class='num'>-<\/td><td class='num'>-<\/td>/);
 }
+async function testStockActivity() {
+    const payload = {start_date:'20261103',end_date:'20261202',updated_at:'2026-12-02T21:30:00+08:00',
+        fund_count:40,event_count:4,note:'快照不是實際成交',coverage:[{etf_code:'00980A',etf_name:'測試 ETF',first_date:'20261102',last_date:'20261202',compared_days:20,unchanged_days:3,excluded_days:0}],
+        stocks:[{code:'2330',name:'台積電',lot_size:1000,added_shares:3000,reduced_shares:1000,added_count:2,reduced_count:1,added_etfs:2,reduced_etfs:1,
+            events:[{date:'20261202',previous_date:'20261201',etf_code:'00980A',etf_name:'測試 ETF',previous_shares:4000,shares:3000,delta_shares:-1000,delta_lots:-1,date_basis:'issuer',kind:'decrease'},
+                {date:'20261201',previous_date:'20261130',etf_code:'00982A',etf_name:'另一 ETF',previous_shares:0,shares:3000,delta_shares:3000,delta_lots:3,date_basis:'issuer',kind:'new'}]},
+            {code:'AAPL',name:'<img src=x onerror=bad()>',lot_size:null,added_shares:5000,reduced_shares:0,added_count:1,reduced_count:0,added_etfs:1,reduced_etfs:0,
+                events:[{date:'20261202',previous_date:'20261201',etf_code:'00997A',etf_name:'海外 ETF',previous_shares:0,shares:5000,delta_shares:5000,delta_lots:null,date_basis:'crawl_date',kind:'new'}]}]};
+    const urls = [];
+    home.context.fetch = async url => { urls.push(url); return {ok:!url.startsWith('/api/'),headers:{get:()=> 'application/json'},json:async()=>payload}; };
+    await home.context.loadStockActivity(true);
+    assert.deepEqual(urls,['/api/stock-activity','./data/stock_activity_30d.json']);
+    const added = home.elements.get('activity-added').innerHTML;
+    assert(added.indexOf('AAPL') < added.indexOf('2330'), 'Default ranks gross added shares descending');
+    assert.match(added,/&lt;img/);
+    assert.doesNotMatch(added,/<img/);
+    assert.match(home.elements.get('activity-reduced').innerHTML,/2330/);
+    assert.doesNotMatch(home.elements.get('activity-reduced').innerHTML,/AAPL/);
+    home.elements.get('activity-sort').value = 'count';
+    home.context.renderStockActivity();
+    const countSorted = home.elements.get('activity-added').innerHTML;
+    assert(countSorted.indexOf('2330') < countSorted.indexOf('AAPL'));
+    home.elements.get('activity-search').value = '台積電';
+    home.context.renderStockActivity();
+    assert.doesNotMatch(home.elements.get('activity-added').innerHTML,/AAPL/);
+    home.elements.get('activity-search').value = 'no matches';
+    home.context.renderStockActivity();
+    assert.match(home.elements.get('activity-added').innerHTML,/找不到/);
+    home.elements.get('activity-search').value = '';
+    home.context.openStockActivity('2330');
+    assert.equal(home.elements.get('activity-dialog').open,true);
+    assert.match(home.elements.get('activity-detail-days').innerHTML,/00980A/);
+    assert.match(home.elements.get('activity-detail-days').innerHTML,/00982A/);
+    home.elements.get('activity-day').value = '20261202';
+    home.context.renderStockActivityDays();
+    assert.match(home.elements.get('activity-detail-days').innerHTML,/00980A/);
+    assert.doesNotMatch(home.elements.get('activity-detail-days').innerHTML,/00982A/);
+    home.context.openStockActivity('AAPL');
+    assert.match(home.elements.get('activity-detail-days').innerHTML,/抓取資料日/);
+    assert.match(home.elements.get('activity-detail-days').innerHTML,/<td class="numeric">—<\/td>/);
+    const normalView = {};
+    home.context.document.querySelectorAll = selector => selector.startsWith('.hero') ? [normalView] : [];
+    home.context.window.location = {hash:'#stock-activity'};
+    home.context.updateNavigation();
+    assert.equal(normalView.hidden,true);
+    assert.equal(home.elements.get('stock-activity').hidden,false);
+    home.context.window.location.hash = '#funds';
+    home.context.updateNavigation();
+    assert.equal(normalView.hidden,false);
+    assert.equal(home.elements.get('stock-activity').hidden,true);
+    home.context.fetch = async()=>({ok:false,headers:{get:()=> 'application/json'}});
+    await home.context.loadStockActivity(true);
+    assert.match(home.elements.get('activity-summary').textContent,/無法讀取/);
+    assert.doesNotMatch(home.elements.get('activity-added').innerHTML,/2330|AAPL/);
+    assert.equal(home.elements.get('activity-dialog').open,false);
+    assert.equal(home.elements.get('activity-refresh').disabled,false);
+}
+
 async function testAiAnalysis() {
     const result = {
         stock: '<script>alert(1)</script>', horizon: '未來三個月', model: 'test-model',
@@ -172,6 +231,7 @@ async function testAiAnalysis() {
     assert.match(home.elements.get('detail-ai-status').textContent,/尚未設定 AI 金鑰/);
     home.context.closeEtfDetails();
     assert.equal(home.elements.get('etf-dialog').open,false);
+    await testStockActivity();
     console.log('Frontend regressions passed: ETF dialog, snapshot changes, profit, dividends, dates, filters, AI and escaping.');
 }
 testAiAnalysis().catch(error => { console.error(error); process.exitCode = 1; });
