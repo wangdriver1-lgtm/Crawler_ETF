@@ -1,14 +1,21 @@
 {
   "code": "00986A",
   "name": "主動台新龍頭成長",
-  "asof": "20261203",
+  "asof": "20261205",
   "data_status": "fresh",
   "source_kind": "official",
   "source_name": "投信官方持股頁",
   "source_url": "https://www.tsit.com.tw/ETF/Home/ETFSeriesDetail/00986A",
   "date_basis": "crawl_date",
-  "unchanged": false,
+  "unchanged": true,
   "history": [
+    {
+      "date": "20261205",
+      "previous_date": "20261203",
+      "status": "unchanged",
+      "comparable": false,
+      "changes": []
+    },
     {
       "date": "20261203",
       "previous_date": "20261202",
@@ -217,53 +224,9 @@
       "status": "changed",
       "comparable": true,
       "changes": []
-    },
-    {
-      "date": "20261124",
-      "previous_date": "20261123",
-      "status": "changed",
-      "comparable": true,
-      "changes": [
-        {
-          "code": "GEV US",
-          "name": "奇異維諾瓦公司",
-          "shares": 200,
-          "weight": "1.0913%",
-          "lot_size": null,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 400,
-          "delta_shares": -200,
-          "delta_lots": null
-        },
-        {
-          "code": "MSFT US",
-          "name": "Microsoft Corp",
-          "shares": 1600,
-          "weight": "6.0487%",
-          "lot_size": null,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 1400,
-          "delta_shares": 200,
-          "delta_lots": null
-        },
-        {
-          "code": "GS US",
-          "name": "高盛集團",
-          "shares": 61,
-          "weight": "0.3763%",
-          "lot_size": null,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 200,
-          "delta_shares": -139,
-          "delta_lots": null
-        }
-      ]
     }
   ],
-  "previous_date": "20261202",
+  "previous_date": "20261203",
   "official_url": "https://www.tsit.com.tw/ETF/Home/ETFSeriesDetail/00986A",
   "holdings": [
     {
@@ -520,9 +483,9 @@
     }
   ],
   "changes": [],
-  "comparable": true,
-  "added_shares": 0,
-  "reduced_shares": 0,
+  "comparable": false,
+  "added_shares": null,
+  "reduced_shares": null,
   "comparison_note": "持股快照差異不是實際成交紀錄，可能包含申贖、分割或資料修正；海外持股不換算台股張數。",
   "profit_note": "基金及成分股實際買進成本未提供，無法由持股快照計算基金目前獲利。可另外輸入個人持倉成本試算。"
 }

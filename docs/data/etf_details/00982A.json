@@ -1,7 +1,7 @@
 {
   "code": "00982A",
   "name": "主動群益台灣強棒",
-  "asof": "20261203",
+  "asof": "20261204",
   "data_status": "fresh",
   "source_kind": "official",
   "source_name": "群益投信官方完整投資組合 API",
@@ -9,6 +9,13 @@
   "date_basis": "issuer",
   "unchanged": false,
   "history": [
+    {
+      "date": "20261204",
+      "previous_date": "20261203",
+      "status": "changed",
+      "comparable": true,
+      "changes": []
+    },
     {
       "date": "20261203",
       "previous_date": "20261202",
@@ -1483,23 +1490,16 @@
           "delta_lots": -1.0
         }
       ]
-    },
-    {
-      "date": "20261119",
-      "previous_date": "20261116",
-      "status": "source_changed",
-      "comparable": false,
-      "changes": []
     }
   ],
-  "previous_date": "20261202",
+  "previous_date": "20261203",
   "official_url": "https://www.capitalfund.com.tw/etf/product/detail/399/portfolio",
   "holdings": [
     {
       "code": "3105",
       "name": "穩懋",
       "shares": 7059000,
-      "weight": "9.7374%",
+      "weight": "9.6656%",
       "lot_size": 1000,
       "reported_quantity": null,
       "quantity_unit": null
@@ -1508,7 +1508,7 @@
       "code": "2454",
       "name": "聯發科",
       "shares": 957000,
-      "weight": "8.6174%",
+      "weight": "8.6386%",
       "lot_size": 1000,
       "reported_quantity": null,
       "quantity_unit": null
@@ -1517,7 +1517,7 @@
       "code": "2330",
       "name": "台積電",
       "shares": 1609000,
-      "weight": "8.3957%",
+      "weight": "8.5258%",
       "lot_size": 1000,
       "reported_quantity": null,
       "quantity_unit": null
@@ -1526,7 +1526,7 @@
       "code": "6531",
       "name": "愛普*",
       "shares": 4637000,
-      "weight": "6.1665%",
+      "weight": "6.0122%",
       "lot_size": 1000,
       "reported_quantity": null,
       "quantity_unit": null
@@ -1535,7 +1535,7 @@
       "code": "6139",
       "name": "亞翔",
       "shares": 4018000,
-      "weight": "5.6512%",
+      "weight": "5.7277%",
       "lot_size": 1000,
       "reported_quantity": null,
       "quantity_unit": null
@@ -1544,7 +1544,7 @@
       "code": "3491",
       "name": "昇達科",
       "shares": 1330000,
-      "weight": "5.381%",
+      "weight": "5.0517%",
       "lot_size": 1000,
       "reported_quantity": null,
       "quantity_unit": null
@@ -1553,7 +1553,7 @@
       "code": "2383",
       "name": "台光電",
       "shares": 369000,
-      "weight": "3.8217%",
+      "weight": "3.8672%",
       "lot_size": 1000,
       "reported_quantity": null,
       "quantity_unit": null
@@ -1562,7 +1562,7 @@
       "code": "6223",
       "name": "旺矽",
       "shares": 301000,
-      "weight": "3.4329%",
+      "weight": "3.4969%",
       "lot_size": 1000,
       "reported_quantity": null,
       "quantity_unit": null
@@ -1571,7 +1571,7 @@
       "code": "3017",
       "name": "奇鋐",
       "shares": 470000,
-      "weight": "3.2257%",
+      "weight": "3.1461%",
       "lot_size": 1000,
       "reported_quantity": null,
       "quantity_unit": null
@@ -1580,16 +1580,7 @@
       "code": "3008",
       "name": "大立光",
       "shares": 270000,
-      "weight": "2.8298%",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null
-    },
-    {
-      "code": "2059",
-      "name": "川湖",
-      "shares": 151000,
-      "weight": "2.6173%",
+      "weight": "2.8012%",
       "lot_size": 1000,
       "reported_quantity": null,
       "quantity_unit": null
@@ -1598,7 +1589,7 @@
       "code": "6672",
       "name": "騰輝電子-KY",
       "shares": 2484000,
-      "weight": "2.5334%",
+      "weight": "2.6994%",
       "lot_size": 1000,
       "reported_quantity": null,
       "quantity_unit": null
@@ -1607,16 +1598,16 @@
       "code": "3711",
       "name": "日月光投控",
       "shares": 1888000,
-      "weight": "2.5022%",
+      "weight": "2.563%",
       "lot_size": 1000,
       "reported_quantity": null,
       "quantity_unit": null
     },
     {
-      "code": "2368",
-      "name": "金像電",
-      "shares": 972000,
-      "weight": "2.0988%",
+      "code": "2059",
+      "name": "川湖",
+      "shares": 151000,
+      "weight": "2.5526%",
       "lot_size": 1000,
       "reported_quantity": null,
       "quantity_unit": null
@@ -1625,7 +1616,7 @@
       "code": "6239",
       "name": "力成",
       "shares": 4120000,
-      "weight": "2.094%",
+      "weight": "2.0961%",
       "lot_size": 1000,
       "reported_quantity": null,
       "quantity_unit": null
@@ -1634,25 +1625,7 @@
       "code": "3044",
       "name": "健鼎",
       "shares": 1673000,
-      "weight": "2.0212%",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null
-    },
-    {
-      "code": "4958",
-      "name": "臻鼎-KY",
-      "shares": 2060000,
-      "weight": "1.9733%",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null
-    },
-    {
-      "code": "3231",
-      "name": "緯創",
-      "shares": 5096000,
-      "weight": "1.9182%",
+      "weight": "2.0201%",
       "lot_size": 1000,
       "reported_quantity": null,
       "quantity_unit": null
@@ -1661,7 +1634,34 @@
       "code": "6213",
       "name": "聯茂",
       "shares": 1453000,
-      "weight": "1.8569%",
+      "weight": "1.9963%",
+      "lot_size": 1000,
+      "reported_quantity": null,
+      "quantity_unit": null
+    },
+    {
+      "code": "2368",
+      "name": "金像電",
+      "shares": 972000,
+      "weight": "1.9781%",
+      "lot_size": 1000,
+      "reported_quantity": null,
+      "quantity_unit": null
+    },
+    {
+      "code": "4958",
+      "name": "臻鼎-KY",
+      "shares": 2060000,
+      "weight": "1.9633%",
+      "lot_size": 1000,
+      "reported_quantity": null,
+      "quantity_unit": null
+    },
+    {
+      "code": "3231",
+      "name": "緯創",
+      "shares": 5096000,
+      "weight": "1.9595%",
       "lot_size": 1000,
       "reported_quantity": null,
       "quantity_unit": null
@@ -1670,16 +1670,7 @@
       "code": "6274",
       "name": "台燿",
       "shares": 911000,
-      "weight": "1.77%",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null
-    },
-    {
-      "code": "7788",
-      "name": "松川精密",
-      "shares": 2810000,
-      "weight": "1.444%",
+      "weight": "1.7685%",
       "lot_size": 1000,
       "reported_quantity": null,
       "quantity_unit": null
@@ -1688,7 +1679,16 @@
       "code": "2455",
       "name": "全新",
       "shares": 1734000,
-      "weight": "1.4109%",
+      "weight": "1.4148%",
+      "lot_size": 1000,
+      "reported_quantity": null,
+      "quantity_unit": null
+    },
+    {
+      "code": "7788",
+      "name": "松川精密",
+      "shares": 2810000,
+      "weight": "1.4099%",
       "lot_size": 1000,
       "reported_quantity": null,
       "quantity_unit": null
@@ -1697,7 +1697,7 @@
       "code": "7828",
       "name": "創新服務",
       "shares": 418000,
-      "weight": "1.3708%",
+      "weight": "1.3622%",
       "lot_size": 1000,
       "reported_quantity": null,
       "quantity_unit": null
@@ -1706,7 +1706,7 @@
       "code": "2395",
       "name": "研華",
       "shares": 919000,
-      "weight": "1.3215%",
+      "weight": "1.3273%",
       "lot_size": 1000,
       "reported_quantity": null,
       "quantity_unit": null
@@ -1715,7 +1715,7 @@
       "code": "6285",
       "name": "啟碁",
       "shares": 2589000,
-      "weight": "1.2867%",
+      "weight": "1.2565%",
       "lot_size": 1000,
       "reported_quantity": null,
       "quantity_unit": null
@@ -1724,7 +1724,7 @@
       "code": "8996",
       "name": "高力",
       "shares": 382000,
-      "weight": "1.1537%",
+      "weight": "1.1688%",
       "lot_size": 1000,
       "reported_quantity": null,
       "quantity_unit": null
@@ -1733,7 +1733,7 @@
       "code": "3702",
       "name": "大聯大",
       "shares": 6034000,
-      "weight": "1.1111%",
+      "weight": "1.1402%",
       "lot_size": 1000,
       "reported_quantity": null,
       "quantity_unit": null
@@ -1742,7 +1742,7 @@
       "code": "8016",
       "name": "矽創",
       "shares": 1972000,
-      "weight": "1.1089%",
+      "weight": "1.1281%",
       "lot_size": 1000,
       "reported_quantity": null,
       "quantity_unit": null
@@ -1751,7 +1751,7 @@
       "code": "2376",
       "name": "技嘉",
       "shares": 1794000,
-      "weight": "1.0938%",
+      "weight": "1.0873%",
       "lot_size": 1000,
       "reported_quantity": null,
       "quantity_unit": null
@@ -1760,7 +1760,7 @@
       "code": "6510",
       "name": "精測",
       "shares": 150000,
-      "weight": "0.9534%",
+      "weight": "0.9267%",
       "lot_size": 1000,
       "reported_quantity": null,
       "quantity_unit": null
@@ -1769,7 +1769,7 @@
       "code": "5536",
       "name": "聖暉*",
       "shares": 560000,
-      "weight": "0.8961%",
+      "weight": "0.9112%",
       "lot_size": 1000,
       "reported_quantity": null,
       "quantity_unit": null
@@ -1778,7 +1778,7 @@
       "code": "2441",
       "name": "超豐",
       "shares": 3391000,
-      "weight": "0.791%",
+      "weight": "0.795%",
       "lot_size": 1000,
       "reported_quantity": null,
       "quantity_unit": null
@@ -1787,7 +1787,7 @@
       "code": "6691",
       "name": "洋基工程",
       "shares": 586000,
-      "weight": "0.7291%",
+      "weight": "0.7625%",
       "lot_size": 1000,
       "reported_quantity": null,
       "quantity_unit": null
@@ -1796,7 +1796,7 @@
       "code": "6472",
       "name": "保瑞",
       "shares": 1046000,
-      "weight": "0.6813%",
+      "weight": "0.6842%",
       "lot_size": 1000,
       "reported_quantity": null,
       "quantity_unit": null
@@ -1805,7 +1805,7 @@
       "code": "2377",
       "name": "微星",
       "shares": 2284000,
-      "weight": "0.6769%",
+      "weight": "0.672%",
       "lot_size": 1000,
       "reported_quantity": null,
       "quantity_unit": null
@@ -1814,7 +1814,7 @@
       "code": "3028",
       "name": "增你強",
       "shares": 4982000,
-      "weight": "0.6209%",
+      "weight": "0.6436%",
       "lot_size": 1000,
       "reported_quantity": null,
       "quantity_unit": null
@@ -1823,7 +1823,7 @@
       "code": "4749",
       "name": "新應材",
       "shares": 343000,
-      "weight": "0.5427%",
+      "weight": "0.5452%",
       "lot_size": 1000,
       "reported_quantity": null,
       "quantity_unit": null
@@ -1832,7 +1832,7 @@
       "code": "2467",
       "name": "志聖",
       "shares": 791000,
-      "weight": "0.5116%",
+      "weight": "0.5127%",
       "lot_size": 1000,
       "reported_quantity": null,
       "quantity_unit": null
@@ -1841,7 +1841,7 @@
       "code": "1785",
       "name": "光洋科",
       "shares": 2429000,
-      "weight": "0.4664%",
+      "weight": "0.4669%",
       "lot_size": 1000,
       "reported_quantity": null,
       "quantity_unit": null
@@ -1850,7 +1850,16 @@
       "code": "2478",
       "name": "大毅",
       "shares": 1588000,
-      "weight": "0.3428%",
+      "weight": "0.3417%",
+      "lot_size": 1000,
+      "reported_quantity": null,
+      "quantity_unit": null
+    },
+    {
+      "code": "2451",
+      "name": "創見",
+      "shares": 584000,
+      "weight": "0.3306%",
       "lot_size": 1000,
       "reported_quantity": null,
       "quantity_unit": null
@@ -1868,25 +1877,7 @@
       "code": "2351",
       "name": "順德",
       "shares": 1112000,
-      "weight": "0.3295%",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null
-    },
-    {
-      "code": "2451",
-      "name": "創見",
-      "shares": 584000,
-      "weight": "0.3211%",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null
-    },
-    {
-      "code": "2316",
-      "name": "楠梓電",
-      "shares": 1032000,
-      "weight": "0.3128%",
+      "weight": "0.3272%",
       "lot_size": 1000,
       "reported_quantity": null,
       "quantity_unit": null
@@ -1895,7 +1886,16 @@
       "code": "3661",
       "name": "世芯-KY",
       "shares": 33000,
-      "weight": "0.3124%",
+      "weight": "0.3265%",
+      "lot_size": 1000,
+      "reported_quantity": null,
+      "quantity_unit": null
+    },
+    {
+      "code": "2316",
+      "name": "楠梓電",
+      "shares": 1032000,
+      "weight": "0.3181%",
       "lot_size": 1000,
       "reported_quantity": null,
       "quantity_unit": null
@@ -1904,7 +1904,7 @@
       "code": "6446",
       "name": "藥華藥",
       "shares": 42000,
-      "weight": "0.1221%",
+      "weight": "0.123%",
       "lot_size": 1000,
       "reported_quantity": null,
       "quantity_unit": null
@@ -1913,7 +1913,7 @@
       "code": "7722",
       "name": "LINEPAY",
       "shares": 101000,
-      "weight": "0.0524%",
+      "weight": "0.0532%",
       "lot_size": 1000,
       "reported_quantity": null,
       "quantity_unit": null
@@ -1922,7 +1922,7 @@
       "code": "2885",
       "name": "元大金",
       "shares": 200556,
-      "weight": "0.0298%",
+      "weight": "0.0299%",
       "lot_size": 1000,
       "reported_quantity": null,
       "quantity_unit": null
@@ -1931,7 +1931,7 @@
       "code": "6177",
       "name": "達麗",
       "shares": 191350,
-      "weight": "0.0185%",
+      "weight": "0.0192%",
       "lot_size": 1000,
       "reported_quantity": null,
       "quantity_unit": null
@@ -1940,7 +1940,7 @@
       "code": "3443",
       "name": "創意",
       "shares": 1000,
-      "weight": "0.0149%",
+      "weight": "0.0157%",
       "lot_size": 1000,
       "reported_quantity": null,
       "quantity_unit": null
@@ -1949,7 +1949,7 @@
       "code": "3529",
       "name": "力旺",
       "shares": 1000,
-      "weight": "0.0053%",
+      "weight": "0.006%",
       "lot_size": 1000,
       "reported_quantity": null,
       "quantity_unit": null
@@ -2000,35 +2000,10 @@
       "quantity_unit": null
     }
   ],
-  "changes": [
-    {
-      "code": "2885",
-      "name": "元大金",
-      "shares": 200556,
-      "weight": "0.0298%",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null,
-      "previous_shares": 2209556,
-      "delta_shares": -2009000,
-      "delta_lots": -2009.0
-    },
-    {
-      "code": "4958",
-      "name": "臻鼎-KY",
-      "shares": 2060000,
-      "weight": "1.9733%",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null,
-      "previous_shares": 2852000,
-      "delta_shares": -792000,
-      "delta_lots": -792.0
-    }
-  ],
+  "changes": [],
   "comparable": true,
   "added_shares": 0,
-  "reduced_shares": 2801000,
+  "reduced_shares": 0,
   "comparison_note": "持股快照差異不是實際成交紀錄，可能包含申贖、分割或資料修正；海外持股不換算台股張數。",
   "profit_note": "基金及成分股實際買進成本未提供，無法由持股快照計算基金目前獲利。可另外輸入個人持倉成本試算。"
 }
