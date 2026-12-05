@@ -1,14 +1,21 @@
 {
   "code": "00991A",
   "name": "主動復華未來50",
-  "asof": "20261205",
+  "asof": "20261206",
   "data_status": "fresh",
   "source_kind": "official",
   "source_name": "投信官方持股頁",
   "source_url": "https://www.fhtrust.com.tw/ETF/etf_detail/ETF23#stockhold",
   "date_basis": "crawl_date",
-  "unchanged": false,
+  "unchanged": true,
   "history": [
+    {
+      "date": "20261206",
+      "previous_date": "20261205",
+      "status": "unchanged",
+      "comparable": false,
+      "changes": []
+    },
     {
       "date": "20261205",
       "previous_date": "20261203",
@@ -1229,77 +1236,9 @@
           "delta_lots": 35.0
         }
       ]
-    },
-    {
-      "date": "20261125",
-      "previous_date": "20261124",
-      "status": "changed",
-      "comparable": true,
-      "changes": [
-        {
-          "code": "2603",
-          "name": "長榮海運",
-          "shares": 2500000,
-          "weight": "0.896%",
-          "lot_size": 1000,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 9000,
-          "delta_shares": 2491000,
-          "delta_lots": 2491.0
-        },
-        {
-          "code": "2382",
-          "name": "廣達電腦",
-          "shares": 1480000,
-          "weight": "0.583%",
-          "lot_size": 1000,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 9000,
-          "delta_shares": 1471000,
-          "delta_lots": 1471.0
-        },
-        {
-          "code": "2412",
-          "name": "中華電信",
-          "shares": 700000,
-          "weight": "0.161%",
-          "lot_size": 1000,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 1000,
-          "delta_shares": 699000,
-          "delta_lots": 699.0
-        },
-        {
-          "code": "3293",
-          "name": "鈊象電子",
-          "shares": 150000,
-          "weight": "0.164%",
-          "lot_size": 1000,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 0,
-          "delta_shares": 150000,
-          "delta_lots": 150.0
-        },
-        {
-          "code": "2379",
-          "name": "瑞昱半導",
-          "shares": 0,
-          "weight": "0.001%",
-          "lot_size": 1000,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 1000,
-          "delta_shares": -1000,
-          "delta_lots": -1.0
-        }
-      ]
     }
   ],
-  "previous_date": "20261203",
+  "previous_date": "20261205",
   "official_url": "https://www.fhtrust.com.tw/ETF/etf_detail/ETF23#stockhold",
   "holdings": [
     {
@@ -1754,9 +1693,9 @@
     }
   ],
   "changes": [],
-  "comparable": true,
-  "added_shares": 0,
-  "reduced_shares": 0,
+  "comparable": false,
+  "added_shares": null,
+  "reduced_shares": null,
   "comparison_note": "持股快照差異不是實際成交紀錄，可能包含申贖、分割或資料修正；海外持股不換算台股張數。",
   "profit_note": "基金及成分股實際買進成本未提供，無法由持股快照計算基金目前獲利。可另外輸入個人持倉成本試算。"
 }

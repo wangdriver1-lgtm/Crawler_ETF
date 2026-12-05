@@ -1,14 +1,21 @@
 {
   "code": "00994A",
   "name": "主動第一金台股優",
-  "asof": "20261205",
+  "asof": "20261206",
   "data_status": "fresh",
   "source_kind": "official",
   "source_name": "投信官方持股頁",
   "source_url": "https://www.fsitc.com.tw/FundDetail.aspx?ID=182#TabLinkdivEditTab3",
   "date_basis": "crawl_date",
-  "unchanged": false,
+  "unchanged": true,
   "history": [
+    {
+      "date": "20261206",
+      "previous_date": "20261205",
+      "status": "unchanged",
+      "comparable": false,
+      "changes": []
+    },
     {
       "date": "20261205",
       "previous_date": "20261203",
@@ -556,65 +563,9 @@
           "delta_lots": 7.0
         }
       ]
-    },
-    {
-      "date": "20261125",
-      "previous_date": "20261124",
-      "status": "changed",
-      "comparable": true,
-      "changes": [
-        {
-          "code": "2891",
-          "name": "中信金",
-          "shares": 412000,
-          "weight": "1.02",
-          "lot_size": 1000,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 302000,
-          "delta_shares": 110000,
-          "delta_lots": 110.0
-        },
-        {
-          "code": "2382",
-          "name": "廣達",
-          "shares": 90000,
-          "weight": "0.90",
-          "lot_size": 1000,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 0,
-          "delta_shares": 90000,
-          "delta_lots": 90.0
-        },
-        {
-          "code": "5434",
-          "name": "崇越",
-          "shares": 50000,
-          "weight": "0.79",
-          "lot_size": 1000,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 0,
-          "delta_shares": 50000,
-          "delta_lots": 50.0
-        },
-        {
-          "code": "2357",
-          "name": "華碩",
-          "shares": 35000,
-          "weight": "1.02",
-          "lot_size": 1000,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 0,
-          "delta_shares": 35000,
-          "delta_lots": 35.0
-        }
-      ]
     }
   ],
-  "previous_date": "20261203",
+  "previous_date": "20261205",
   "official_url": "https://www.fsitc.com.tw/FundDetail.aspx?ID=182#TabLinkdivEditTab3",
   "holdings": [
     {
@@ -897,18 +848,18 @@
       "quantity_unit": null
     },
     {
-      "code": "3167",
-      "name": "大量",
-      "shares": 14000,
+      "code": "3081",
+      "name": "聯亞",
+      "shares": 6000,
       "weight": "0.33",
       "lot_size": 1000,
       "reported_quantity": null,
       "quantity_unit": null
     },
     {
-      "code": "3081",
-      "name": "聯亞",
-      "shares": 6000,
+      "code": "3167",
+      "name": "大量",
+      "shares": 14000,
       "weight": "0.33",
       "lot_size": 1000,
       "reported_quantity": null,
@@ -925,9 +876,9 @@
     }
   ],
   "changes": [],
-  "comparable": true,
-  "added_shares": 0,
-  "reduced_shares": 0,
+  "comparable": false,
+  "added_shares": null,
+  "reduced_shares": null,
   "comparison_note": "持股快照差異不是實際成交紀錄，可能包含申贖、分割或資料修正；海外持股不換算台股張數。",
   "profit_note": "基金及成分股實際買進成本未提供，無法由持股快照計算基金目前獲利。可另外輸入個人持倉成本試算。"
 }

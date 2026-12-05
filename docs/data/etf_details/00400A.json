@@ -1,14 +1,21 @@
 {
   "code": "00400A",
   "name": "主動國泰動能高息",
-  "asof": "20261205",
+  "asof": "20261206",
   "data_status": "fresh",
   "source_kind": "official",
   "source_name": "投信官方持股頁",
   "source_url": "https://www.cathaysite.com.tw/ETF/detail/EEA?tab=etf3",
   "date_basis": "crawl_date",
-  "unchanged": false,
+  "unchanged": true,
   "history": [
+    {
+      "date": "20261206",
+      "previous_date": "20261205",
+      "status": "unchanged",
+      "comparable": false,
+      "changes": []
+    },
     {
       "date": "20261205",
       "previous_date": "20261203",
@@ -71,16 +78,9 @@
       "status": "unavailable",
       "comparable": false,
       "changes": []
-    },
-    {
-      "date": "20261125",
-      "previous_date": "20261124",
-      "status": "unavailable",
-      "comparable": false,
-      "changes": []
     }
   ],
-  "previous_date": "20261203",
+  "previous_date": "20261205",
   "official_url": "https://www.cathaysite.com.tw/ETF/detail/EEA?tab=etf3",
   "holdings": [
     {
