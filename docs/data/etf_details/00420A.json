@@ -1,7 +1,7 @@
 {
   "code": "00420A",
   "name": "主動野村亞洲科技",
-  "asof": "20261206",
+  "asof": "20261207",
   "data_status": "fresh",
   "source_kind": "official",
   "source_name": "投信官方持股頁",
@@ -9,6 +9,13 @@
   "date_basis": "crawl_date",
   "unchanged": true,
   "history": [
+    {
+      "date": "20261207",
+      "previous_date": "20261206",
+      "status": "unchanged",
+      "comparable": false,
+      "changes": []
+    },
     {
       "date": "20261206",
       "previous_date": "20261205",
@@ -978,77 +985,9 @@
           "delta_lots": null
         }
       ]
-    },
-    {
-      "date": "20261126",
-      "previous_date": "20261125",
-      "status": "changed",
-      "comparable": true,
-      "changes": [
-        {
-          "code": "5801 JP",
-          "name": "古河電氣工業",
-          "shares": 46800,
-          "weight": "",
-          "lot_size": null,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 44400,
-          "delta_shares": 2400,
-          "delta_lots": null
-        },
-        {
-          "code": "5803 JP",
-          "name": "藤倉",
-          "shares": 33700,
-          "weight": "",
-          "lot_size": null,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 31900,
-          "delta_shares": 1800,
-          "delta_lots": null
-        },
-        {
-          "code": "6981 JP",
-          "name": "村田製作所",
-          "shares": 29300,
-          "weight": "",
-          "lot_size": null,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 28600,
-          "delta_shares": 700,
-          "delta_lots": null
-        },
-        {
-          "code": "095340 KS",
-          "name": "ISC",
-          "shares": 4762,
-          "weight": "",
-          "lot_size": null,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 4494,
-          "delta_shares": 268,
-          "delta_lots": null
-        },
-        {
-          "code": "6857 JP",
-          "name": "愛德萬測試",
-          "shares": 12000,
-          "weight": "",
-          "lot_size": null,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 11900,
-          "delta_shares": 100,
-          "delta_lots": null
-        }
-      ]
     }
   ],
-  "previous_date": "20261205",
+  "previous_date": "20261206",
   "official_url": "https://www.nomurafunds.com.tw/ETFWEB/product-description?fundNo=00420A&tab=Shareholding",
   "holdings": [
     {
