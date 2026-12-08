@@ -1,14 +1,21 @@
 {
   "code": "00420A",
   "name": "主動野村亞洲科技",
-  "asof": "20261208",
+  "asof": "20261209",
   "data_status": "fresh",
   "source_kind": "official",
   "source_name": "投信官方持股頁",
   "source_url": "https://www.nomurafunds.com.tw/ETFWEB/product-description?fundNo=00420A&tab=Shareholding",
   "date_basis": "crawl_date",
-  "unchanged": false,
+  "unchanged": true,
   "history": [
+    {
+      "date": "20261209",
+      "previous_date": "20261208",
+      "status": "unchanged",
+      "comparable": false,
+      "changes": []
+    },
     {
       "date": "20261208",
       "previous_date": "20261207",
@@ -701,113 +708,9 @@
       "status": "unchanged",
       "comparable": false,
       "changes": []
-    },
-    {
-      "date": "20261128",
-      "previous_date": "20261127",
-      "status": "changed",
-      "comparable": true,
-      "changes": [
-        {
-          "code": "6702 JP",
-          "name": "富士通",
-          "shares": 0,
-          "weight": "",
-          "lot_size": null,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 25100,
-          "delta_shares": -25100,
-          "delta_lots": null
-        },
-        {
-          "code": "688008 C1",
-          "name": "瀾起科技",
-          "shares": 0,
-          "weight": "",
-          "lot_size": null,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 10268,
-          "delta_shares": -10268,
-          "delta_lots": null
-        },
-        {
-          "code": "688200 C1",
-          "name": "北京華峰測控技術",
-          "shares": 0,
-          "weight": "",
-          "lot_size": null,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 6480,
-          "delta_shares": -6480,
-          "delta_lots": null
-        },
-        {
-          "code": "005930 KS",
-          "name": "三星電子",
-          "shares": 6397,
-          "weight": "",
-          "lot_size": null,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 10867,
-          "delta_shares": -4470,
-          "delta_lots": null
-        },
-        {
-          "code": "6510",
-          "name": "中華精測科技",
-          "shares": 0,
-          "weight": "",
-          "lot_size": 1000,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 4000,
-          "delta_shares": -4000,
-          "delta_lots": -4.0
-        },
-        {
-          "code": "688072 C1",
-          "name": "拓荊科技",
-          "shares": 0,
-          "weight": "",
-          "lot_size": null,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 2757,
-          "delta_shares": -2757,
-          "delta_lots": null
-        },
-        {
-          "code": "688256 C1",
-          "name": "中科寒武紀科技",
-          "shares": 0,
-          "weight": "",
-          "lot_size": null,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 1492,
-          "delta_shares": -1492,
-          "delta_lots": null
-        },
-        {
-          "code": "000660 KS",
-          "name": "愛思開海力士公司",
-          "shares": 1117,
-          "weight": "",
-          "lot_size": null,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 1868,
-          "delta_shares": -751,
-          "delta_lots": null
-        }
-      ]
     }
   ],
-  "previous_date": "20261207",
+  "previous_date": "20261208",
   "official_url": "https://www.nomurafunds.com.tw/ETFWEB/product-description?fundNo=00420A&tab=Shareholding",
   "holdings": [
     {
@@ -1054,59 +957,10 @@
       "quantity_unit": null
     }
   ],
-  "changes": [
-    {
-      "code": "2368",
-      "name": "金像電子（股）公司",
-      "shares": 0,
-      "weight": "",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null,
-      "previous_shares": 9000,
-      "delta_shares": -9000,
-      "delta_lots": -9.0
-    },
-    {
-      "code": "6890 JP",
-      "name": "飛羅得公司",
-      "shares": 6300,
-      "weight": "",
-      "lot_size": null,
-      "reported_quantity": null,
-      "quantity_unit": null,
-      "previous_shares": 0,
-      "delta_shares": 6300,
-      "delta_lots": null
-    },
-    {
-      "code": "5274",
-      "name": "信驊科技",
-      "shares": 0,
-      "weight": "",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null,
-      "previous_shares": 1000,
-      "delta_shares": -1000,
-      "delta_lots": -1.0
-    },
-    {
-      "code": "009150 KS",
-      "name": "三星電機",
-      "shares": 1407,
-      "weight": "",
-      "lot_size": null,
-      "reported_quantity": null,
-      "quantity_unit": null,
-      "previous_shares": 1583,
-      "delta_shares": -176,
-      "delta_lots": null
-    }
-  ],
-  "comparable": true,
-  "added_shares": 6300,
-  "reduced_shares": 10176,
+  "changes": [],
+  "comparable": false,
+  "added_shares": null,
+  "reduced_shares": null,
   "comparison_note": "持股快照差異不是實際成交紀錄，可能包含申贖、分割或資料修正；海外持股不換算台股張數。",
   "profit_note": "基金及成分股實際買進成本未提供，無法由持股快照計算基金目前獲利。可另外輸入個人持倉成本試算。"
 }
