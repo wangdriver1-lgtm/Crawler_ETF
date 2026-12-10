@@ -1,7 +1,7 @@
 {
   "code": "00997A",
   "name": "主動群益美國增長",
-  "asof": "20261207",
+  "asof": "20261208",
   "data_status": "fresh",
   "source_kind": "official",
   "source_name": "群益投信官方完整投資組合 API",
@@ -9,6 +9,50 @@
   "date_basis": "issuer",
   "unchanged": false,
   "history": [
+    {
+      "date": "20261208",
+      "previous_date": "20261207",
+      "status": "changed",
+      "comparable": true,
+      "changes": [
+        {
+          "code": "CSCO US",
+          "name": "CISCO SYSTEMS INC",
+          "shares": 55328,
+          "weight": "2.4257%",
+          "lot_size": null,
+          "reported_quantity": null,
+          "quantity_unit": null,
+          "previous_shares": 46687,
+          "delta_shares": 8641,
+          "delta_lots": null
+        },
+        {
+          "code": "SPCX US",
+          "name": "太空探索科技公司",
+          "shares": 38822,
+          "weight": "1.9656%",
+          "lot_size": null,
+          "reported_quantity": null,
+          "quantity_unit": null,
+          "previous_shares": 47072,
+          "delta_shares": -8250,
+          "delta_lots": null
+        },
+        {
+          "code": "SNDK US",
+          "name": "晟碟公司（德拉瓦州）",
+          "shares": 76710,
+          "weight": "2.5753%",
+          "lot_size": null,
+          "reported_quantity": null,
+          "quantity_unit": null,
+          "previous_shares": 82576,
+          "delta_shares": -5866,
+          "delta_lots": null
+        }
+      ]
+    },
     {
       "date": "20261207",
       "previous_date": "20261204",
@@ -390,60 +434,16 @@
           "delta_lots": null
         }
       ]
-    },
-    {
-      "date": "20261123",
-      "previous_date": "20261120",
-      "status": "changed",
-      "comparable": true,
-      "changes": [
-        {
-          "code": "FROG US",
-          "name": "JFrog有限公司",
-          "shares": 26000,
-          "weight": "1.05%",
-          "lot_size": null,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 0,
-          "delta_shares": 26000,
-          "delta_lots": null
-        },
-        {
-          "code": "ANET US",
-          "name": "Arista網路公司",
-          "shares": 41873,
-          "weight": "2.92%",
-          "lot_size": null,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 35396,
-          "delta_shares": 6477,
-          "delta_lots": null
-        },
-        {
-          "code": "AMD US",
-          "name": "ADVANCED MICRO DEVICES",
-          "shares": 29991,
-          "weight": "5.4%",
-          "lot_size": null,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 27491,
-          "delta_shares": 2500,
-          "delta_lots": null
-        }
-      ]
     }
   ],
-  "previous_date": "20261204",
+  "previous_date": "20261207",
   "official_url": "https://www.capitalfund.com.tw/etf/product/detail/502/portfolio",
   "holdings": [
     {
       "code": "AAPL US",
       "name": "蘋果公司",
       "shares": 41772,
-      "weight": "5.5325%",
+      "weight": "5.5415%",
       "lot_size": null,
       "reported_quantity": null,
       "quantity_unit": null
@@ -452,7 +452,7 @@
       "code": "MU US",
       "name": "美光科技公司",
       "shares": 19200,
-      "weight": "4.9345%",
+      "weight": "4.7852%",
       "lot_size": null,
       "reported_quantity": null,
       "quantity_unit": null
@@ -461,7 +461,7 @@
       "code": "AMD US",
       "name": "ADVANCED MICRO DEVICES",
       "shares": 29991,
-      "weight": "4.8727%",
+      "weight": "4.708%",
       "lot_size": null,
       "reported_quantity": null,
       "quantity_unit": null
@@ -470,16 +470,7 @@
       "code": "STX US",
       "name": "希捷科技控股公開有限公司",
       "shares": 23562,
-      "weight": "4.551%",
-      "lot_size": null,
-      "reported_quantity": null,
-      "quantity_unit": null
-    },
-    {
-      "code": "CRWD US",
-      "name": "Crowdstrike控股公司",
-      "shares": 45209,
-      "weight": "4.2059%",
+      "weight": "4.536%",
       "lot_size": null,
       "reported_quantity": null,
       "quantity_unit": null
@@ -488,7 +479,16 @@
       "code": "FTNT US",
       "name": "防特網公司",
       "shares": 64663,
-      "weight": "4.1267%",
+      "weight": "4.4716%",
+      "lot_size": null,
+      "reported_quantity": null,
+      "quantity_unit": null
+    },
+    {
+      "code": "CRWD US",
+      "name": "Crowdstrike控股公司",
+      "shares": 45209,
+      "weight": "4.3574%",
       "lot_size": null,
       "reported_quantity": null,
       "quantity_unit": null
@@ -497,7 +497,7 @@
       "code": "2330",
       "name": "台積電",
       "shares": 132000,
-      "weight": "3.2457%",
+      "weight": "3.1925%",
       "lot_size": 1000,
       "reported_quantity": null,
       "quantity_unit": null
@@ -506,7 +506,7 @@
       "code": "WDC US",
       "name": "WESTERN DIGITAL CORP",
       "shares": 27614,
-      "weight": "3.1274%",
+      "weight": "3.0887%",
       "lot_size": null,
       "reported_quantity": null,
       "quantity_unit": null
@@ -515,7 +515,7 @@
       "code": "ANET US",
       "name": "Arista網路公司",
       "shares": 41873,
-      "weight": "3.0343%",
+      "weight": "3.0378%",
       "lot_size": null,
       "reported_quantity": null,
       "quantity_unit": null
@@ -524,7 +524,7 @@
       "code": "ABBV US",
       "name": "艾伯維公司",
       "shares": 27170,
-      "weight": "2.9797%",
+      "weight": "2.9616%",
       "lot_size": null,
       "reported_quantity": null,
       "quantity_unit": null
@@ -533,7 +533,7 @@
       "code": "GOOGL US",
       "name": "ALPHABET INC-CL A",
       "shares": 26903,
-      "weight": "2.9339%",
+      "weight": "2.8684%",
       "lot_size": null,
       "reported_quantity": null,
       "quantity_unit": null
@@ -542,16 +542,7 @@
       "code": "NVDA US",
       "name": "輝達公司",
       "shares": 58576,
-      "weight": "2.9053%",
-      "lot_size": null,
-      "reported_quantity": null,
-      "quantity_unit": null
-    },
-    {
-      "code": "SNDK US",
-      "name": "晟碟公司（德拉瓦州）",
-      "shares": 82576,
-      "weight": "2.8426%",
+      "weight": "2.8502%",
       "lot_size": null,
       "reported_quantity": null,
       "quantity_unit": null
@@ -560,7 +551,16 @@
       "code": "CRL US",
       "name": "查爾斯河實驗室國際公司",
       "shares": 21222,
-      "weight": "2.7668%",
+      "weight": "2.717%",
+      "lot_size": null,
+      "reported_quantity": null,
+      "quantity_unit": null
+    },
+    {
+      "code": "SNDK US",
+      "name": "晟碟公司（德拉瓦州）",
+      "shares": 76710,
+      "weight": "2.5753%",
       "lot_size": null,
       "reported_quantity": null,
       "quantity_unit": null
@@ -569,7 +569,7 @@
       "code": "PANW US",
       "name": "Palo Alto Networks Inc",
       "shares": 14427,
-      "weight": "2.4886%",
+      "weight": "2.5467%",
       "lot_size": null,
       "reported_quantity": null,
       "quantity_unit": null
@@ -578,34 +578,16 @@
       "code": "009150 KS",
       "name": "三星電機",
       "shares": 8900,
-      "weight": "2.4616%",
+      "weight": "2.4423%",
       "lot_size": null,
       "reported_quantity": null,
       "quantity_unit": null
     },
     {
-      "code": "SPCX US",
-      "name": "太空探索科技公司",
-      "shares": 47072,
-      "weight": "2.2871%",
-      "lot_size": null,
-      "reported_quantity": null,
-      "quantity_unit": null
-    },
-    {
-      "code": "SN US",
-      "name": "SharkNinja公司",
-      "shares": 22618,
-      "weight": "2.265%",
-      "lot_size": null,
-      "reported_quantity": null,
-      "quantity_unit": null
-    },
-    {
-      "code": "AMAT US",
-      "name": "應用材料",
-      "shares": 18332,
-      "weight": "2.1681%",
+      "code": "CSCO US",
+      "name": "CISCO SYSTEMS INC",
+      "shares": 55328,
+      "weight": "2.4257%",
       "lot_size": null,
       "reported_quantity": null,
       "quantity_unit": null
@@ -614,7 +596,25 @@
       "code": "DELL US",
       "name": "戴爾科技公司",
       "shares": 17000,
-      "weight": "2.1528%",
+      "weight": "2.1784%",
+      "lot_size": null,
+      "reported_quantity": null,
+      "quantity_unit": null
+    },
+    {
+      "code": "AMAT US",
+      "name": "應用材料",
+      "shares": 18332,
+      "weight": "2.1732%",
+      "lot_size": null,
+      "reported_quantity": null,
+      "quantity_unit": null
+    },
+    {
+      "code": "SN US",
+      "name": "SharkNinja公司",
+      "shares": 22618,
+      "weight": "2.1606%",
       "lot_size": null,
       "reported_quantity": null,
       "quantity_unit": null
@@ -623,16 +623,16 @@
       "code": "PLTR US",
       "name": "帕蘭提爾科技公司",
       "shares": 29990,
-      "weight": "2.0181%",
+      "weight": "2.0723%",
       "lot_size": null,
       "reported_quantity": null,
       "quantity_unit": null
     },
     {
-      "code": "CSCO US",
-      "name": "CISCO SYSTEMS INC",
-      "shares": 46687,
-      "weight": "1.9577%",
+      "code": "SPCX US",
+      "name": "太空探索科技公司",
+      "shares": 38822,
+      "weight": "1.9656%",
       "lot_size": null,
       "reported_quantity": null,
       "quantity_unit": null
@@ -641,7 +641,7 @@
       "code": "INTC US",
       "name": "英特爾",
       "shares": 91816,
-      "weight": "1.9361%",
+      "weight": "1.9042%",
       "lot_size": null,
       "reported_quantity": null,
       "quantity_unit": null
@@ -650,7 +650,7 @@
       "code": "LRCX US",
       "name": "科林研發股份有限公司",
       "shares": 26011,
-      "weight": "1.8771%",
+      "weight": "1.8417%",
       "lot_size": null,
       "reported_quantity": null,
       "quantity_unit": null
@@ -659,7 +659,16 @@
       "code": "TXN US",
       "name": "德州儀器公司",
       "shares": 17765,
-      "weight": "1.8469%",
+      "weight": "1.8383%",
+      "lot_size": null,
+      "reported_quantity": null,
+      "quantity_unit": null
+    },
+    {
+      "code": "MSFT US",
+      "name": "微軟公司",
+      "shares": 8630,
+      "weight": "1.542%",
       "lot_size": null,
       "reported_quantity": null,
       "quantity_unit": null
@@ -668,16 +677,7 @@
       "code": "APH US",
       "name": "安費諾",
       "shares": 52516,
-      "weight": "1.5156%",
-      "lot_size": null,
-      "reported_quantity": null,
-      "quantity_unit": null
-    },
-    {
-      "code": "MSFT US",
-      "name": "微軟公司",
-      "shares": 8630,
-      "weight": "1.4998%",
+      "weight": "1.5141%",
       "lot_size": null,
       "reported_quantity": null,
       "quantity_unit": null
@@ -686,34 +686,7 @@
       "code": "GE US",
       "name": "奇異公司",
       "shares": 10935,
-      "weight": "1.3784%",
-      "lot_size": null,
-      "reported_quantity": null,
-      "quantity_unit": null
-    },
-    {
-      "code": "HWM US",
-      "name": "Howmet航太公司",
-      "shares": 15147,
-      "weight": "1.3059%",
-      "lot_size": null,
-      "reported_quantity": null,
-      "quantity_unit": null
-    },
-    {
-      "code": "KLAC US",
-      "name": "KLA CORP",
-      "shares": 24570,
-      "weight": "1.3053%",
-      "lot_size": null,
-      "reported_quantity": null,
-      "quantity_unit": null
-    },
-    {
-      "code": "AVGO US",
-      "name": "博通公司",
-      "shares": 11017,
-      "weight": "1.2953%",
+      "weight": "1.3714%",
       "lot_size": null,
       "reported_quantity": null,
       "quantity_unit": null
@@ -722,43 +695,34 @@
       "code": "U US",
       "name": "UNITY",
       "shares": 66793,
-      "weight": "1.2771%",
+      "weight": "1.3091%",
       "lot_size": null,
       "reported_quantity": null,
       "quantity_unit": null
     },
     {
-      "code": "LMT US",
-      "name": "洛克希德馬丁",
-      "shares": 4854,
-      "weight": "1.1373%",
+      "code": "HWM US",
+      "name": "Howmet航太公司",
+      "shares": 15147,
+      "weight": "1.2997%",
       "lot_size": null,
       "reported_quantity": null,
       "quantity_unit": null
     },
     {
-      "code": "MRVL US",
-      "name": "Marvell Technology Inc",
-      "shares": 20339,
-      "weight": "1.1309%",
+      "code": "AVGO US",
+      "name": "博通公司",
+      "shares": 11017,
+      "weight": "1.2881%",
       "lot_size": null,
       "reported_quantity": null,
       "quantity_unit": null
     },
     {
-      "code": "ADI US",
-      "name": "亞德諾公司",
-      "shares": 8609,
-      "weight": "1.1069%",
-      "lot_size": null,
-      "reported_quantity": null,
-      "quantity_unit": null
-    },
-    {
-      "code": "NET US",
-      "name": "Cloudflare公司",
-      "shares": 8000,
-      "weight": "1.0984%",
+      "code": "KLAC US",
+      "name": "KLA CORP",
+      "shares": 24570,
+      "weight": "1.2862%",
       "lot_size": null,
       "reported_quantity": null,
       "quantity_unit": null
@@ -767,7 +731,43 @@
       "code": "FROG US",
       "name": "JFrog有限公司",
       "shares": 26000,
-      "weight": "1.0968%",
+      "weight": "1.167%",
+      "lot_size": null,
+      "reported_quantity": null,
+      "quantity_unit": null
+    },
+    {
+      "code": "LMT US",
+      "name": "洛克希德馬丁",
+      "shares": 4854,
+      "weight": "1.1331%",
+      "lot_size": null,
+      "reported_quantity": null,
+      "quantity_unit": null
+    },
+    {
+      "code": "NET US",
+      "name": "Cloudflare公司",
+      "shares": 8000,
+      "weight": "1.127%",
+      "lot_size": null,
+      "reported_quantity": null,
+      "quantity_unit": null
+    },
+    {
+      "code": "MRVL US",
+      "name": "Marvell Technology Inc",
+      "shares": 20339,
+      "weight": "1.1186%",
+      "lot_size": null,
+      "reported_quantity": null,
+      "quantity_unit": null
+    },
+    {
+      "code": "ADI US",
+      "name": "亞德諾公司",
+      "shares": 8609,
+      "weight": "1.0909%",
       "lot_size": null,
       "reported_quantity": null,
       "quantity_unit": null
@@ -776,7 +776,7 @@
       "code": "6787 JP",
       "name": "名幸電子股份有限公司",
       "shares": 40000,
-      "weight": "0.9479%",
+      "weight": "0.9209%",
       "lot_size": null,
       "reported_quantity": null,
       "quantity_unit": null
@@ -785,16 +785,7 @@
       "code": "CDNS US",
       "name": "Cadence設計系統公司",
       "shares": 7874,
-      "weight": "0.8658%",
-      "lot_size": null,
-      "reported_quantity": null,
-      "quantity_unit": null
-    },
-    {
-      "code": "VRT US",
-      "name": "維諦控股公司",
-      "shares": 12136,
-      "weight": "0.8038%",
+      "weight": "0.9057%",
       "lot_size": null,
       "reported_quantity": null,
       "quantity_unit": null
@@ -803,7 +794,16 @@
       "code": "DDOG US",
       "name": "數據狗公司",
       "shares": 11884,
-      "weight": "0.7865%",
+      "weight": "0.841%",
+      "lot_size": null,
+      "reported_quantity": null,
+      "quantity_unit": null
+    },
+    {
+      "code": "VRT US",
+      "name": "維諦控股公司",
+      "shares": 12136,
+      "weight": "0.8132%",
       "lot_size": null,
       "reported_quantity": null,
       "quantity_unit": null
@@ -812,7 +812,7 @@
       "code": "ARM US",
       "name": "安謀控股公開有限公司",
       "shares": 10410,
-      "weight": "0.607%",
+      "weight": "0.5984%",
       "lot_size": null,
       "reported_quantity": null,
       "quantity_unit": null
@@ -820,45 +820,45 @@
   ],
   "changes": [
     {
+      "code": "CSCO US",
+      "name": "CISCO SYSTEMS INC",
+      "shares": 55328,
+      "weight": "2.4257%",
+      "lot_size": null,
+      "reported_quantity": null,
+      "quantity_unit": null,
+      "previous_shares": 46687,
+      "delta_shares": 8641,
+      "delta_lots": null
+    },
+    {
       "code": "SPCX US",
       "name": "太空探索科技公司",
-      "shares": 47072,
-      "weight": "2.2871%",
+      "shares": 38822,
+      "weight": "1.9656%",
       "lot_size": null,
       "reported_quantity": null,
       "quantity_unit": null,
-      "previous_shares": 56330,
-      "delta_shares": -9258,
+      "previous_shares": 47072,
+      "delta_shares": -8250,
       "delta_lots": null
     },
     {
-      "code": "PANW US",
-      "name": "Palo Alto Networks Inc",
-      "shares": 14427,
-      "weight": "2.4886%",
+      "code": "SNDK US",
+      "name": "晟碟公司（德拉瓦州）",
+      "shares": 76710,
+      "weight": "2.5753%",
       "lot_size": null,
       "reported_quantity": null,
       "quantity_unit": null,
-      "previous_shares": 10409,
-      "delta_shares": 4018,
-      "delta_lots": null
-    },
-    {
-      "code": "MSFT US",
-      "name": "微軟公司",
-      "shares": 8630,
-      "weight": "1.4998%",
-      "lot_size": null,
-      "reported_quantity": null,
-      "quantity_unit": null,
-      "previous_shares": 12020,
-      "delta_shares": -3390,
+      "previous_shares": 82576,
+      "delta_shares": -5866,
       "delta_lots": null
     }
   ],
   "comparable": true,
-  "added_shares": 4018,
-  "reduced_shares": 12648,
+  "added_shares": 8641,
+  "reduced_shares": 14116,
   "comparison_note": "持股快照差異不是實際成交紀錄，可能包含申贖、分割或資料修正；海外持股不換算台股張數。",
   "profit_note": "基金及成分股實際買進成本未提供，無法由持股快照計算基金目前獲利。可另外輸入個人持倉成本試算。"
 }

@@ -1,7 +1,7 @@
 {
   "code": "00986A",
   "name": "主動台新龍頭成長",
-  "asof": "20261209",
+  "asof": "20261210",
   "data_status": "fresh",
   "source_kind": "official",
   "source_name": "投信官方持股頁",
@@ -9,6 +9,13 @@
   "date_basis": "crawl_date",
   "unchanged": false,
   "history": [
+    {
+      "date": "20261210",
+      "previous_date": "20261209",
+      "status": "changed",
+      "comparable": true,
+      "changes": []
+    },
     {
       "date": "20261209",
       "previous_date": "20261208",
@@ -205,23 +212,16 @@
       "status": "changed",
       "comparable": true,
       "changes": []
-    },
-    {
-      "date": "20261129",
-      "previous_date": "20261128",
-      "status": "unchanged",
-      "comparable": false,
-      "changes": []
     }
   ],
-  "previous_date": "20261208",
+  "previous_date": "20261209",
   "official_url": "https://www.tsit.com.tw/ETF/Home/ETFSeriesDetail/00986A",
   "holdings": [
     {
       "code": "2330 TT",
       "name": "台積電",
       "shares": 18000,
-      "weight": "8.5903%",
+      "weight": "8.4810%",
       "lot_size": 1000,
       "reported_quantity": null,
       "quantity_unit": null
@@ -230,7 +230,7 @@
       "code": "GOOGL US",
       "name": "Alphabet 公司",
       "shares": 3000,
-      "weight": "6.3500%",
+      "weight": "6.2313%",
       "lot_size": null,
       "reported_quantity": null,
       "quantity_unit": null
@@ -239,7 +239,7 @@
       "code": "CRWD US",
       "name": "Crowdstrike控股公司",
       "shares": 3000,
-      "weight": "5.4170%",
+      "weight": "5.6330%",
       "lot_size": null,
       "reported_quantity": null,
       "quantity_unit": null
@@ -248,7 +248,7 @@
       "code": "MSFT US",
       "name": "Microsoft Corp",
       "shares": 1600,
-      "weight": "5.3972%",
+      "weight": "5.5696%",
       "lot_size": null,
       "reported_quantity": null,
       "quantity_unit": null
@@ -257,7 +257,7 @@
       "code": "AMZN US",
       "name": "AMAZON. COM INC",
       "shares": 2800,
-      "weight": "5.2575%",
+      "weight": "5.3024%",
       "lot_size": null,
       "reported_quantity": null,
       "quantity_unit": null
@@ -266,7 +266,7 @@
       "code": "LLY US",
       "name": "禮來公司",
       "shares": 450,
-      "weight": "4.7287%",
+      "weight": "4.6779%",
       "lot_size": null,
       "reported_quantity": null,
       "quantity_unit": null
@@ -275,7 +275,7 @@
       "code": "AMD US",
       "name": "超微半導體公司",
       "shares": 1400,
-      "weight": "4.4148%",
+      "weight": "4.2815%",
       "lot_size": null,
       "reported_quantity": null,
       "quantity_unit": null
@@ -284,7 +284,7 @@
       "code": "AVGO US",
       "name": "博通公司",
       "shares": 1800,
-      "weight": "4.1075%",
+      "weight": "4.1000%",
       "lot_size": null,
       "reported_quantity": null,
       "quantity_unit": null
@@ -293,16 +293,7 @@
       "code": "MU US",
       "name": "美光科技公司",
       "shares": 800,
-      "weight": "3.9906%",
-      "lot_size": null,
-      "reported_quantity": null,
-      "quantity_unit": null
-    },
-    {
-      "code": "AAPL US",
-      "name": "蘋果公司",
-      "shares": 1250,
-      "weight": "3.2133%",
+      "weight": "3.8843%",
       "lot_size": null,
       "reported_quantity": null,
       "quantity_unit": null
@@ -311,7 +302,16 @@
       "code": "NET US",
       "name": "Cloudflare公司",
       "shares": 1200,
-      "weight": "3.1981%",
+      "weight": "3.2936%",
+      "lot_size": null,
+      "reported_quantity": null,
+      "quantity_unit": null
+    },
+    {
+      "code": "AAPL US",
+      "name": "蘋果公司",
+      "shares": 1250,
+      "weight": "3.2305%",
       "lot_size": null,
       "reported_quantity": null,
       "quantity_unit": null
@@ -320,7 +320,7 @@
       "code": "LITE US",
       "name": "魯門特姆控股公司",
       "shares": 780,
-      "weight": "3.1689%",
+      "weight": "3.1726%",
       "lot_size": null,
       "reported_quantity": null,
       "quantity_unit": null
@@ -329,7 +329,7 @@
       "code": "BE US",
       "name": "布魯姆能源公司",
       "shares": 2000,
-      "weight": "2.8728%",
+      "weight": "2.7554%",
       "lot_size": null,
       "reported_quantity": null,
       "quantity_unit": null
@@ -338,7 +338,7 @@
       "code": "PLTR US",
       "name": "帕蘭提爾科技公司",
       "shares": 2000,
-      "weight": "2.6123%",
+      "weight": "2.6924%",
       "lot_size": null,
       "reported_quantity": null,
       "quantity_unit": null
@@ -347,7 +347,7 @@
       "code": "JPM US",
       "name": "摩根大通銀行",
       "shares": 1100,
-      "weight": "2.5471%",
+      "weight": "2.5014%",
       "lot_size": null,
       "reported_quantity": null,
       "quantity_unit": null
@@ -356,7 +356,7 @@
       "code": "ETN US",
       "name": "伊頓公開有限公司",
       "shares": 1000,
-      "weight": "2.4143%",
+      "weight": "2.4017%",
       "lot_size": null,
       "reported_quantity": null,
       "quantity_unit": null
@@ -365,7 +365,7 @@
       "code": "SNOW US",
       "name": "Snowflake公司",
       "shares": 1100,
-      "weight": "2.2861%",
+      "weight": "2.3951%",
       "lot_size": null,
       "reported_quantity": null,
       "quantity_unit": null
@@ -374,7 +374,7 @@
       "code": "NVDA US",
       "name": "輝達",
       "shares": 2000,
-      "weight": "1.9254%",
+      "weight": "1.8958%",
       "lot_size": null,
       "reported_quantity": null,
       "quantity_unit": null
@@ -383,7 +383,7 @@
       "code": "MA US",
       "name": "萬事達卡",
       "shares": 350,
-      "weight": "1.7367%",
+      "weight": "1.7307%",
       "lot_size": null,
       "reported_quantity": null,
       "quantity_unit": null
@@ -392,7 +392,7 @@
       "code": "2454 TT",
       "name": "聯發科",
       "shares": 2000,
-      "weight": "1.6614%",
+      "weight": "1.6701%",
       "lot_size": 1000,
       "reported_quantity": null,
       "quantity_unit": null
@@ -401,7 +401,7 @@
       "code": "ANET US",
       "name": "Arista網路公司",
       "shares": 1100,
-      "weight": "1.5471%",
+      "weight": "1.5547%",
       "lot_size": null,
       "reported_quantity": null,
       "quantity_unit": null
@@ -410,7 +410,7 @@
       "code": "RBRK US",
       "name": "Rubrik Inc",
       "shares": 1400,
-      "weight": "1.1377%",
+      "weight": "1.2242%",
       "lot_size": null,
       "reported_quantity": null,
       "quantity_unit": null
@@ -419,7 +419,7 @@
       "code": "SKHY US",
       "name": "愛思開海力士公司",
       "shares": 1200,
-      "weight": "1.1005%",
+      "weight": "1.1190%",
       "lot_size": null,
       "reported_quantity": null,
       "quantity_unit": null
@@ -428,7 +428,7 @@
       "code": "GEV US",
       "name": "奇異維諾瓦公司",
       "shares": 200,
-      "weight": "1.0761%",
+      "weight": "1.0797%",
       "lot_size": null,
       "reported_quantity": null,
       "quantity_unit": null
@@ -437,7 +437,7 @@
       "code": "META US",
       "name": "Meta平台公司",
       "shares": 200,
-      "weight": "0.9572%",
+      "weight": "0.9644%",
       "lot_size": null,
       "reported_quantity": null,
       "quantity_unit": null
@@ -446,16 +446,7 @@
       "code": "TSLA US",
       "name": "特斯拉公司",
       "shares": 300,
-      "weight": "0.8124%",
-      "lot_size": null,
-      "reported_quantity": null,
-      "quantity_unit": null
-    },
-    {
-      "code": "JAZZ US",
-      "name": "爵士製藥公眾有限公司",
-      "shares": 300,
-      "weight": "0.5627%",
+      "weight": "0.7986%",
       "lot_size": null,
       "reported_quantity": null,
       "quantity_unit": null
@@ -464,7 +455,16 @@
       "code": "P US",
       "name": "愛惠浦公司",
       "shares": 700,
-      "weight": "0.5571%",
+      "weight": "0.5745%",
+      "lot_size": null,
+      "reported_quantity": null,
+      "quantity_unit": null
+    },
+    {
+      "code": "JAZZ US",
+      "name": "爵士製藥公眾有限公司",
+      "shares": 300,
+      "weight": "0.5529%",
       "lot_size": null,
       "reported_quantity": null,
       "quantity_unit": null
@@ -473,7 +473,7 @@
       "code": "CRDO US",
       "name": "Credo Technology Group Holding",
       "shares": 331,
-      "weight": "0.2313%",
+      "weight": "0.2195%",
       "lot_size": null,
       "reported_quantity": null,
       "quantity_unit": null

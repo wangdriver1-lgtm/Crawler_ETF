@@ -1,14 +1,21 @@
 {
   "code": "00985A",
   "name": "主動野村台灣50",
-  "asof": "20261209",
+  "asof": "20261210",
   "data_status": "fresh",
   "source_kind": "official",
   "source_name": "投信官方持股頁",
   "source_url": "https://www.nomurafunds.com.tw/ETFWEB/product-description?fundNo=00985A&tab=Shareholding",
   "date_basis": "crawl_date",
-  "unchanged": false,
+  "unchanged": true,
   "history": [
+    {
+      "date": "20261210",
+      "previous_date": "20261209",
+      "status": "unchanged",
+      "comparable": false,
+      "changes": []
+    },
     {
       "date": "20261209",
       "previous_date": "20261208",
@@ -519,16 +526,9 @@
           "delta_lots": 303.0
         }
       ]
-    },
-    {
-      "date": "20261129",
-      "previous_date": "20261128",
-      "status": "unchanged",
-      "comparable": false,
-      "changes": []
     }
   ],
-  "previous_date": "20261208",
+  "previous_date": "20261209",
   "official_url": "https://www.nomurafunds.com.tw/ETFWEB/product-description?fundNo=00985A&tab=Shareholding",
   "holdings": [
     {
@@ -586,15 +586,6 @@
       "quantity_unit": null
     },
     {
-      "code": "6531",
-      "name": "愛普科技",
-      "shares": 1509000,
-      "weight": "",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null
-    },
-    {
       "code": "6442",
       "name": "光紅建聖",
       "shares": 749000,
@@ -604,9 +595,18 @@
       "quantity_unit": null
     },
     {
-      "code": "6669",
-      "name": "緯穎科技服務",
-      "shares": 474036,
+      "code": "6531",
+      "name": "愛普科技",
+      "shares": 1509000,
+      "weight": "",
+      "lot_size": 1000,
+      "reported_quantity": null,
+      "quantity_unit": null
+    },
+    {
+      "code": "2345",
+      "name": "智邦科技",
+      "shares": 441000,
       "weight": "",
       "lot_size": 1000,
       "reported_quantity": null,
@@ -622,18 +622,18 @@
       "quantity_unit": null
     },
     {
-      "code": "2059",
-      "name": "川湖科技",
-      "shares": 103000,
+      "code": "6669",
+      "name": "緯穎科技服務",
+      "shares": 474036,
       "weight": "",
       "lot_size": 1000,
       "reported_quantity": null,
       "quantity_unit": null
     },
     {
-      "code": "2345",
-      "name": "智邦科技",
-      "shares": 441000,
+      "code": "2059",
+      "name": "川湖科技",
+      "shares": 103000,
       "weight": "",
       "lot_size": 1000,
       "reported_quantity": null,
@@ -676,18 +676,18 @@
       "quantity_unit": null
     },
     {
-      "code": "2368",
-      "name": "金像電子（股）公司",
-      "shares": 643000,
+      "code": "2376",
+      "name": "技嘉科技",
+      "shares": 2039000,
       "weight": "",
       "lot_size": 1000,
       "reported_quantity": null,
       "quantity_unit": null
     },
     {
-      "code": "2376",
-      "name": "技嘉科技",
-      "shares": 2039000,
+      "code": "2368",
+      "name": "金像電子（股）公司",
+      "shares": 643000,
       "weight": "",
       "lot_size": 1000,
       "reported_quantity": null,
@@ -757,18 +757,18 @@
       "quantity_unit": null
     },
     {
-      "code": "2308",
-      "name": "台達電子工業",
-      "shares": 348000,
+      "code": "8046",
+      "name": "南亞電路板",
+      "shares": 558000,
       "weight": "",
       "lot_size": 1000,
       "reported_quantity": null,
       "quantity_unit": null
     },
     {
-      "code": "8046",
-      "name": "南亞電路板",
-      "shares": 558000,
+      "code": "2308",
+      "name": "台達電子工業",
+      "shares": 348000,
       "weight": "",
       "lot_size": 1000,
       "reported_quantity": null,
@@ -820,18 +820,18 @@
       "quantity_unit": null
     },
     {
-      "code": "3105",
-      "name": "穩懋半導體",
-      "shares": 479000,
+      "code": "6526",
+      "name": "達發科技",
+      "shares": 377000,
       "weight": "",
       "lot_size": 1000,
       "reported_quantity": null,
       "quantity_unit": null
     },
     {
-      "code": "6526",
-      "name": "達發科技",
-      "shares": 377000,
+      "code": "3105",
+      "name": "穩懋半導體",
+      "shares": 479000,
       "weight": "",
       "lot_size": 1000,
       "reported_quantity": null,
@@ -955,18 +955,18 @@
       "quantity_unit": null
     },
     {
-      "code": "1301",
-      "name": "台灣塑膠工業",
-      "shares": 403000,
+      "code": "2377",
+      "name": "微星科技",
+      "shares": 186000,
       "weight": "",
       "lot_size": 1000,
       "reported_quantity": null,
       "quantity_unit": null
     },
     {
-      "code": "2377",
-      "name": "微星科技",
-      "shares": 186000,
+      "code": "1301",
+      "name": "台灣塑膠工業",
+      "shares": 403000,
       "weight": "",
       "lot_size": 1000,
       "reported_quantity": null,
@@ -982,59 +982,10 @@
       "quantity_unit": null
     }
   ],
-  "changes": [
-    {
-      "code": "6285",
-      "name": "啟碁科技",
-      "shares": 1857000,
-      "weight": "",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null,
-      "previous_shares": 1253000,
-      "delta_shares": 604000,
-      "delta_lots": 604.0
-    },
-    {
-      "code": "6531",
-      "name": "愛普科技",
-      "shares": 1509000,
-      "weight": "",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null,
-      "previous_shares": 1212000,
-      "delta_shares": 297000,
-      "delta_lots": 297.0
-    },
-    {
-      "code": "3491",
-      "name": "昇達科技",
-      "shares": 93000,
-      "weight": "",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null,
-      "previous_shares": 1000,
-      "delta_shares": 92000,
-      "delta_lots": 92.0
-    },
-    {
-      "code": "3008",
-      "name": "大立光電",
-      "shares": 110000,
-      "weight": "",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null,
-      "previous_shares": 105000,
-      "delta_shares": 5000,
-      "delta_lots": 5.0
-    }
-  ],
-  "comparable": true,
-  "added_shares": 998000,
-  "reduced_shares": 0,
+  "changes": [],
+  "comparable": false,
+  "added_shares": null,
+  "reduced_shares": null,
   "comparison_note": "持股快照差異不是實際成交紀錄，可能包含申贖、分割或資料修正；海外持股不換算台股張數。",
   "profit_note": "基金及成分股實際買進成本未提供，無法由持股快照計算基金目前獲利。可另外輸入個人持倉成本試算。"
 }
