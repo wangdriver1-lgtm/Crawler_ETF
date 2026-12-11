@@ -1,14 +1,21 @@
 {
   "code": "00999A",
   "name": "主動野村臺灣高息",
-  "asof": "20261210",
+  "asof": "20261211",
   "data_status": "fresh",
   "source_kind": "official",
   "source_name": "投信官方持股頁",
   "source_url": "https://www.nomurafunds.com.tw/ETFWEB/product-description?fundNo=00999A&tab=Shareholding",
   "date_basis": "crawl_date",
-  "unchanged": false,
+  "unchanged": true,
   "history": [
+    {
+      "date": "20261211",
+      "previous_date": "20261210",
+      "status": "unchanged",
+      "comparable": false,
+      "changes": []
+    },
     {
       "date": "20261210",
       "previous_date": "20261209",
@@ -386,16 +393,9 @@
       "status": "unchanged",
       "comparable": false,
       "changes": []
-    },
-    {
-      "date": "20261130",
-      "previous_date": "20261129",
-      "status": "unchanged",
-      "comparable": false,
-      "changes": []
     }
   ],
-  "previous_date": "20261209",
+  "previous_date": "20261210",
   "official_url": "https://www.nomurafunds.com.tw/ETFWEB/product-description?fundNo=00999A&tab=Shareholding",
   "holdings": [
     {
@@ -417,18 +417,18 @@
       "quantity_unit": null
     },
     {
-      "code": "2383",
-      "name": "台光電子材料",
-      "shares": 83000,
+      "code": "3653",
+      "name": "健策精密工業",
+      "shares": 67000,
       "weight": "",
       "lot_size": 1000,
       "reported_quantity": null,
       "quantity_unit": null
     },
     {
-      "code": "3653",
-      "name": "健策精密工業",
-      "shares": 67000,
+      "code": "2383",
+      "name": "台光電子材料",
+      "shares": 83000,
       "weight": "",
       "lot_size": 1000,
       "reported_quantity": null,
@@ -534,18 +534,18 @@
       "quantity_unit": null
     },
     {
-      "code": "2308",
-      "name": "台達電子工業",
-      "shares": 156000,
+      "code": "7769",
+      "name": "鴻勁精密",
+      "shares": 54000,
       "weight": "",
       "lot_size": 1000,
       "reported_quantity": null,
       "quantity_unit": null
     },
     {
-      "code": "7769",
-      "name": "鴻勁精密",
-      "shares": 54000,
+      "code": "2308",
+      "name": "台達電子工業",
+      "shares": 156000,
       "weight": "",
       "lot_size": 1000,
       "reported_quantity": null,
@@ -570,9 +570,9 @@
       "quantity_unit": null
     },
     {
-      "code": "3081",
-      "name": "聯亞光電工業",
-      "shares": 84700,
+      "code": "6223",
+      "name": "旺矽科技",
+      "shares": 34000,
       "weight": "",
       "lot_size": 1000,
       "reported_quantity": null,
@@ -582,6 +582,24 @@
       "code": "2886",
       "name": "兆豐金融控股",
       "shares": 3133000,
+      "weight": "",
+      "lot_size": 1000,
+      "reported_quantity": null,
+      "quantity_unit": null
+    },
+    {
+      "code": "2618",
+      "name": "長榮航空",
+      "shares": 3309000,
+      "weight": "",
+      "lot_size": 1000,
+      "reported_quantity": null,
+      "quantity_unit": null
+    },
+    {
+      "code": "3081",
+      "name": "聯亞光電工業",
+      "shares": 84700,
       "weight": "",
       "lot_size": 1000,
       "reported_quantity": null,
@@ -606,27 +624,9 @@
       "quantity_unit": null
     },
     {
-      "code": "2618",
-      "name": "長榮航空",
-      "shares": 3309000,
-      "weight": "",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null
-    },
-    {
-      "code": "6223",
-      "name": "旺矽科技",
-      "shares": 34000,
-      "weight": "",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null
-    },
-    {
-      "code": "6121",
-      "name": "新普科技",
-      "shares": 463000,
+      "code": "2892",
+      "name": "第一金融控股",
+      "shares": 3651000,
       "weight": "",
       "lot_size": 1000,
       "reported_quantity": null,
@@ -642,9 +642,9 @@
       "quantity_unit": null
     },
     {
-      "code": "2892",
-      "name": "第一金融控股",
-      "shares": 3651000,
+      "code": "6121",
+      "name": "新普科技",
+      "shares": 463000,
       "weight": "",
       "lot_size": 1000,
       "reported_quantity": null,
@@ -660,9 +660,9 @@
       "quantity_unit": null
     },
     {
-      "code": "2880",
-      "name": "華南金融控股",
-      "shares": 2936388,
+      "code": "2890",
+      "name": "永豐金融控股",
+      "shares": 3385438,
       "weight": "",
       "lot_size": 1000,
       "reported_quantity": null,
@@ -678,9 +678,9 @@
       "quantity_unit": null
     },
     {
-      "code": "2890",
-      "name": "永豐金融控股",
-      "shares": 3385438,
+      "code": "2880",
+      "name": "華南金融控股",
+      "shares": 2936388,
       "weight": "",
       "lot_size": 1000,
       "reported_quantity": null,
@@ -690,15 +690,6 @@
       "code": "3702",
       "name": "大聯大控股",
       "shares": 1389000,
-      "weight": "",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null
-    },
-    {
-      "code": "4904",
-      "name": "遠傳電信",
-      "shares": 1008000,
       "weight": "",
       "lot_size": 1000,
       "reported_quantity": null,
@@ -726,6 +717,15 @@
       "code": "5274",
       "name": "信驊科技",
       "shares": 9000,
+      "weight": "",
+      "lot_size": 1000,
+      "reported_quantity": null,
+      "quantity_unit": null
+    },
+    {
+      "code": "4904",
+      "name": "遠傳電信",
+      "shares": 1008000,
       "weight": "",
       "lot_size": 1000,
       "reported_quantity": null,
@@ -768,18 +768,18 @@
       "quantity_unit": null
     },
     {
-      "code": "2027",
-      "name": "大成不銹鋼工業",
-      "shares": 1813000,
+      "code": "2441",
+      "name": "超豐電子",
+      "shares": 890000,
       "weight": "",
       "lot_size": 1000,
       "reported_quantity": null,
       "quantity_unit": null
     },
     {
-      "code": "2441",
-      "name": "超豐電子",
-      "shares": 890000,
+      "code": "2027",
+      "name": "大成不銹鋼工業",
+      "shares": 1813000,
       "weight": "",
       "lot_size": 1000,
       "reported_quantity": null,
@@ -813,9 +813,9 @@
       "quantity_unit": null
     },
     {
-      "code": "8046",
-      "name": "南亞電路板",
-      "shares": 106000,
+      "code": "5434",
+      "name": "崇越科技",
+      "shares": 160000,
       "weight": "",
       "lot_size": 1000,
       "reported_quantity": null,
@@ -831,9 +831,9 @@
       "quantity_unit": null
     },
     {
-      "code": "5434",
-      "name": "崇越科技",
-      "shares": 160000,
+      "code": "6257",
+      "name": "矽格",
+      "shares": 442000,
       "weight": "",
       "lot_size": 1000,
       "reported_quantity": null,
@@ -858,9 +858,9 @@
       "quantity_unit": null
     },
     {
-      "code": "6257",
-      "name": "矽格",
-      "shares": 442000,
+      "code": "8046",
+      "name": "南亞電路板",
+      "shares": 106000,
       "weight": "",
       "lot_size": 1000,
       "reported_quantity": null,
@@ -939,95 +939,10 @@
       "quantity_unit": null
     }
   ],
-  "changes": [
-    {
-      "code": "9958",
-      "name": "世紀鋼鐵結構",
-      "shares": 746000,
-      "weight": "",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null,
-      "previous_shares": 374000,
-      "delta_shares": 372000,
-      "delta_lots": 372.0
-    },
-    {
-      "code": "4746",
-      "name": "台耀化學",
-      "shares": 156000,
-      "weight": "",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null,
-      "previous_shares": 312000,
-      "delta_shares": -156000,
-      "delta_lots": -156.0
-    },
-    {
-      "code": "6138",
-      "name": "茂達電子",
-      "shares": 0,
-      "weight": "",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null,
-      "previous_shares": 95000,
-      "delta_shares": -95000,
-      "delta_lots": -95.0
-    },
-    {
-      "code": "6669",
-      "name": "緯穎科技服務",
-      "shares": 118225,
-      "weight": "",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null,
-      "previous_shares": 189225,
-      "delta_shares": -71000,
-      "delta_lots": -71.0
-    },
-    {
-      "code": "6781",
-      "name": "AES Holding Co Ltd",
-      "shares": 97000,
-      "weight": "",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null,
-      "previous_shares": 53000,
-      "delta_shares": 44000,
-      "delta_lots": 44.0
-    },
-    {
-      "code": "3293",
-      "name": "鈊象電子",
-      "shares": 150000,
-      "weight": "",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null,
-      "previous_shares": 184000,
-      "delta_shares": -34000,
-      "delta_lots": -34.0
-    },
-    {
-      "code": "3443",
-      "name": "創意電子",
-      "shares": 19000,
-      "weight": "",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null,
-      "previous_shares": 11000,
-      "delta_shares": 8000,
-      "delta_lots": 8.0
-    }
-  ],
-  "comparable": true,
-  "added_shares": 424000,
-  "reduced_shares": 356000,
+  "changes": [],
+  "comparable": false,
+  "added_shares": null,
+  "reduced_shares": null,
   "comparison_note": "持股快照差異不是實際成交紀錄，可能包含申贖、分割或資料修正；海外持股不換算台股張數。",
   "profit_note": "基金及成分股實際買進成本未提供，無法由持股快照計算基金目前獲利。可另外輸入個人持倉成本試算。"
 }
