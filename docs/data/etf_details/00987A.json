@@ -1,14 +1,21 @@
 {
   "code": "00987A",
   "name": "主動台新優勢成長",
-  "asof": "20261211",
+  "asof": "20261212",
   "data_status": "fresh",
   "source_kind": "official",
   "source_name": "投信官方持股頁",
   "source_url": "https://www.tsit.com.tw/ETF/Home/ETFSeriesDetail/00987A",
   "date_basis": "crawl_date",
-  "unchanged": false,
+  "unchanged": true,
   "history": [
+    {
+      "date": "20261212",
+      "previous_date": "20261211",
+      "status": "unchanged",
+      "comparable": false,
+      "changes": []
+    },
     {
       "date": "20261211",
       "previous_date": "20261210",
@@ -234,41 +241,9 @@
           "delta_lots": -38.0
         }
       ]
-    },
-    {
-      "date": "20261125",
-      "previous_date": "20261124",
-      "status": "changed",
-      "comparable": true,
-      "changes": [
-        {
-          "code": "2383",
-          "name": "台光電",
-          "shares": 38000,
-          "weight": "7.1554%",
-          "lot_size": 1000,
-          "reported_quantity": 38000.0,
-          "quantity_unit": "股",
-          "previous_shares": 29000,
-          "delta_shares": 9000,
-          "delta_lots": 9.0
-        },
-        {
-          "code": "6223",
-          "name": "旺矽",
-          "shares": 17000,
-          "weight": "3.5971%",
-          "lot_size": 1000,
-          "reported_quantity": 17000.0,
-          "quantity_unit": "股",
-          "previous_shares": 12000,
-          "delta_shares": 5000,
-          "delta_lots": 5.0
-        }
-      ]
     }
   ],
-  "previous_date": "20261210",
+  "previous_date": "20261211",
   "official_url": "https://www.tsit.com.tw/ETF/Home/ETFSeriesDetail/00987A",
   "holdings": [
     {
@@ -461,23 +436,10 @@
       "quantity_unit": null
     }
   ],
-  "changes": [
-    {
-      "code": "2368 TT",
-      "name": "金像電",
-      "shares": 0,
-      "weight": "2.5154%",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null,
-      "previous_shares": 60000,
-      "delta_shares": -60000,
-      "delta_lots": -60.0
-    }
-  ],
-  "comparable": true,
-  "added_shares": 0,
-  "reduced_shares": 60000,
+  "changes": [],
+  "comparable": false,
+  "added_shares": null,
+  "reduced_shares": null,
   "comparison_note": "持股快照差異不是實際成交紀錄，可能包含申贖、分割或資料修正；海外持股不換算台股張數。",
   "profit_note": "基金及成分股實際買進成本未提供，無法由持股快照計算基金目前獲利。可另外輸入個人持倉成本試算。"
 }

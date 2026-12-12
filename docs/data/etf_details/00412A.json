@@ -1,7 +1,7 @@
 {
   "code": "00412A",
   "name": "主動安聯亞半導體",
-  "asof": "20261208",
+  "asof": "20261209",
   "data_status": "fresh",
   "source_kind": "backup",
   "source_name": "ETF資訊網（公開持股備援）",
@@ -9,6 +9,13 @@
   "date_basis": "issuer",
   "unchanged": false,
   "history": [
+    {
+      "date": "20261209",
+      "previous_date": "20261208",
+      "status": "changed",
+      "comparable": true,
+      "changes": []
+    },
     {
       "date": "20261208",
       "previous_date": "20261207",
@@ -133,144 +140,16 @@
       "status": "changed",
       "comparable": true,
       "changes": []
-    },
-    {
-      "date": "20261124",
-      "previous_date": "20261123",
-      "status": "changed",
-      "comparable": true,
-      "changes": [
-        {
-          "code": "1347 HK",
-          "name": "Hua Hong Semiconductor Ltd",
-          "shares": 377000,
-          "weight": "1.76%",
-          "lot_size": null,
-          "reported_quantity": 377000.0,
-          "quantity_unit": "股",
-          "previous_shares": 183000,
-          "delta_shares": 194000,
-          "delta_lots": null
-        },
-        {
-          "code": "3436 JP",
-          "name": "SUMCO Corp",
-          "shares": 360100,
-          "weight": "2.23%",
-          "lot_size": null,
-          "reported_quantity": 360100.0,
-          "quantity_unit": "股",
-          "previous_shares": 168100,
-          "delta_shares": 192000,
-          "delta_lots": null
-        },
-        {
-          "code": "002463 C2",
-          "name": "WUS Printed Circuit Kunshan Co Ltd",
-          "shares": 435600,
-          "weight": "2.67%",
-          "lot_size": null,
-          "reported_quantity": 435600.0,
-          "quantity_unit": "股",
-          "previous_shares": 287300,
-          "delta_shares": 148300,
-          "delta_lots": null
-        },
-        {
-          "code": "6723 JP",
-          "name": "Renesas Electronics Corp",
-          "shares": 144800,
-          "weight": "1.16%",
-          "lot_size": null,
-          "reported_quantity": 144800.0,
-          "quantity_unit": "股",
-          "previous_shares": 0,
-          "delta_shares": 144800,
-          "delta_lots": null
-        },
-        {
-          "code": "INTC US",
-          "name": "Intel Corp",
-          "shares": 67800,
-          "weight": "1.8%",
-          "lot_size": null,
-          "reported_quantity": 67800.0,
-          "quantity_unit": "股",
-          "previous_shares": 37000,
-          "delta_shares": 30800,
-          "delta_lots": null
-        },
-        {
-          "code": "NVDA US",
-          "name": "NVIDIA Corp",
-          "shares": 22300,
-          "weight": "1.68%",
-          "lot_size": null,
-          "reported_quantity": 22300.0,
-          "quantity_unit": "股",
-          "previous_shares": 0,
-          "delta_shares": 22300,
-          "delta_lots": null
-        },
-        {
-          "code": "MRVL US",
-          "name": "Marvell Technology Inc",
-          "shares": 19000,
-          "weight": "1.21%",
-          "lot_size": null,
-          "reported_quantity": 19000.0,
-          "quantity_unit": "股",
-          "previous_shares": 0,
-          "delta_shares": 19000,
-          "delta_lots": null
-        },
-        {
-          "code": "6857 JP",
-          "name": "Advantest Corp",
-          "shares": 55200,
-          "weight": "4.58%",
-          "lot_size": null,
-          "reported_quantity": 55200.0,
-          "quantity_unit": "股",
-          "previous_shares": 37100,
-          "delta_shares": 18100,
-          "delta_lots": null
-        },
-        {
-          "code": "005930 KS",
-          "name": "Samsung Electronics Co Ltd",
-          "shares": 31047,
-          "weight": "2.13%",
-          "lot_size": null,
-          "reported_quantity": 31047.0,
-          "quantity_unit": "股",
-          "previous_shares": 14362,
-          "delta_shares": 16685,
-          "delta_lots": null
-        },
-        {
-          "code": "000660 KS",
-          "name": "SK Hynix Inc",
-          "shares": 5683,
-          "weight": "2.38%",
-          "lot_size": null,
-          "reported_quantity": 5683.0,
-          "quantity_unit": "股",
-          "previous_shares": 2954,
-          "delta_shares": 2729,
-          "delta_lots": null
-        }
-      ]
     }
   ],
-  "previous_date": "20261207",
+  "previous_date": "20261208",
   "official_url": "https://www.twse.com.tw/zh/products/securities/etf/products/active-list.html",
   "holdings": [
     {
       "code": "2330",
       "name": "台積電",
       "shares": 290000,
-      "weight": "9.19%",
+      "weight": "9.2%",
       "lot_size": 1000,
       "reported_quantity": 290000.0,
       "quantity_unit": "股"
@@ -279,7 +158,7 @@
       "code": "6857 JP",
       "name": "Advantest Corp",
       "shares": 55200,
-      "weight": "4.72%",
+      "weight": "4.53%",
       "lot_size": null,
       "reported_quantity": 55200.0,
       "quantity_unit": "股"
@@ -288,7 +167,7 @@
       "code": "3443",
       "name": "創意",
       "shares": 43000,
-      "weight": "4.09%",
+      "weight": "4.31%",
       "lot_size": 1000,
       "reported_quantity": 43000.0,
       "quantity_unit": "股"
@@ -297,34 +176,34 @@
       "code": "3017",
       "name": "奇鋐",
       "shares": 81000,
-      "weight": "3.15%",
+      "weight": "3.08%",
       "lot_size": 1000,
       "reported_quantity": 81000.0,
-      "quantity_unit": "股"
-    },
-    {
-      "code": "2454",
-      "name": "聯發科",
-      "shares": 55000,
-      "weight": "3.09%",
-      "lot_size": 1000,
-      "reported_quantity": 55000.0,
       "quantity_unit": "股"
     },
     {
       "code": "3008",
       "name": "大立光",
       "shares": 47000,
-      "weight": "2.96%",
+      "weight": "3.02%",
       "lot_size": 1000,
       "reported_quantity": 47000.0,
+      "quantity_unit": "股"
+    },
+    {
+      "code": "2454",
+      "name": "聯發科",
+      "shares": 55000,
+      "weight": "2.97%",
+      "lot_size": 1000,
+      "reported_quantity": 55000.0,
       "quantity_unit": "股"
     },
     {
       "code": "2383",
       "name": "台光電",
       "shares": 49000,
-      "weight": "2.9%",
+      "weight": "2.87%",
       "lot_size": 1000,
       "reported_quantity": 49000.0,
       "quantity_unit": "股"
@@ -333,7 +212,7 @@
       "code": "000660 KS",
       "name": "SK Hynix Inc",
       "shares": 5683,
-      "weight": "2.68%",
+      "weight": "2.61%",
       "lot_size": null,
       "reported_quantity": 5683.0,
       "quantity_unit": "股"
@@ -342,7 +221,7 @@
       "code": "002463 C2",
       "name": "WUS Printed Circuit Kunshan Co Ltd",
       "shares": 435600,
-      "weight": "2.59%",
+      "weight": "2.54%",
       "lot_size": null,
       "reported_quantity": 435600.0,
       "quantity_unit": "股"
@@ -351,7 +230,7 @@
       "code": "3436 JP",
       "name": "SUMCO Corp",
       "shares": 360100,
-      "weight": "2.51%",
+      "weight": "2.44%",
       "lot_size": null,
       "reported_quantity": 360100.0,
       "quantity_unit": "股"
@@ -360,7 +239,7 @@
       "code": "1303",
       "name": "南亞",
       "shares": 678000,
-      "weight": "2.35%",
+      "weight": "2.42%",
       "lot_size": 1000,
       "reported_quantity": 678000.0,
       "quantity_unit": "股"
@@ -369,61 +248,79 @@
       "code": "005930 KS",
       "name": "Samsung Electronics Co Ltd",
       "shares": 31047,
-      "weight": "2.16%",
+      "weight": "2.12%",
       "lot_size": null,
       "reported_quantity": 31047.0,
-      "quantity_unit": "股"
-    },
-    {
-      "code": "3653",
-      "name": "健策",
-      "shares": 29000,
-      "weight": "2.1%",
-      "lot_size": 1000,
-      "reported_quantity": 29000.0,
       "quantity_unit": "股"
     },
     {
       "code": "AVGO US",
       "name": "Broadcom Inc",
       "shares": 13000,
-      "weight": "1.99%",
+      "weight": "2.03%",
       "lot_size": null,
       "reported_quantity": 13000.0,
       "quantity_unit": "股"
     },
     {
-      "code": "6805",
-      "name": "富世達",
-      "shares": 78000,
-      "weight": "1.88%",
+      "code": "3653",
+      "name": "健策",
+      "shares": 29000,
+      "weight": "2.01%",
       "lot_size": 1000,
-      "reported_quantity": 78000.0,
-      "quantity_unit": "股"
-    },
-    {
-      "code": "1347 HK",
-      "name": "Hua Hong Semiconductor Ltd",
-      "shares": 377000,
-      "weight": "1.85%",
-      "lot_size": null,
-      "reported_quantity": 377000.0,
+      "reported_quantity": 29000.0,
       "quantity_unit": "股"
     },
     {
       "code": "INTC US",
       "name": "Intel Corp",
       "shares": 67800,
-      "weight": "1.84%",
+      "weight": "1.93%",
       "lot_size": null,
       "reported_quantity": 67800.0,
+      "quantity_unit": "股"
+    },
+    {
+      "code": "1347 HK",
+      "name": "Hua Hong Semiconductor Ltd",
+      "shares": 377000,
+      "weight": "1.88%",
+      "lot_size": null,
+      "reported_quantity": 377000.0,
+      "quantity_unit": "股"
+    },
+    {
+      "code": "6805",
+      "name": "富世達",
+      "shares": 78000,
+      "weight": "1.82%",
+      "lot_size": 1000,
+      "reported_quantity": 78000.0,
+      "quantity_unit": "股"
+    },
+    {
+      "code": "AMD US",
+      "name": "Advanced Micro Devices Inc",
+      "shares": 8380,
+      "weight": "1.81%",
+      "lot_size": null,
+      "reported_quantity": 8380.0,
+      "quantity_unit": "股"
+    },
+    {
+      "code": "8996",
+      "name": "高力",
+      "shares": 97000,
+      "weight": "1.77%",
+      "lot_size": 1000,
+      "reported_quantity": 97000.0,
       "quantity_unit": "股"
     },
     {
       "code": "3711",
       "name": "日月光投控",
       "shares": 220000,
-      "weight": "1.76%",
+      "weight": "1.73%",
       "lot_size": 1000,
       "reported_quantity": 220000.0,
       "quantity_unit": "股"
@@ -432,27 +329,9 @@
       "code": "2308",
       "name": "台達電",
       "shares": 109000,
-      "weight": "1.74%",
+      "weight": "1.7%",
       "lot_size": 1000,
       "reported_quantity": 109000.0,
-      "quantity_unit": "股"
-    },
-    {
-      "code": "8996",
-      "name": "高力",
-      "shares": 97000,
-      "weight": "1.74%",
-      "lot_size": 1000,
-      "reported_quantity": 97000.0,
-      "quantity_unit": "股"
-    },
-    {
-      "code": "AMD US",
-      "name": "Advanced Micro Devices Inc",
-      "shares": 8380,
-      "weight": "1.72%",
-      "lot_size": null,
-      "reported_quantity": 8380.0,
       "quantity_unit": "股"
     },
     {
@@ -468,25 +347,25 @@
       "code": "5274",
       "name": "信驊",
       "shares": 9000,
-      "weight": "1.5%",
+      "weight": "1.54%",
       "lot_size": 1000,
       "reported_quantity": 9000.0,
       "quantity_unit": "股"
     },
     {
-      "code": "6187",
-      "name": "萬潤",
-      "shares": 127000,
-      "weight": "1.42%",
+      "code": "2345",
+      "name": "智邦",
+      "shares": 60000,
+      "weight": "1.49%",
       "lot_size": 1000,
-      "reported_quantity": 127000.0,
+      "reported_quantity": 60000.0,
       "quantity_unit": "股"
     },
     {
       "code": "NVDA US",
       "name": "NVIDIA Corp",
       "shares": 22300,
-      "weight": "1.42%",
+      "weight": "1.46%",
       "lot_size": null,
       "reported_quantity": 22300.0,
       "quantity_unit": "股"
@@ -495,34 +374,43 @@
       "code": "MRVL US",
       "name": "Marvell Technology Inc",
       "shares": 19000,
-      "weight": "1.37%",
+      "weight": "1.44%",
       "lot_size": null,
       "reported_quantity": 19000.0,
+      "quantity_unit": "股"
+    },
+    {
+      "code": "6187",
+      "name": "萬潤",
+      "shares": 127000,
+      "weight": "1.41%",
+      "lot_size": 1000,
+      "reported_quantity": 127000.0,
       "quantity_unit": "股"
     },
     {
       "code": "4958",
       "name": "臻鼎-KY",
       "shares": 250000,
-      "weight": "1.36%",
+      "weight": "1.33%",
       "lot_size": 1000,
       "reported_quantity": 250000.0,
       "quantity_unit": "股"
     },
     {
-      "code": "2345",
-      "name": "智邦",
-      "shares": 60000,
-      "weight": "1.35%",
+      "code": "3529",
+      "name": "力旺",
+      "shares": 27000,
+      "weight": "1.26%",
       "lot_size": 1000,
-      "reported_quantity": 60000.0,
+      "reported_quantity": 27000.0,
       "quantity_unit": "股"
     },
     {
       "code": "6723 JP",
       "name": "Renesas Electronics Corp",
       "shares": 144800,
-      "weight": "1.23%",
+      "weight": "1.19%",
       "lot_size": null,
       "reported_quantity": 144800.0,
       "quantity_unit": "股"
@@ -531,25 +419,16 @@
       "code": "4062 JP",
       "name": "Ibiden Co Ltd",
       "shares": 67000,
-      "weight": "1.21%",
+      "weight": "1.18%",
       "lot_size": null,
       "reported_quantity": 67000.0,
-      "quantity_unit": "股"
-    },
-    {
-      "code": "3529",
-      "name": "力旺",
-      "shares": 27000,
-      "weight": "1.18%",
-      "lot_size": 1000,
-      "reported_quantity": 27000.0,
       "quantity_unit": "股"
     },
     {
       "code": "6981 JP",
       "name": "Murata Manufacturing Co Ltd",
       "shares": 69600,
-      "weight": "1.17%",
+      "weight": "1.15%",
       "lot_size": null,
       "reported_quantity": 69600.0,
       "quantity_unit": "股"
@@ -558,7 +437,7 @@
       "code": "6223",
       "name": "旺矽",
       "shares": 18000,
-      "weight": "1.13%",
+      "weight": "1.08%",
       "lot_size": 1000,
       "reported_quantity": 18000.0,
       "quantity_unit": "股"
@@ -567,7 +446,7 @@
       "code": "7741 JP",
       "name": "Hoya Corp",
       "shares": 13000,
-      "weight": "1%",
+      "weight": "0.99%",
       "lot_size": null,
       "reported_quantity": 13000.0,
       "quantity_unit": "股"
@@ -576,43 +455,34 @@
       "code": "GLW US",
       "name": "Corning Inc",
       "shares": 18200,
-      "weight": "0.95%",
+      "weight": "0.98%",
       "lot_size": null,
       "reported_quantity": 18200.0,
-      "quantity_unit": "股"
-    },
-    {
-      "code": "8046",
-      "name": "南電",
-      "shares": 94000,
-      "weight": "0.93%",
-      "lot_size": 1000,
-      "reported_quantity": 94000.0,
       "quantity_unit": "股"
     },
     {
       "code": "LITE US",
       "name": "Lumentum Holdings Inc",
       "shares": 3400,
-      "weight": "0.93%",
+      "weight": "0.98%",
       "lot_size": null,
       "reported_quantity": 3400.0,
       "quantity_unit": "股"
     },
     {
-      "code": "8035 JP",
-      "name": "Tokyo Electron Ltd",
-      "shares": 34400,
-      "weight": "0.92%",
-      "lot_size": null,
-      "reported_quantity": 34400.0,
+      "code": "8046",
+      "name": "南電",
+      "shares": 94000,
+      "weight": "0.91%",
+      "lot_size": 1000,
+      "reported_quantity": 94000.0,
       "quantity_unit": "股"
     },
     {
       "code": "TXN US",
       "name": "Texas Instruments Inc",
       "shares": 6400,
-      "weight": "0.87%",
+      "weight": "0.9%",
       "lot_size": null,
       "reported_quantity": 6400.0,
       "quantity_unit": "股"
@@ -621,34 +491,43 @@
       "code": "6415",
       "name": "矽力*-KY",
       "shares": 185000,
-      "weight": "0.86%",
+      "weight": "0.85%",
       "lot_size": 1000,
       "reported_quantity": 185000.0,
       "quantity_unit": "股"
     },
     {
-      "code": "3189",
-      "name": "景碩",
-      "shares": 108000,
-      "weight": "0.8%",
-      "lot_size": 1000,
-      "reported_quantity": 108000.0,
+      "code": "8035 JP",
+      "name": "Tokyo Electron Ltd",
+      "shares": 34400,
+      "weight": "0.85%",
+      "lot_size": null,
+      "reported_quantity": 34400.0,
       "quantity_unit": "股"
     },
     {
       "code": "4004 JP",
       "name": "Resonac Holdings Corp",
       "shares": 19000,
-      "weight": "0.8%",
+      "weight": "0.81%",
       "lot_size": null,
       "reported_quantity": 19000.0,
+      "quantity_unit": "股"
+    },
+    {
+      "code": "3189",
+      "name": "景碩",
+      "shares": 108000,
+      "weight": "0.78%",
+      "lot_size": 1000,
+      "reported_quantity": 108000.0,
       "quantity_unit": "股"
     },
     {
       "code": "SMTC US",
       "name": "Semtech Corp",
       "shares": 14700,
-      "weight": "0.72%",
+      "weight": "0.76%",
       "lot_size": null,
       "reported_quantity": 14700.0,
       "quantity_unit": "股"
@@ -657,7 +536,7 @@
       "code": "2059",
       "name": "川湖",
       "shares": 7275,
-      "weight": "0.71%",
+      "weight": "0.7%",
       "lot_size": 1000,
       "reported_quantity": 7275.0,
       "quantity_unit": "股"
@@ -666,7 +545,7 @@
       "code": "SITM US",
       "name": "SiTime Corp",
       "shares": 9840,
-      "weight": "0.64%",
+      "weight": "0.69%",
       "lot_size": null,
       "reported_quantity": 9840.0,
       "quantity_unit": "股"
@@ -675,7 +554,7 @@
       "code": "2360",
       "name": "致茂",
       "shares": 34000,
-      "weight": "0.58%",
+      "weight": "0.57%",
       "lot_size": 1000,
       "reported_quantity": 34000.0,
       "quantity_unit": "股"
@@ -684,7 +563,7 @@
       "code": "6669",
       "name": "緯穎",
       "shares": 24000,
-      "weight": "0.54%",
+      "weight": "0.53%",
       "lot_size": 1000,
       "reported_quantity": 24000.0,
       "quantity_unit": "股"
@@ -693,7 +572,7 @@
       "code": "5803 JP",
       "name": "Fujikura Ltd",
       "shares": 71000,
-      "weight": "0.53%",
+      "weight": "0.52%",
       "lot_size": null,
       "reported_quantity": 71000.0,
       "quantity_unit": "股"
@@ -702,7 +581,7 @@
       "code": "6715",
       "name": "嘉基",
       "shares": 130000,
-      "weight": "0.53%",
+      "weight": "0.5%",
       "lot_size": 1000,
       "reported_quantity": 130000.0,
       "quantity_unit": "股"
@@ -720,7 +599,7 @@
       "code": "3081",
       "name": "聯亞",
       "shares": 16000,
-      "weight": "0.39%",
+      "weight": "0.41%",
       "lot_size": 1000,
       "reported_quantity": 16000.0,
       "quantity_unit": "股"
@@ -729,7 +608,7 @@
       "code": "6274",
       "name": "台燿",
       "shares": 36000,
-      "weight": "0.37%",
+      "weight": "0.35%",
       "lot_size": 1000,
       "reported_quantity": 36000.0,
       "quantity_unit": "股"
