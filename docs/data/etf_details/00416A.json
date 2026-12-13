@@ -1,7 +1,7 @@
 {
   "code": "00416A",
   "name": "主動台新臺灣中小",
-  "asof": "20261212",
+  "asof": "20261213",
   "data_status": "fresh",
   "source_kind": "official",
   "source_name": "投信官方持股頁",
@@ -9,6 +9,13 @@
   "date_basis": "crawl_date",
   "unchanged": true,
   "history": [
+    {
+      "date": "20261213",
+      "previous_date": "20261212",
+      "status": "unchanged",
+      "comparable": false,
+      "changes": []
+    },
     {
       "date": "20261212",
       "previous_date": "20261211",
@@ -280,16 +287,9 @@
           "delta_lots": -73.0
         }
       ]
-    },
-    {
-      "date": "20261202",
-      "previous_date": "20261201",
-      "status": "changed",
-      "comparable": true,
-      "changes": []
     }
   ],
-  "previous_date": "20261211",
+  "previous_date": "20261212",
   "official_url": "https://www.tsit.com.tw/ETF/Home/ETFSeriesDetail/00416A",
   "holdings": [
     {

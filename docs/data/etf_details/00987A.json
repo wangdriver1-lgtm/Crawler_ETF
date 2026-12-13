@@ -1,7 +1,7 @@
 {
   "code": "00987A",
   "name": "主動台新優勢成長",
-  "asof": "20261212",
+  "asof": "20261213",
   "data_status": "fresh",
   "source_kind": "official",
   "source_name": "投信官方持股頁",
@@ -9,6 +9,13 @@
   "date_basis": "crawl_date",
   "unchanged": true,
   "history": [
+    {
+      "date": "20261213",
+      "previous_date": "20261212",
+      "status": "unchanged",
+      "comparable": false,
+      "changes": []
+    },
     {
       "date": "20261212",
       "previous_date": "20261211",
@@ -209,41 +216,9 @@
           "delta_lots": 4.0
         }
       ]
-    },
-    {
-      "date": "20261126",
-      "previous_date": "20261125",
-      "status": "changed",
-      "comparable": true,
-      "changes": [
-        {
-          "code": "1303",
-          "name": "南亞",
-          "shares": 120000,
-          "weight": "1.5692%",
-          "lot_size": 1000,
-          "reported_quantity": 120000.0,
-          "quantity_unit": "股",
-          "previous_shares": 0,
-          "delta_shares": 120000,
-          "delta_lots": 120.0
-        },
-        {
-          "code": "6274",
-          "name": "台燿",
-          "shares": 37000,
-          "weight": "1.5744%",
-          "lot_size": 1000,
-          "reported_quantity": 37000.0,
-          "quantity_unit": "股",
-          "previous_shares": 75000,
-          "delta_shares": -38000,
-          "delta_lots": -38.0
-        }
-      ]
     }
   ],
-  "previous_date": "20261211",
+  "previous_date": "20261212",
   "official_url": "https://www.tsit.com.tw/ETF/Home/ETFSeriesDetail/00987A",
   "holdings": [
     {

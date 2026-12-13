@@ -1,14 +1,21 @@
 {
   "code": "00401A",
   "name": "主動摩根台灣鑫收",
-  "asof": "20261212",
+  "asof": "20261213",
   "data_status": "fresh",
   "source_kind": "official",
   "source_name": "投信官方持股頁",
   "source_url": "https://am.jpmorgan.com/tw/zh/asset-management/twetf/products/jpmorgan-taiwan-taiwan-equity-high-income-active-etf-tw00000401a1#/portfolio",
   "date_basis": "crawl_date",
-  "unchanged": false,
+  "unchanged": true,
   "history": [
+    {
+      "date": "20261213",
+      "previous_date": "20261212",
+      "status": "unchanged",
+      "comparable": false,
+      "changes": []
+    },
     {
       "date": "20261212",
       "previous_date": "20261211",
@@ -242,29 +249,9 @@
       "status": "changed",
       "comparable": true,
       "changes": []
-    },
-    {
-      "date": "20261202",
-      "previous_date": "20261201",
-      "status": "changed",
-      "comparable": true,
-      "changes": [
-        {
-          "code": "2379",
-          "name": "瑞昱半導體",
-          "shares": 120000,
-          "weight": "2.0135%",
-          "lot_size": 1000,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 112000,
-          "delta_shares": 8000,
-          "delta_lots": 8.0
-        }
-      ]
     }
   ],
-  "previous_date": "20261211",
+  "previous_date": "20261212",
   "official_url": "https://am.jpmorgan.com/tw/zh/asset-management/twetf/products/jpmorgan-taiwan-taiwan-equity-high-income-active-etf-tw00000401a1#/portfolio",
   "holdings": [
     {
@@ -763,59 +750,10 @@
       "quantity_unit": null
     }
   ],
-  "changes": [
-    {
-      "code": "2886",
-      "name": "兆豐金融控股",
-      "shares": 2334000,
-      "weight": "2.6478%",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null,
-      "previous_shares": 1906000,
-      "delta_shares": 428000,
-      "delta_lots": 428.0
-    },
-    {
-      "code": "6285",
-      "name": "啟碁科技",
-      "shares": 425000,
-      "weight": "2.042%",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null,
-      "previous_shares": 331000,
-      "delta_shares": 94000,
-      "delta_lots": 94.0
-    },
-    {
-      "code": "2603",
-      "name": "長榮海運",
-      "shares": 424000,
-      "weight": "2.5877%",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null,
-      "previous_shares": 378000,
-      "delta_shares": 46000,
-      "delta_lots": 46.0
-    },
-    {
-      "code": "3661",
-      "name": "世芯-KY",
-      "shares": 10000,
-      "weight": "0.9136%",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null,
-      "previous_shares": 0,
-      "delta_shares": 10000,
-      "delta_lots": 10.0
-    }
-  ],
-  "comparable": true,
-  "added_shares": 578000,
-  "reduced_shares": 0,
+  "changes": [],
+  "comparable": false,
+  "added_shares": null,
+  "reduced_shares": null,
   "comparison_note": "持股快照差異不是實際成交紀錄，可能包含申贖、分割或資料修正；海外持股不換算台股張數。",
   "profit_note": "基金及成分股實際買進成本未提供，無法由持股快照計算基金目前獲利。可另外輸入個人持倉成本試算。"
 }

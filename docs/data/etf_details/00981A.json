@@ -1,14 +1,21 @@
 {
   "code": "00981A",
   "name": "主動統一台股增長",
-  "asof": "20261212",
+  "asof": "20261213",
   "data_status": "fresh",
   "source_kind": "official",
   "source_name": "投信官方持股頁",
   "source_url": "https://www.ezmoney.com.tw/ETF/Fund/Info?fundCode=49YTW",
   "date_basis": "crawl_date",
-  "unchanged": false,
+  "unchanged": true,
   "history": [
+    {
+      "date": "20261213",
+      "previous_date": "20261212",
+      "status": "unchanged",
+      "comparable": false,
+      "changes": []
+    },
     {
       "date": "20261212",
       "previous_date": "20261211",
@@ -305,185 +312,9 @@
           "delta_lots": 100.0
         }
       ]
-    },
-    {
-      "date": "20261202",
-      "previous_date": "20261201",
-      "status": "changed",
-      "comparable": true,
-      "changes": [
-        {
-          "code": "3189",
-          "name": "景碩",
-          "shares": 4811000,
-          "weight": "0.98%",
-          "lot_size": 1000,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 0,
-          "delta_shares": 4811000,
-          "delta_lots": 4811.0
-        },
-        {
-          "code": "8046",
-          "name": "南電",
-          "shares": 690000,
-          "weight": "0.18%",
-          "lot_size": 1000,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 2916000,
-          "delta_shares": -2226000,
-          "delta_lots": -2226.0
-        },
-        {
-          "code": "3711",
-          "name": "日月光投控",
-          "shares": 25561000,
-          "weight": "5.04%",
-          "lot_size": 1000,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 24525000,
-          "delta_shares": 1036000,
-          "delta_lots": 1036.0
-        },
-        {
-          "code": "6669",
-          "name": "緯穎",
-          "shares": 2248561,
-          "weight": "1.22%",
-          "lot_size": 1000,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 3162561,
-          "delta_shares": -914000,
-          "delta_lots": -914.0
-        },
-        {
-          "code": "2383",
-          "name": "台光電",
-          "shares": 5165000,
-          "weight": "7.55%",
-          "lot_size": 1000,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 4256000,
-          "delta_shares": 909000,
-          "delta_lots": 909.0
-        },
-        {
-          "code": "3037",
-          "name": "欣興",
-          "shares": 20432000,
-          "weight": "5.42%",
-          "lot_size": 1000,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 19739000,
-          "delta_shares": 693000,
-          "delta_lots": 693.0
-        },
-        {
-          "code": "3533",
-          "name": "嘉澤",
-          "shares": 372000,
-          "weight": "0.22%",
-          "lot_size": 1000,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 0,
-          "delta_shares": 372000,
-          "delta_lots": 372.0
-        },
-        {
-          "code": "2454",
-          "name": "聯發科",
-          "shares": 6576000,
-          "weight": "9.02%",
-          "lot_size": 1000,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 6316000,
-          "delta_shares": 260000,
-          "delta_lots": 260.0
-        },
-        {
-          "code": "6278",
-          "name": "台表科",
-          "shares": 1651000,
-          "weight": "0.11%",
-          "lot_size": 1000,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 1531000,
-          "delta_shares": 120000,
-          "delta_lots": 120.0
-        },
-        {
-          "code": "3653",
-          "name": "健策",
-          "shares": 2639000,
-          "weight": "4.75%",
-          "lot_size": 1000,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 2552000,
-          "delta_shares": 87000,
-          "delta_lots": 87.0
-        },
-        {
-          "code": "3665",
-          "name": "貿聯-KY",
-          "shares": 4539848,
-          "weight": "2.69%",
-          "lot_size": 1000,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 4489848,
-          "delta_shares": 50000,
-          "delta_lots": 50.0
-        },
-        {
-          "code": "3443",
-          "name": "創意",
-          "shares": 1095000,
-          "weight": "2.44%",
-          "lot_size": 1000,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 1052000,
-          "delta_shares": 43000,
-          "delta_lots": 43.0
-        },
-        {
-          "code": "6510",
-          "name": "精測",
-          "shares": 482000,
-          "weight": "0.45%",
-          "lot_size": 1000,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 470000,
-          "delta_shares": 12000,
-          "delta_lots": 12.0
-        },
-        {
-          "code": "3008",
-          "name": "大立光",
-          "shares": 0,
-          "weight": "0%",
-          "lot_size": 1000,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 2000,
-          "delta_shares": -2000,
-          "delta_lots": -2.0
-        }
-      ]
     }
   ],
-  "previous_date": "20261211",
+  "previous_date": "20261212",
   "official_url": "https://www.ezmoney.com.tw/ETF/Fund/Info?fundCode=49YTW",
   "holdings": [
     {
@@ -937,23 +768,10 @@
       "quantity_unit": null
     }
   ],
-  "changes": [
-    {
-      "code": "2454",
-      "name": "聯發科",
-      "shares": 5673000,
-      "weight": "8.24%",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null,
-      "previous_shares": 6012000,
-      "delta_shares": -339000,
-      "delta_lots": -339.0
-    }
-  ],
-  "comparable": true,
-  "added_shares": 0,
-  "reduced_shares": 339000,
+  "changes": [],
+  "comparable": false,
+  "added_shares": null,
+  "reduced_shares": null,
   "comparison_note": "持股快照差異不是實際成交紀錄，可能包含申贖、分割或資料修正；海外持股不換算台股張數。",
   "profit_note": "基金及成分股實際買進成本未提供，無法由持股快照計算基金目前獲利。可另外輸入個人持倉成本試算。"
 }
