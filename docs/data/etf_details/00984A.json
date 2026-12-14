@@ -1,7 +1,7 @@
 {
   "code": "00984A",
   "name": "主動安聯台灣高息",
-  "asof": "20261213",
+  "asof": "20261214",
   "data_status": "fresh",
   "source_kind": "official",
   "source_name": "投信官方持股頁",
@@ -9,6 +9,13 @@
   "date_basis": "crawl_date",
   "unchanged": true,
   "history": [
+    {
+      "date": "20261214",
+      "previous_date": "20261213",
+      "status": "unchanged",
+      "comparable": false,
+      "changes": []
+    },
     {
       "date": "20261213",
       "previous_date": "20261212",
@@ -217,161 +224,9 @@
           "delta_lots": 49.0
         }
       ]
-    },
-    {
-      "date": "20261203",
-      "previous_date": "20261202",
-      "status": "changed",
-      "comparable": true,
-      "changes": [
-        {
-          "code": "8415",
-          "name": "大國鋼",
-          "shares": 2721000,
-          "weight": "1.41%",
-          "lot_size": 1000,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 1814000,
-          "delta_shares": 907000,
-          "delta_lots": 907.0
-        },
-        {
-          "code": "1802",
-          "name": "台玻",
-          "shares": 2389000,
-          "weight": "1.74%",
-          "lot_size": 1000,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 2242000,
-          "delta_shares": 147000,
-          "delta_lots": 147.0
-        },
-        {
-          "code": "3149",
-          "name": "正達國際",
-          "shares": 1234000,
-          "weight": "0.89%",
-          "lot_size": 1000,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 1180000,
-          "delta_shares": 54000,
-          "delta_lots": 54.0
-        },
-        {
-          "code": "6271",
-          "name": "同欣電子",
-          "shares": 724000,
-          "weight": "1.73%",
-          "lot_size": 1000,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 679000,
-          "delta_shares": 45000,
-          "delta_lots": 45.0
-        },
-        {
-          "code": "6670",
-          "name": "復盛應用",
-          "shares": 436000,
-          "weight": "1.30%",
-          "lot_size": 1000,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 424000,
-          "delta_shares": 12000,
-          "delta_lots": 12.0
-        },
-        {
-          "code": "3105",
-          "name": "穩懋",
-          "shares": 152000,
-          "weight": "0.99%",
-          "lot_size": 1000,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 142000,
-          "delta_shares": 10000,
-          "delta_lots": 10.0
-        },
-        {
-          "code": "3693",
-          "name": "營邦",
-          "shares": 146000,
-          "weight": "0.84%",
-          "lot_size": 1000,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 136000,
-          "delta_shares": 10000,
-          "delta_lots": 10.0
-        },
-        {
-          "code": "9917",
-          "name": "中保",
-          "shares": 413000,
-          "weight": "0.46%",
-          "lot_size": 1000,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 403000,
-          "delta_shares": 10000,
-          "delta_lots": 10.0
-        },
-        {
-          "code": "3443",
-          "name": "創意電子",
-          "shares": 50000,
-          "weight": "3.51%",
-          "lot_size": 1000,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 48000,
-          "delta_shares": 2000,
-          "delta_lots": 2.0
-        },
-        {
-          "code": "5903",
-          "name": "全家商店",
-          "shares": 50000,
-          "weight": "0.10%",
-          "lot_size": 1000,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 48000,
-          "delta_shares": 2000,
-          "delta_lots": 2.0
-        },
-        {
-          "code": "3665",
-          "name": "貿聯-KY",
-          "shares": 33000,
-          "weight": "0.63%",
-          "lot_size": 1000,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 32000,
-          "delta_shares": 1000,
-          "delta_lots": 1.0
-        },
-        {
-          "code": "6531",
-          "name": "愛普科技",
-          "shares": 8000,
-          "weight": "0.05%",
-          "lot_size": 1000,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 7000,
-          "delta_shares": 1000,
-          "delta_lots": 1.0
-        }
-      ]
     }
   ],
-  "previous_date": "20261212",
+  "previous_date": "20261213",
   "official_url": "https://etf.allianzgi.com.tw/etf-info/E0001?tab=4",
   "holdings": [
     {

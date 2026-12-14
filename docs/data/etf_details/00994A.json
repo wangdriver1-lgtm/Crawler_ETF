@@ -1,7 +1,7 @@
 {
   "code": "00994A",
   "name": "主動第一金台股優",
-  "asof": "20261213",
+  "asof": "20261214",
   "data_status": "fresh",
   "source_kind": "official",
   "source_name": "投信官方持股頁",
@@ -9,6 +9,13 @@
   "date_basis": "crawl_date",
   "unchanged": true,
   "history": [
+    {
+      "date": "20261214",
+      "previous_date": "20261213",
+      "status": "unchanged",
+      "comparable": false,
+      "changes": []
+    },
     {
       "date": "20261213",
       "previous_date": "20261212",
@@ -424,113 +431,9 @@
       "status": "changed",
       "comparable": true,
       "changes": []
-    },
-    {
-      "date": "20261203",
-      "previous_date": "20261202",
-      "status": "changed",
-      "comparable": true,
-      "changes": [
-        {
-          "code": "1815",
-          "name": "富喬",
-          "shares": 100000,
-          "weight": "0.42",
-          "lot_size": 1000,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 0,
-          "delta_shares": 100000,
-          "delta_lots": 100.0
-        },
-        {
-          "code": "3231",
-          "name": "緯創",
-          "shares": 0,
-          "weight": "0.50",
-          "lot_size": 1000,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 91000,
-          "delta_shares": -91000,
-          "delta_lots": -91.0
-        },
-        {
-          "code": "2382",
-          "name": "廣達",
-          "shares": 20000,
-          "weight": "0.18",
-          "lot_size": 1000,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 90000,
-          "delta_shares": -70000,
-          "delta_lots": -70.0
-        },
-        {
-          "code": "2308",
-          "name": "台達電",
-          "shares": 40000,
-          "weight": "1.58",
-          "lot_size": 1000,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 20000,
-          "delta_shares": 20000,
-          "delta_lots": 20.0
-        },
-        {
-          "code": "3167",
-          "name": "大量",
-          "shares": 14000,
-          "weight": "0.33",
-          "lot_size": 1000,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 0,
-          "delta_shares": 14000,
-          "delta_lots": 14.0
-        },
-        {
-          "code": "2330",
-          "name": "台積電",
-          "shares": 210000,
-          "weight": "15.59",
-          "lot_size": 1000,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 223000,
-          "delta_shares": -13000,
-          "delta_lots": -13.0
-        },
-        {
-          "code": "2345",
-          "name": "智邦",
-          "shares": 33000,
-          "weight": "1.82",
-          "lot_size": 1000,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 28000,
-          "delta_shares": 5000,
-          "delta_lots": 5.0
-        },
-        {
-          "code": "6223",
-          "name": "旺矽",
-          "shares": 18000,
-          "weight": "2.92",
-          "lot_size": 1000,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 13000,
-          "delta_shares": 5000,
-          "delta_lots": 5.0
-        }
-      ]
     }
   ],
-  "previous_date": "20261212",
+  "previous_date": "20261213",
   "official_url": "https://www.fsitc.com.tw/FundDetail.aspx?ID=182#TabLinkdivEditTab3",
   "holdings": [
     {
@@ -831,18 +734,18 @@
       "quantity_unit": null
     },
     {
-      "code": "3167",
-      "name": "大量",
-      "shares": 14000,
+      "code": "2455",
+      "name": "全新",
+      "shares": 26000,
       "weight": "0.32",
       "lot_size": 1000,
       "reported_quantity": null,
       "quantity_unit": null
     },
     {
-      "code": "2455",
-      "name": "全新",
-      "shares": 26000,
+      "code": "3167",
+      "name": "大量",
+      "shares": 14000,
       "weight": "0.32",
       "lot_size": 1000,
       "reported_quantity": null,
