@@ -1,7 +1,7 @@
 {
   "code": "00988A",
   "name": "主動統一全球創新",
-  "asof": "20261210",
+  "asof": "20261214",
   "data_status": "fresh",
   "source_kind": "backup",
   "source_name": "ETF資訊網（公開持股備援）",
@@ -9,6 +9,110 @@
   "date_basis": "issuer",
   "unchanged": false,
   "history": [
+    {
+      "date": "20261214",
+      "previous_date": "20261210",
+      "status": "changed",
+      "comparable": true,
+      "changes": [
+        {
+          "code": "ANT US",
+          "name": "ANTHROPIC PBC-CL A",
+          "shares": 460157,
+          "weight": "5.52%",
+          "lot_size": null,
+          "reported_quantity": 460157.0,
+          "quantity_unit": "股",
+          "previous_shares": 380157,
+          "delta_shares": 80000,
+          "delta_lots": null
+        },
+        {
+          "code": "6223",
+          "name": "旺矽",
+          "shares": 55000,
+          "weight": "0.64%",
+          "lot_size": 1000,
+          "reported_quantity": 55000.0,
+          "quantity_unit": "股",
+          "previous_shares": 110000,
+          "delta_shares": -55000,
+          "delta_lots": -55.0
+        },
+        {
+          "code": "AMD US",
+          "name": "ADVANCED MICRO DEVICES.amd us(超微半導體公司)",
+          "shares": 40000,
+          "weight": "1.59%",
+          "lot_size": null,
+          "reported_quantity": 40000.0,
+          "quantity_unit": "股",
+          "previous_shares": 80000,
+          "delta_shares": -40000,
+          "delta_lots": null
+        },
+        {
+          "code": "6857 JP",
+          "name": "ADVANTEST CORP",
+          "shares": 30000,
+          "weight": "0.48%",
+          "lot_size": null,
+          "reported_quantity": 30000.0,
+          "quantity_unit": "股",
+          "previous_shares": 60000,
+          "delta_shares": -30000,
+          "delta_lots": null
+        },
+        {
+          "code": "MSFT US",
+          "name": "MICROSOFT CORP(微軟公司)",
+          "shares": 30000,
+          "weight": "1.25%",
+          "lot_size": null,
+          "reported_quantity": 30000.0,
+          "quantity_unit": "股",
+          "previous_shares": 60000,
+          "delta_shares": -30000,
+          "delta_lots": null
+        },
+        {
+          "code": "APP US",
+          "name": "APPLOVIN CORP-CLASS A",
+          "shares": 60000,
+          "weight": "2.52%",
+          "lot_size": null,
+          "reported_quantity": 60000.0,
+          "quantity_unit": "股",
+          "previous_shares": 40000,
+          "delta_shares": 20000,
+          "delta_lots": null
+        },
+        {
+          "code": "META US",
+          "name": "META PLATFORMS INC(Meta平台公司)",
+          "shares": 30000,
+          "weight": "1.93%",
+          "lot_size": null,
+          "reported_quantity": 30000.0,
+          "quantity_unit": "股",
+          "previous_shares": 10000,
+          "delta_shares": 20000,
+          "delta_lots": null
+        },
+        {
+          "code": "PANW US",
+          "name": "PALO ALTO NETWORKS INC",
+          "shares": 148000,
+          "weight": "6.2%",
+          "lot_size": null,
+          "reported_quantity": 148000.0,
+          "quantity_unit": "股",
+          "previous_shares": 140000,
+          "delta_shares": 8000,
+          "delta_lots": null
+        }
+      ]
+    },
     {
       "date": "20261210",
       "previous_date": "20261209",
@@ -559,120 +663,16 @@
           "delta_lots": null
         }
       ]
-    },
-    {
-      "date": "20261125",
-      "previous_date": "20261124",
-      "status": "changed",
-      "comparable": true,
-      "changes": [
-        {
-          "code": "7532 JP",
-          "name": "DON QUIJOTE CO LTD",
-          "shares": 1000000,
-          "weight": "0.52%",
-          "lot_size": null,
-          "reported_quantity": 1000000.0,
-          "quantity_unit": "股",
-          "previous_shares": 500000,
-          "delta_shares": 500000,
-          "delta_lots": null
-        },
-        {
-          "code": "3037",
-          "name": "欣興",
-          "shares": 1350000,
-          "weight": "2.31%",
-          "lot_size": 1000,
-          "reported_quantity": 1350000.0,
-          "quantity_unit": "股",
-          "previous_shares": 1700000,
-          "delta_shares": -350000,
-          "delta_lots": -350.0
-        },
-        {
-          "code": "3665",
-          "name": "貿聯-KY",
-          "shares": 200000,
-          "weight": "0.95%",
-          "lot_size": 1000,
-          "reported_quantity": 200000.0,
-          "quantity_unit": "股",
-          "previous_shares": 0,
-          "delta_shares": 200000,
-          "delta_lots": 200.0
-        },
-        {
-          "code": "BE US",
-          "name": "BLOOM ENERGY CORP- A",
-          "shares": 140000,
-          "weight": "2.08%",
-          "lot_size": null,
-          "reported_quantity": 140000.0,
-          "quantity_unit": "股",
-          "previous_shares": 200000,
-          "delta_shares": -60000,
-          "delta_lots": null
-        },
-        {
-          "code": "SPCX US",
-          "name": "SPACE EXPLORATION TECHN-CL A",
-          "shares": 570000,
-          "weight": "7.05%",
-          "lot_size": null,
-          "reported_quantity": 570000.0,
-          "quantity_unit": "股",
-          "previous_shares": 630000,
-          "delta_shares": -60000,
-          "delta_lots": null
-        },
-        {
-          "code": "IFX GY",
-          "name": "INFINEON TECHNOLOGIES AG",
-          "shares": 0,
-          "weight": "0.22%",
-          "lot_size": null,
-          "reported_quantity": 50000.0,
-          "quantity_unit": "股",
-          "previous_shares": 50000,
-          "delta_shares": -50000,
-          "delta_lots": null
-        },
-        {
-          "code": "2454",
-          "name": "聯發科",
-          "shares": 207000,
-          "weight": "2.21%",
-          "lot_size": 1000,
-          "reported_quantity": 207000.0,
-          "quantity_unit": "股",
-          "previous_shares": 167000,
-          "delta_shares": 40000,
-          "delta_lots": 40.0
-        },
-        {
-          "code": "AMD US",
-          "name": "ADVANCED MICRO DEVICES.amd us(超微半導體公司)",
-          "shares": 80000,
-          "weight": "3.15%",
-          "lot_size": null,
-          "reported_quantity": 80000.0,
-          "quantity_unit": "股",
-          "previous_shares": 110000,
-          "delta_shares": -30000,
-          "delta_lots": null
-        }
-      ]
     }
   ],
-  "previous_date": "20261209",
+  "previous_date": "20261210",
   "official_url": "https://www.twse.com.tw/zh/products/securities/etf/products/active-list.html",
   "holdings": [
     {
       "code": "SPCX US",
       "name": "SPACE EXPLORATION TECHN-CL A",
       "shares": 630000,
-      "weight": "8.25%",
+      "weight": "9.01%",
       "lot_size": null,
       "reported_quantity": 630000.0,
       "quantity_unit": "股"
@@ -681,7 +681,7 @@
       "code": "PLTR US",
       "name": "PALANTIR TECHNOLOGIES INC-A",
       "shares": 410000,
-      "weight": "6.98%",
+      "weight": "7.02%",
       "lot_size": null,
       "reported_quantity": 410000.0,
       "quantity_unit": "股"
@@ -689,17 +689,35 @@
     {
       "code": "PANW US",
       "name": "PALO ALTO NETWORKS INC",
-      "shares": 140000,
-      "weight": "5.78%",
+      "shares": 148000,
+      "weight": "6.2%",
       "lot_size": null,
-      "reported_quantity": 140000.0,
+      "reported_quantity": 148000.0,
+      "quantity_unit": "股"
+    },
+    {
+      "code": "ANT US",
+      "name": "ANTHROPIC PBC-CL A",
+      "shares": 460157,
+      "weight": "5.52%",
+      "lot_size": null,
+      "reported_quantity": 460157.0,
+      "quantity_unit": "股"
+    },
+    {
+      "code": "AMZN US",
+      "name": "AMAZON.COM INC(亞馬遜公司)",
+      "shares": 190000,
+      "weight": "4.69%",
+      "lot_size": null,
+      "reported_quantity": 190000.0,
       "quantity_unit": "股"
     },
     {
       "code": "NTSK US",
       "name": "NETSKOPE INC-CL A",
       "shares": 1400000,
-      "weight": "4.54%",
+      "weight": "4.47%",
       "lot_size": null,
       "reported_quantity": 1400000.0,
       "quantity_unit": "股"
@@ -708,34 +726,16 @@
       "code": "3443",
       "name": "創意",
       "shares": 240000,
-      "weight": "4.49%",
+      "weight": "4.23%",
       "lot_size": 1000,
       "reported_quantity": 240000.0,
-      "quantity_unit": "股"
-    },
-    {
-      "code": "AMZN US",
-      "name": "AMAZON.COM INC(亞馬遜公司)",
-      "shares": 190000,
-      "weight": "4.47%",
-      "lot_size": null,
-      "reported_quantity": 190000.0,
-      "quantity_unit": "股"
-    },
-    {
-      "code": "ANT US",
-      "name": "ANTHROPIC PBC-CL A",
-      "shares": 380157,
-      "weight": "4.16%",
-      "lot_size": null,
-      "reported_quantity": 380157.0,
       "quantity_unit": "股"
     },
     {
       "code": "3017",
       "name": "奇鋐",
       "shares": 550000,
-      "weight": "3.97%",
+      "weight": "3.78%",
       "lot_size": 1000,
       "reported_quantity": 550000.0,
       "quantity_unit": "股"
@@ -744,61 +744,34 @@
       "code": "NET US",
       "name": "CLOUDFLARE INC - CLASS A",
       "shares": 120000,
-      "weight": "3.73%",
+      "weight": "3.64%",
       "lot_size": null,
       "reported_quantity": 120000.0,
-      "quantity_unit": "股"
-    },
-    {
-      "code": "BE US",
-      "name": "BLOOM ENERGY CORP- A",
-      "shares": 210000,
-      "weight": "3.56%",
-      "lot_size": null,
-      "reported_quantity": 210000.0,
       "quantity_unit": "股"
     },
     {
       "code": "OKTA US",
       "name": "OKTA INC",
       "shares": 190000,
-      "weight": "3.51%",
+      "weight": "3.63%",
       "lot_size": null,
       "reported_quantity": 190000.0,
       "quantity_unit": "股"
     },
     {
-      "code": "1303",
-      "name": "南亞",
-      "shares": 4800000,
-      "weight": "3.38%",
-      "lot_size": 1000,
-      "reported_quantity": 4800000.0,
-      "quantity_unit": "股"
-    },
-    {
-      "code": "AMD US",
-      "name": "ADVANCED MICRO DEVICES.amd us(超微半導體公司)",
-      "shares": 80000,
-      "weight": "3.07%",
+      "code": "BE US",
+      "name": "BLOOM ENERGY CORP- A",
+      "shares": 210000,
+      "weight": "3.61%",
       "lot_size": null,
-      "reported_quantity": 80000.0,
-      "quantity_unit": "股"
-    },
-    {
-      "code": "3037",
-      "name": "欣興",
-      "shares": 1564000,
-      "weight": "2.99%",
-      "lot_size": 1000,
-      "reported_quantity": 1564000.0,
+      "reported_quantity": 210000.0,
       "quantity_unit": "股"
     },
     {
       "code": "COHR US",
       "name": "COHERENT INC",
       "shares": 130569,
-      "weight": "2.94%",
+      "weight": "3.21%",
       "lot_size": null,
       "reported_quantity": 130569.0,
       "quantity_unit": "股"
@@ -807,25 +780,34 @@
       "code": "CRWD US",
       "name": "CROWDSTRIKE HOLDINGS INC - A",
       "shares": 130000,
-      "weight": "2.87%",
+      "weight": "2.88%",
       "lot_size": null,
       "reported_quantity": 130000.0,
       "quantity_unit": "股"
     },
     {
-      "code": "009150 KS",
-      "name": "Samsung Electro-Mechanics co(009150 ks)",
-      "shares": 36000,
-      "weight": "2.5%",
-      "lot_size": null,
-      "reported_quantity": 36000.0,
+      "code": "1303",
+      "name": "南亞",
+      "shares": 4800000,
+      "weight": "2.85%",
+      "lot_size": 1000,
+      "reported_quantity": 4800000.0,
       "quantity_unit": "股"
     },
     {
-      "code": "MSFT US",
-      "name": "MICROSOFT CORP(微軟公司)",
+      "code": "3037",
+      "name": "欣興",
+      "shares": 1564000,
+      "weight": "2.79%",
+      "lot_size": 1000,
+      "reported_quantity": 1564000.0,
+      "quantity_unit": "股"
+    },
+    {
+      "code": "APP US",
+      "name": "APPLOVIN CORP-CLASS A",
       "shares": 60000,
-      "weight": "2.49%",
+      "weight": "2.52%",
       "lot_size": null,
       "reported_quantity": 60000.0,
       "quantity_unit": "股"
@@ -840,10 +822,19 @@
       "quantity_unit": "股"
     },
     {
+      "code": "009150 KS",
+      "name": "Samsung Electro-Mechanics co(009150 ks)",
+      "shares": 36000,
+      "weight": "2.43%",
+      "lot_size": null,
+      "reported_quantity": 36000.0,
+      "quantity_unit": "股"
+    },
+    {
       "code": "3711",
       "name": "日月光投控",
       "shares": 1500000,
-      "weight": "2.29%",
+      "weight": "2.23%",
       "lot_size": 1000,
       "reported_quantity": 1500000.0,
       "quantity_unit": "股"
@@ -852,52 +843,61 @@
       "code": "MRNA US",
       "name": "MODERNA INC",
       "shares": 100000,
-      "weight": "2.25%",
+      "weight": "2.21%",
       "lot_size": null,
       "reported_quantity": 100000.0,
-      "quantity_unit": "股"
-    },
-    {
-      "code": "2454",
-      "name": "聯發科",
-      "shares": 207000,
-      "weight": "2.24%",
-      "lot_size": 1000,
-      "reported_quantity": 207000.0,
       "quantity_unit": "股"
     },
     {
       "code": "SNOW US",
       "name": "SNOWFLAKE INC-CLASS A(Snowflake公司)",
       "shares": 80000,
-      "weight": "2.1%",
+      "weight": "2.17%",
       "lot_size": null,
       "reported_quantity": 80000.0,
       "quantity_unit": "股"
     },
     {
-      "code": "APP US",
-      "name": "APPLOVIN CORP-CLASS A",
+      "code": "2454",
+      "name": "聯發科",
+      "shares": 207000,
+      "weight": "2.1%",
+      "lot_size": 1000,
+      "reported_quantity": 207000.0,
+      "quantity_unit": "股"
+    },
+    {
+      "code": "META US",
+      "name": "META PLATFORMS INC(Meta平台公司)",
+      "shares": 30000,
+      "weight": "1.93%",
+      "lot_size": null,
+      "reported_quantity": 30000.0,
+      "quantity_unit": "股"
+    },
+    {
+      "code": "AMD US",
+      "name": "ADVANCED MICRO DEVICES.amd us(超微半導體公司)",
       "shares": 40000,
-      "weight": "1.65%",
+      "weight": "1.59%",
       "lot_size": null,
       "reported_quantity": 40000.0,
       "quantity_unit": "股"
     },
     {
-      "code": "6223",
-      "name": "旺矽",
-      "shares": 110000,
-      "weight": "1.38%",
-      "lot_size": 1000,
-      "reported_quantity": 110000.0,
+      "code": "MSFT US",
+      "name": "MICROSOFT CORP(微軟公司)",
+      "shares": 30000,
+      "weight": "1.25%",
+      "lot_size": null,
+      "reported_quantity": 30000.0,
       "quantity_unit": "股"
     },
     {
       "code": "2383",
       "name": "台光電",
       "shares": 110000,
-      "weight": "1.24%",
+      "weight": "1.19%",
       "lot_size": 1000,
       "reported_quantity": 110000.0,
       "quantity_unit": "股"
@@ -906,34 +906,25 @@
       "code": "GOOGL US",
       "name": "ALPHABET INC-CL A(Alphabet公司)",
       "shares": 44000,
-      "weight": "1.13%",
+      "weight": "1.14%",
       "lot_size": null,
       "reported_quantity": 44000.0,
       "quantity_unit": "股"
     },
     {
-      "code": "6857 JP",
-      "name": "ADVANTEST CORP",
-      "shares": 60000,
-      "weight": "0.95%",
-      "lot_size": null,
-      "reported_quantity": 60000.0,
-      "quantity_unit": "股"
-    },
-    {
-      "code": "META US",
-      "name": "META PLATFORMS INC(Meta平台公司)",
-      "shares": 10000,
-      "weight": "0.61%",
-      "lot_size": null,
-      "reported_quantity": 10000.0,
+      "code": "6223",
+      "name": "旺矽",
+      "shares": 55000,
+      "weight": "0.64%",
+      "lot_size": 1000,
+      "reported_quantity": 55000.0,
       "quantity_unit": "股"
     },
     {
       "code": "3697 JP",
       "name": "SHIFT INC",
       "shares": 800000,
-      "weight": "0.59%",
+      "weight": "0.54%",
       "lot_size": null,
       "reported_quantity": 800000.0,
       "quantity_unit": "股"
@@ -942,29 +933,122 @@
       "code": "007660 KS",
       "name": "ISUPETASYS CO LTD",
       "shares": 90000,
-      "weight": "0.52%",
+      "weight": "0.5%",
       "lot_size": null,
       "reported_quantity": 90000.0,
+      "quantity_unit": "股"
+    },
+    {
+      "code": "6857 JP",
+      "name": "ADVANTEST CORP",
+      "shares": 30000,
+      "weight": "0.48%",
+      "lot_size": null,
+      "reported_quantity": 30000.0,
       "quantity_unit": "股"
     }
   ],
   "changes": [
     {
-      "code": "TSLA US",
-      "name": "TESLA INC(特斯拉公司)",
-      "shares": 0,
-      "weight": "1.93%",
+      "code": "ANT US",
+      "name": "ANTHROPIC PBC-CL A",
+      "shares": 460157,
+      "weight": "5.52%",
+      "lot_size": null,
+      "reported_quantity": 460157.0,
+      "quantity_unit": "股",
+      "previous_shares": 380157,
+      "delta_shares": 80000,
+      "delta_lots": null
+    },
+    {
+      "code": "6223",
+      "name": "旺矽",
+      "shares": 55000,
+      "weight": "0.64%",
+      "lot_size": 1000,
+      "reported_quantity": 55000.0,
+      "quantity_unit": "股",
+      "previous_shares": 110000,
+      "delta_shares": -55000,
+      "delta_lots": -55.0
+    },
+    {
+      "code": "AMD US",
+      "name": "ADVANCED MICRO DEVICES.amd us(超微半導體公司)",
+      "shares": 40000,
+      "weight": "1.59%",
+      "lot_size": null,
+      "reported_quantity": 40000.0,
+      "quantity_unit": "股",
+      "previous_shares": 80000,
+      "delta_shares": -40000,
+      "delta_lots": null
+    },
+    {
+      "code": "6857 JP",
+      "name": "ADVANTEST CORP",
+      "shares": 30000,
+      "weight": "0.48%",
+      "lot_size": null,
+      "reported_quantity": 30000.0,
+      "quantity_unit": "股",
+      "previous_shares": 60000,
+      "delta_shares": -30000,
+      "delta_lots": null
+    },
+    {
+      "code": "MSFT US",
+      "name": "MICROSOFT CORP(微軟公司)",
+      "shares": 30000,
+      "weight": "1.25%",
+      "lot_size": null,
+      "reported_quantity": 30000.0,
+      "quantity_unit": "股",
+      "previous_shares": 60000,
+      "delta_shares": -30000,
+      "delta_lots": null
+    },
+    {
+      "code": "APP US",
+      "name": "APPLOVIN CORP-CLASS A",
+      "shares": 60000,
+      "weight": "2.52%",
       "lot_size": null,
       "reported_quantity": 60000.0,
       "quantity_unit": "股",
-      "previous_shares": 60000,
-      "delta_shares": -60000,
+      "previous_shares": 40000,
+      "delta_shares": 20000,
+      "delta_lots": null
+    },
+    {
+      "code": "META US",
+      "name": "META PLATFORMS INC(Meta平台公司)",
+      "shares": 30000,
+      "weight": "1.93%",
+      "lot_size": null,
+      "reported_quantity": 30000.0,
+      "quantity_unit": "股",
+      "previous_shares": 10000,
+      "delta_shares": 20000,
+      "delta_lots": null
+    },
+    {
+      "code": "PANW US",
+      "name": "PALO ALTO NETWORKS INC",
+      "shares": 148000,
+      "weight": "6.2%",
+      "lot_size": null,
+      "reported_quantity": 148000.0,
+      "quantity_unit": "股",
+      "previous_shares": 140000,
+      "delta_shares": 8000,
       "delta_lots": null
     }
   ],
   "comparable": true,
-  "added_shares": 0,
-  "reduced_shares": 60000,
+  "added_shares": 128000,
+  "reduced_shares": 155000,
   "comparison_note": "持股快照差異不是實際成交紀錄，可能包含申贖、分割或資料修正；海外持股不換算台股張數。",
   "profit_note": "基金及成分股實際買進成本未提供，無法由持股快照計算基金目前獲利。可另外輸入個人持倉成本試算。"
 }
