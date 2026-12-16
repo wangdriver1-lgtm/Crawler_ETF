@@ -1,14 +1,21 @@
 {
   "code": "00401A",
   "name": "主動摩根台灣鑫收",
-  "asof": "20261215",
+  "asof": "20261216",
   "data_status": "fresh",
   "source_kind": "official",
   "source_name": "投信官方持股頁",
   "source_url": "https://am.jpmorgan.com/tw/zh/asset-management/twetf/products/jpmorgan-taiwan-taiwan-equity-high-income-active-etf-tw00000401a1#/portfolio",
   "date_basis": "crawl_date",
-  "unchanged": false,
+  "unchanged": true,
   "history": [
+    {
+      "date": "20261216",
+      "previous_date": "20261215",
+      "status": "unchanged",
+      "comparable": false,
+      "changes": []
+    },
     {
       "date": "20261215",
       "previous_date": "20261214",
@@ -303,16 +310,9 @@
       "status": "unchanged",
       "comparable": false,
       "changes": []
-    },
-    {
-      "date": "20261206",
-      "previous_date": "20261205",
-      "status": "unchanged",
-      "comparable": false,
-      "changes": []
     }
   ],
-  "previous_date": "20261214",
+  "previous_date": "20261215",
   "official_url": "https://am.jpmorgan.com/tw/zh/asset-management/twetf/products/jpmorgan-taiwan-taiwan-equity-high-income-active-etf-tw00000401a1#/portfolio",
   "holdings": [
     {
@@ -811,71 +811,10 @@
       "quantity_unit": null
     }
   ],
-  "changes": [
-    {
-      "code": "6187",
-      "name": "萬潤科技",
-      "shares": 39000,
-      "weight": "0.6597%",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null,
-      "previous_shares": 61000,
-      "delta_shares": -22000,
-      "delta_lots": -22.0
-    },
-    {
-      "code": "2327",
-      "name": "國巨",
-      "shares": 34000,
-      "weight": "0.2824%",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null,
-      "previous_shares": 46000,
-      "delta_shares": -12000,
-      "delta_lots": -12.0
-    },
-    {
-      "code": "3661",
-      "name": "世芯-KY",
-      "shares": 17117,
-      "weight": "1.7623%",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null,
-      "previous_shares": 10000,
-      "delta_shares": 7117,
-      "delta_lots": 7.117
-    },
-    {
-      "code": "2345",
-      "name": "智邦科技",
-      "shares": 9523,
-      "weight": "0.38%",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null,
-      "previous_shares": 2523,
-      "delta_shares": 7000,
-      "delta_lots": 7.0
-    },
-    {
-      "code": "7769",
-      "name": "鴻勁",
-      "shares": 2300,
-      "weight": "0.1497%",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null,
-      "previous_shares": 6300,
-      "delta_shares": -4000,
-      "delta_lots": -4.0
-    }
-  ],
-  "comparable": true,
-  "added_shares": 14117,
-  "reduced_shares": 38000,
+  "changes": [],
+  "comparable": false,
+  "added_shares": null,
+  "reduced_shares": null,
   "comparison_note": "持股快照差異不是實際成交紀錄，可能包含申贖、分割或資料修正；海外持股不換算台股張數。",
   "profit_note": "基金及成分股實際買進成本未提供，無法由持股快照計算基金目前獲利。可另外輸入個人持倉成本試算。"
 }
