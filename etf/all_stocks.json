@@ -8,24 +8,32 @@
         "00403A",
         "00404A",
         "00405A",
+        "00406A",
         "00407A",
         "00408A",
         "00409A",
         "00410A",
         "00412A",
+        "00413A",
+        "00415A",
         "00416A",
+        "00418A",
         "00419A",
+        "00420A",
+        "00421A",
         "00423A",
         "00425A",
         "00980A",
         "00981A",
         "00982A",
         "00982D",
+        "00983A",
         "00983D",
         "00984A",
         "00984D",
         "00985A",
         "00986A",
+        "00987A",
         "00988A",
         "00989A",
         "00990A",
@@ -33,12 +41,14 @@
         "00992A",
         "00993A",
         "00994A",
+        "00995A",
         "00996A",
         "00997A",
         "00999A"
     ],
     "successful_etfs": 43,
-    "updated_etfs": [
+    "updated_etfs": [],
+    "reused_etfs": [
         "00400A",
         "00401A",
         "00402A",
@@ -83,7 +93,6 @@
         "00997A",
         "00999A"
     ],
-    "reused_etfs": [],
     "failed_etfs": [
         "00422A"
     ],
@@ -118,7 +127,7 @@
         "00983D",
         "00984D"
     ],
-    "updated_at": "2026-12-16T14:17:32.062203+08:00",
+    "updated_at": "2026-12-16T14:48:59.368308+08:00",
     "etfs": {
         "00980A": {
             "name": "主動野村臺灣優選",
@@ -3789,7 +3798,7 @@
                     "_date_basis": "crawl_date"
                 }
             ],
-            "unchanged": false,
+            "unchanged": true,
             "company": "台新證券投資信託股份有限公司"
         },
         "00992A": {
@@ -5142,7 +5151,7 @@
                     "_date_basis": "source"
                 }
             ],
-            "unchanged": false,
+            "unchanged": true,
             "company": "中國信託證券投資信託股份有限公司"
         },
         "00993A": {
@@ -8113,7 +8122,7 @@
                     "_date_basis": "source"
                 }
             ],
-            "unchanged": false,
+            "unchanged": true,
             "company": "中國信託證券投資信託股份有限公司"
         },
         "00982D": {
@@ -18688,7 +18697,7 @@
                     "_date_basis": "source"
                 }
             ],
-            "unchanged": false,
+            "unchanged": true,
             "company": "中國信託證券投資信託股份有限公司"
         },
         "00407A": {
@@ -21643,7 +21652,7 @@
                     "_date_basis": "source"
                 }
             ],
-            "unchanged": false,
+            "unchanged": true,
             "company": "群益證券投資信託股份有限公司"
         },
         "00416A": {
@@ -22231,7 +22240,7 @@
                     "_date_basis": "source"
                 }
             ],
-            "unchanged": false,
+            "unchanged": true,
             "company": "玉山證券投資信託股份有限公司"
         },
         "00418A": {
@@ -22652,7 +22661,7 @@
                     "_date_basis": "source"
                 }
             ],
-            "unchanged": false,
+            "unchanged": true,
             "company": "復華證券投資信託股份有限公司"
         },
         "00420A": {
@@ -22909,7 +22918,7 @@
                     "_date_basis": "crawl_date"
                 }
             ],
-            "unchanged": false,
+            "unchanged": true,
             "company": "野村證券投資信託股份有限公司"
         },
         "00419A": {
@@ -24607,7 +24616,7 @@
                     "_date_basis": "source"
                 }
             ],
-            "unchanged": false,
+            "unchanged": true,
             "company": "摩根證券投資信託股份有限公司"
         },
         "00423A": {
