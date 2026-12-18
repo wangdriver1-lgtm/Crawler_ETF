@@ -1,7 +1,7 @@
 {
   "code": "00980A",
   "name": "主動野村臺灣優選",
-  "asof": "20261218",
+  "asof": "20261219",
   "data_status": "fresh",
   "source_kind": "official",
   "source_name": "投信官方持股頁",
@@ -9,6 +9,13 @@
   "date_basis": "crawl_date",
   "unchanged": true,
   "history": [
+    {
+      "date": "20261219",
+      "previous_date": "20261218",
+      "status": "unchanged",
+      "comparable": false,
+      "changes": []
+    },
     {
       "date": "20261218",
       "previous_date": "20261217",
@@ -108,29 +115,9 @@
           "delta_lots": -54.0
         }
       ]
-    },
-    {
-      "date": "20261208",
-      "previous_date": "20261207",
-      "status": "changed",
-      "comparable": true,
-      "changes": [
-        {
-          "code": "TX",
-          "name": "台灣證交所加權股價指數",
-          "shares": 30,
-          "weight": "",
-          "lot_size": null,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 60,
-          "delta_shares": -30,
-          "delta_lots": null
-        }
-      ]
     }
   ],
-  "previous_date": "20261217",
+  "previous_date": "20261218",
   "official_url": "https://www.nomurafunds.com.tw/ETFWEB/product-description?fundNo=00980A&tab=Shareholding",
   "holdings": [
     {
@@ -188,9 +175,9 @@
       "quantity_unit": null
     },
     {
-      "code": "6213",
-      "name": "聯茂電子",
-      "shares": 969000,
+      "code": "2317",
+      "name": "鴻海精密工業",
+      "shares": 2108000,
       "weight": "",
       "lot_size": 1000,
       "reported_quantity": null,
@@ -206,9 +193,9 @@
       "quantity_unit": null
     },
     {
-      "code": "2317",
-      "name": "鴻海精密工業",
-      "shares": 2108000,
+      "code": "6213",
+      "name": "聯茂電子",
+      "shares": 969000,
       "weight": "",
       "lot_size": 1000,
       "reported_quantity": null,
@@ -296,15 +283,6 @@
       "quantity_unit": null
     },
     {
-      "code": "3081",
-      "name": "聯亞光電工業",
-      "shares": 163600,
-      "weight": "",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null
-    },
-    {
       "code": "3231",
       "name": "緯創資通",
       "shares": 1763000,
@@ -314,18 +292,9 @@
       "quantity_unit": null
     },
     {
-      "code": "2344",
-      "name": "華邦電子",
-      "shares": 2057000,
-      "weight": "",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null
-    },
-    {
-      "code": "2891",
-      "name": "中國信託金融控股",
-      "shares": 4151000,
+      "code": "3081",
+      "name": "聯亞光電工業",
+      "shares": 163600,
       "weight": "",
       "lot_size": 1000,
       "reported_quantity": null,
@@ -341,9 +310,54 @@
       "quantity_unit": null
     },
     {
+      "code": "2891",
+      "name": "中國信託金融控股",
+      "shares": 4151000,
+      "weight": "",
+      "lot_size": 1000,
+      "reported_quantity": null,
+      "quantity_unit": null
+    },
+    {
+      "code": "2344",
+      "name": "華邦電子",
+      "shares": 2057000,
+      "weight": "",
+      "lot_size": 1000,
+      "reported_quantity": null,
+      "quantity_unit": null
+    },
+    {
       "code": "7769",
       "name": "鴻勁精密",
       "shares": 75000,
+      "weight": "",
+      "lot_size": 1000,
+      "reported_quantity": null,
+      "quantity_unit": null
+    },
+    {
+      "code": "2303",
+      "name": "聯華電子",
+      "shares": 2279000,
+      "weight": "",
+      "lot_size": 1000,
+      "reported_quantity": null,
+      "quantity_unit": null
+    },
+    {
+      "code": "2884",
+      "name": "玉山金融控股",
+      "shares": 5156622,
+      "weight": "",
+      "lot_size": 1000,
+      "reported_quantity": null,
+      "quantity_unit": null
+    },
+    {
+      "code": "2345",
+      "name": "智邦科技",
+      "shares": 100000,
       "weight": "",
       "lot_size": 1000,
       "reported_quantity": null,
@@ -368,36 +382,9 @@
       "quantity_unit": null
     },
     {
-      "code": "2884",
-      "name": "玉山金融控股",
-      "shares": 5156622,
-      "weight": "",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null
-    },
-    {
-      "code": "2303",
-      "name": "聯華電子",
-      "shares": 2279000,
-      "weight": "",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null
-    },
-    {
-      "code": "2345",
-      "name": "智邦科技",
-      "shares": 100000,
-      "weight": "",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null
-    },
-    {
-      "code": "3189",
-      "name": "景碩科技",
-      "shares": 410000,
+      "code": "3036",
+      "name": "文曄科技",
+      "shares": 906000,
       "weight": "",
       "lot_size": 1000,
       "reported_quantity": null,
@@ -413,36 +400,9 @@
       "quantity_unit": null
     },
     {
-      "code": "3036",
-      "name": "文曄科技",
-      "shares": 906000,
-      "weight": "",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null
-    },
-    {
-      "code": "3026",
-      "name": "禾伸堂企業",
-      "shares": 381000,
-      "weight": "",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null
-    },
-    {
-      "code": "8046",
-      "name": "南亞電路板",
-      "shares": 251000,
-      "weight": "",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null
-    },
-    {
-      "code": "6669",
-      "name": "緯穎科技服務",
-      "shares": 80105,
+      "code": "3189",
+      "name": "景碩科技",
+      "shares": 410000,
       "weight": "",
       "lot_size": 1000,
       "reported_quantity": null,
@@ -458,9 +418,27 @@
       "quantity_unit": null
     },
     {
-      "code": "2360",
-      "name": "致茂電子",
-      "shares": 110000,
+      "code": "3026",
+      "name": "禾伸堂企業",
+      "shares": 381000,
+      "weight": "",
+      "lot_size": 1000,
+      "reported_quantity": null,
+      "quantity_unit": null
+    },
+    {
+      "code": "6669",
+      "name": "緯穎科技服務",
+      "shares": 80105,
+      "weight": "",
+      "lot_size": 1000,
+      "reported_quantity": null,
+      "quantity_unit": null
+    },
+    {
+      "code": "8046",
+      "name": "南亞電路板",
+      "shares": 251000,
       "weight": "",
       "lot_size": 1000,
       "reported_quantity": null,
@@ -470,6 +448,15 @@
       "code": "2327",
       "name": "國巨",
       "shares": 320000,
+      "weight": "",
+      "lot_size": 1000,
+      "reported_quantity": null,
+      "quantity_unit": null
+    },
+    {
+      "code": "2360",
+      "name": "致茂電子",
+      "shares": 110000,
       "weight": "",
       "lot_size": 1000,
       "reported_quantity": null,
@@ -521,6 +508,15 @@
       "quantity_unit": null
     },
     {
+      "code": "8996",
+      "name": "高力熱處理工業",
+      "shares": 58000,
+      "weight": "",
+      "lot_size": 1000,
+      "reported_quantity": null,
+      "quantity_unit": null
+    },
+    {
       "code": "7751",
       "name": "竑騰科技",
       "shares": 91000,
@@ -533,15 +529,6 @@
       "code": "6805",
       "name": "富世達",
       "shares": 54000,
-      "weight": "",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null
-    },
-    {
-      "code": "8996",
-      "name": "高力熱處理工業",
-      "shares": 58000,
       "weight": "",
       "lot_size": 1000,
       "reported_quantity": null,
