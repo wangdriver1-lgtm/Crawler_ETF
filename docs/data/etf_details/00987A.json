@@ -1,14 +1,21 @@
 {
   "code": "00987A",
   "name": "主動台新優勢成長",
-  "asof": "20261219",
-  "data_status": "stale",
+  "asof": "20261220",
+  "data_status": "fresh",
   "source_kind": "official",
   "source_name": "投信官方持股頁",
   "source_url": "https://www.tsit.com.tw/ETF/Home/ETFSeriesDetail/00987A",
   "date_basis": "crawl_date",
   "unchanged": true,
   "history": [
+    {
+      "date": "20261220",
+      "previous_date": "20261219",
+      "status": "unchanged",
+      "comparable": false,
+      "changes": []
+    },
     {
       "date": "20261219",
       "previous_date": "20261218",
@@ -147,29 +154,9 @@
           "delta_lots": -12.0
         }
       ]
-    },
-    {
-      "date": "20261209",
-      "previous_date": "20261208",
-      "status": "changed",
-      "comparable": true,
-      "changes": [
-        {
-          "code": "8046 TT",
-          "name": "南電",
-          "shares": 0,
-          "weight": "2.3605%",
-          "lot_size": 1000,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 64000,
-          "delta_shares": -64000,
-          "delta_lots": -64.0
-        }
-      ]
     }
   ],
-  "previous_date": "20261218",
+  "previous_date": "20261219",
   "official_url": "https://www.tsit.com.tw/ETF/Home/ETFSeriesDetail/00987A",
   "holdings": [
     {
