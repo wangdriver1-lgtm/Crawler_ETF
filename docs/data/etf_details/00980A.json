@@ -1,7 +1,7 @@
 {
   "code": "00980A",
   "name": "主動野村臺灣優選",
-  "asof": "20261219",
+  "asof": "20261220",
   "data_status": "fresh",
   "source_kind": "official",
   "source_name": "投信官方持股頁",
@@ -9,6 +9,13 @@
   "date_basis": "crawl_date",
   "unchanged": true,
   "history": [
+    {
+      "date": "20261220",
+      "previous_date": "20261219",
+      "status": "unchanged",
+      "comparable": false,
+      "changes": []
+    },
     {
       "date": "20261219",
       "previous_date": "20261218",
@@ -71,53 +78,9 @@
       "status": "unchanged",
       "comparable": false,
       "changes": []
-    },
-    {
-      "date": "20261209",
-      "previous_date": "20261208",
-      "status": "changed",
-      "comparable": true,
-      "changes": [
-        {
-          "code": "5904",
-          "name": "寶雅國際",
-          "shares": 209500,
-          "weight": "",
-          "lot_size": 1000,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 598500,
-          "delta_shares": -389000,
-          "delta_lots": -389.0
-        },
-        {
-          "code": "3026",
-          "name": "禾伸堂企業",
-          "shares": 381000,
-          "weight": "",
-          "lot_size": 1000,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 286000,
-          "delta_shares": 95000,
-          "delta_lots": 95.0
-        },
-        {
-          "code": "6669",
-          "name": "緯穎科技服務",
-          "shares": 80105,
-          "weight": "",
-          "lot_size": 1000,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 134105,
-          "delta_shares": -54000,
-          "delta_lots": -54.0
-        }
-      ]
     }
   ],
-  "previous_date": "20261218",
+  "previous_date": "20261219",
   "official_url": "https://www.nomurafunds.com.tw/ETFWEB/product-description?fundNo=00980A&tab=Shareholding",
   "holdings": [
     {

@@ -1,14 +1,21 @@
 {
   "code": "00994A",
   "name": "主動第一金台股優",
-  "asof": "20261219",
+  "asof": "20261220",
   "data_status": "fresh",
   "source_kind": "official",
   "source_name": "投信官方持股頁",
   "source_url": "https://www.fsitc.com.tw/FundDetail.aspx?ID=182#TabLinkdivEditTab3",
   "date_basis": "crawl_date",
-  "unchanged": false,
+  "unchanged": true,
   "history": [
+    {
+      "date": "20261220",
+      "previous_date": "20261219",
+      "status": "unchanged",
+      "comparable": false,
+      "changes": []
+    },
     {
       "date": "20261219",
       "previous_date": "20261218",
@@ -557,77 +564,9 @@
           "delta_lots": 2.0
         }
       ]
-    },
-    {
-      "date": "20261210",
-      "previous_date": "20261209",
-      "status": "changed",
-      "comparable": true,
-      "changes": [
-        {
-          "code": "6274",
-          "name": "台燿",
-          "shares": 23000,
-          "weight": "0.55",
-          "lot_size": 1000,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 43000,
-          "delta_shares": -20000,
-          "delta_lots": -20.0
-        },
-        {
-          "code": "2395",
-          "name": "研華",
-          "shares": 12000,
-          "weight": "0.30",
-          "lot_size": 1000,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 0,
-          "delta_shares": 12000,
-          "delta_lots": 12.0
-        },
-        {
-          "code": "3081",
-          "name": "聯亞",
-          "shares": 12000,
-          "weight": "0.75",
-          "lot_size": 1000,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 6000,
-          "delta_shares": 6000,
-          "delta_lots": 6.0
-        },
-        {
-          "code": "6510",
-          "name": "精測",
-          "shares": 8000,
-          "weight": "0.67",
-          "lot_size": 1000,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 14000,
-          "delta_shares": -6000,
-          "delta_lots": -6.0
-        },
-        {
-          "code": "3105",
-          "name": "穩懋",
-          "shares": 29000,
-          "weight": "0.60",
-          "lot_size": 1000,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 28000,
-          "delta_shares": 1000,
-          "delta_lots": 1.0
-        }
-      ]
     }
   ],
-  "previous_date": "20261218",
+  "previous_date": "20261219",
   "official_url": "https://www.fsitc.com.tw/FundDetail.aspx?ID=182#TabLinkdivEditTab3",
   "holdings": [
     {
@@ -919,71 +858,10 @@
       "quantity_unit": null
     }
   ],
-  "changes": [
-    {
-      "code": "4904",
-      "name": "遠傳",
-      "shares": 0,
-      "weight": "0.27",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null,
-      "previous_shares": 70000,
-      "delta_shares": -70000,
-      "delta_lots": -70.0
-    },
-    {
-      "code": "2455",
-      "name": "全新",
-      "shares": 0,
-      "weight": "0.31",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null,
-      "previous_shares": 26000,
-      "delta_shares": -26000,
-      "delta_lots": -26.0
-    },
-    {
-      "code": "1476",
-      "name": "儒鴻",
-      "shares": 0,
-      "weight": "0.38",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null,
-      "previous_shares": 25000,
-      "delta_shares": -25000,
-      "delta_lots": -25.0
-    },
-    {
-      "code": "2308",
-      "name": "台達電",
-      "shares": 51000,
-      "weight": "2.06",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null,
-      "previous_shares": 26000,
-      "delta_shares": 25000,
-      "delta_lots": 25.0
-    },
-    {
-      "code": "6669",
-      "name": "緯穎",
-      "shares": 33000,
-      "weight": "2.03",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null,
-      "previous_shares": 21000,
-      "delta_shares": 12000,
-      "delta_lots": 12.0
-    }
-  ],
-  "comparable": true,
-  "added_shares": 37000,
-  "reduced_shares": 121000,
+  "changes": [],
+  "comparable": false,
+  "added_shares": null,
+  "reduced_shares": null,
   "comparison_note": "持股快照差異不是實際成交紀錄，可能包含申贖、分割或資料修正；海外持股不換算台股張數。",
   "profit_note": "基金及成分股實際買進成本未提供，無法由持股快照計算基金目前獲利。可另外輸入個人持倉成本試算。"
 }

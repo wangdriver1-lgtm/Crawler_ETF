@@ -1,14 +1,21 @@
 {
   "code": "00985A",
   "name": "主動野村台灣50",
-  "asof": "20261219",
+  "asof": "20261220",
   "data_status": "fresh",
   "source_kind": "official",
   "source_name": "投信官方持股頁",
   "source_url": "https://www.nomurafunds.com.tw/ETFWEB/product-description?fundNo=00985A&tab=Shareholding",
   "date_basis": "crawl_date",
-  "unchanged": false,
+  "unchanged": true,
   "history": [
+    {
+      "date": "20261220",
+      "previous_date": "20261219",
+      "status": "unchanged",
+      "comparable": false,
+      "changes": []
+    },
     {
       "date": "20261219",
       "previous_date": "20261218",
@@ -893,65 +900,9 @@
       "status": "unchanged",
       "comparable": false,
       "changes": []
-    },
-    {
-      "date": "20261209",
-      "previous_date": "20261208",
-      "status": "changed",
-      "comparable": true,
-      "changes": [
-        {
-          "code": "6285",
-          "name": "啟碁科技",
-          "shares": 1857000,
-          "weight": "",
-          "lot_size": 1000,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 1253000,
-          "delta_shares": 604000,
-          "delta_lots": 604.0
-        },
-        {
-          "code": "6531",
-          "name": "愛普科技",
-          "shares": 1509000,
-          "weight": "",
-          "lot_size": 1000,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 1212000,
-          "delta_shares": 297000,
-          "delta_lots": 297.0
-        },
-        {
-          "code": "3491",
-          "name": "昇達科技",
-          "shares": 93000,
-          "weight": "",
-          "lot_size": 1000,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 1000,
-          "delta_shares": 92000,
-          "delta_lots": 92.0
-        },
-        {
-          "code": "3008",
-          "name": "大立光電",
-          "shares": 110000,
-          "weight": "",
-          "lot_size": 1000,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 105000,
-          "delta_shares": 5000,
-          "delta_lots": 5.0
-        }
-      ]
     }
   ],
-  "previous_date": "20261218",
+  "previous_date": "20261219",
   "official_url": "https://www.nomurafunds.com.tw/ETFWEB/product-description?fundNo=00985A&tab=Shareholding",
   "holdings": [
     {
@@ -1405,131 +1356,10 @@
       "quantity_unit": null
     }
   ],
-  "changes": [
-    {
-      "code": "1402",
-      "name": "遠東新世紀",
-      "shares": 14141000,
-      "weight": "",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null,
-      "previous_shares": 4259000,
-      "delta_shares": 9882000,
-      "delta_lots": 9882.0
-    },
-    {
-      "code": "3036",
-      "name": "文曄科技",
-      "shares": 7876000,
-      "weight": "",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null,
-      "previous_shares": 6011000,
-      "delta_shares": 1865000,
-      "delta_lots": 1865.0
-    },
-    {
-      "code": "2327",
-      "name": "國巨",
-      "shares": 1334000,
-      "weight": "",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null,
-      "previous_shares": 1666000,
-      "delta_shares": -332000,
-      "delta_lots": -332.0
-    },
-    {
-      "code": "6488",
-      "name": "環球晶圓",
-      "shares": 689000,
-      "weight": "",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null,
-      "previous_shares": 1012000,
-      "delta_shares": -323000,
-      "delta_lots": -323.0
-    },
-    {
-      "code": "6442",
-      "name": "光紅建聖",
-      "shares": 375000,
-      "weight": "",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null,
-      "previous_shares": 692000,
-      "delta_shares": -317000,
-      "delta_lots": -317.0
-    },
-    {
-      "code": "6526",
-      "name": "達發科技",
-      "shares": 415000,
-      "weight": "",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null,
-      "previous_shares": 717000,
-      "delta_shares": -302000,
-      "delta_lots": -302.0
-    },
-    {
-      "code": "8996",
-      "name": "高力熱處理工業",
-      "shares": 264000,
-      "weight": "",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null,
-      "previous_shares": 451000,
-      "delta_shares": -187000,
-      "delta_lots": -187.0
-    },
-    {
-      "code": "7750",
-      "name": "新代科技",
-      "shares": 80000,
-      "weight": "",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null,
-      "previous_shares": 226000,
-      "delta_shares": -146000,
-      "delta_lots": -146.0
-    },
-    {
-      "code": "2345",
-      "name": "智邦科技",
-      "shares": 253000,
-      "weight": "",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null,
-      "previous_shares": 392000,
-      "delta_shares": -139000,
-      "delta_lots": -139.0
-    },
-    {
-      "code": "6669",
-      "name": "緯穎科技服務",
-      "shares": 411036,
-      "weight": "",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null,
-      "previous_shares": 490036,
-      "delta_shares": -79000,
-      "delta_lots": -79.0
-    }
-  ],
-  "comparable": true,
-  "added_shares": 11747000,
-  "reduced_shares": 1825000,
+  "changes": [],
+  "comparable": false,
+  "added_shares": null,
+  "reduced_shares": null,
   "comparison_note": "持股快照差異不是實際成交紀錄，可能包含申贖、分割或資料修正；海外持股不換算台股張數。",
   "profit_note": "基金及成分股實際買進成本未提供，無法由持股快照計算基金目前獲利。可另外輸入個人持倉成本試算。"
 }

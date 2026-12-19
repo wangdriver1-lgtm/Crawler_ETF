@@ -1,14 +1,21 @@
 {
   "code": "00401A",
   "name": "主動摩根台灣鑫收",
-  "asof": "20261219",
+  "asof": "20261220",
   "data_status": "fresh",
   "source_kind": "official",
   "source_name": "投信官方持股頁",
   "source_url": "https://am.jpmorgan.com/tw/zh/asset-management/twetf/products/jpmorgan-taiwan-taiwan-equity-high-income-active-etf-tw00000401a1#/portfolio",
   "date_basis": "crawl_date",
-  "unchanged": false,
+  "unchanged": true,
   "history": [
+    {
+      "date": "20261220",
+      "previous_date": "20261219",
+      "status": "unchanged",
+      "comparable": false,
+      "changes": []
+    },
     {
       "date": "20261219",
       "previous_date": "20261218",
@@ -304,101 +311,9 @@
       "status": "changed",
       "comparable": true,
       "changes": []
-    },
-    {
-      "date": "20261210",
-      "previous_date": "20261209",
-      "status": "changed",
-      "comparable": true,
-      "changes": [
-        {
-          "code": "2884",
-          "name": "玉山金融控股",
-          "shares": 2361000,
-          "weight": "2.1786%",
-          "lot_size": 1000,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 2057000,
-          "delta_shares": 304000,
-          "delta_lots": 304.0
-        },
-        {
-          "code": "2891",
-          "name": "中國信託金融控股",
-          "shares": 1787000,
-          "weight": "2.5537%",
-          "lot_size": 1000,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 1597000,
-          "delta_shares": 190000,
-          "delta_lots": 190.0
-        },
-        {
-          "code": "5904",
-          "name": "寶雅國際",
-          "shares": 1208000,
-          "weight": "1.9635%",
-          "lot_size": 1000,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 1096000,
-          "delta_shares": 112000,
-          "delta_lots": 112.0
-        },
-        {
-          "code": "6285",
-          "name": "啟碁科技",
-          "shares": 331000,
-          "weight": "1.5467%",
-          "lot_size": 1000,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 234000,
-          "delta_shares": 97000,
-          "delta_lots": 97.0
-        },
-        {
-          "code": "2603",
-          "name": "長榮海運",
-          "shares": 378000,
-          "weight": "2.3521%",
-          "lot_size": 1000,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 348000,
-          "delta_shares": 30000,
-          "delta_lots": 30.0
-        },
-        {
-          "code": "2379",
-          "name": "瑞昱半導體",
-          "shares": 153000,
-          "weight": "2.5738%",
-          "lot_size": 1000,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 137000,
-          "delta_shares": 16000,
-          "delta_lots": 16.0
-        },
-        {
-          "code": "2360",
-          "name": "致茂電子",
-          "shares": 54800,
-          "weight": "1.4586%",
-          "lot_size": 1000,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 47800,
-          "delta_shares": 7000,
-          "delta_lots": 7.0
-        }
-      ]
     }
   ],
-  "previous_date": "20261218",
+  "previous_date": "20261219",
   "official_url": "https://am.jpmorgan.com/tw/zh/asset-management/twetf/products/jpmorgan-taiwan-taiwan-equity-high-income-active-etf-tw00000401a1#/portfolio",
   "holdings": [
     {
@@ -879,35 +794,10 @@
       "quantity_unit": null
     }
   ],
-  "changes": [
-    {
-      "code": "3005",
-      "name": "神基",
-      "shares": 578000,
-      "weight": "1.4911%",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null,
-      "previous_shares": 488000,
-      "delta_shares": 90000,
-      "delta_lots": 90.0
-    },
-    {
-      "code": "2455",
-      "name": "全新光電科技",
-      "shares": 0,
-      "weight": "0.313%",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null,
-      "previous_shares": 43000,
-      "delta_shares": -43000,
-      "delta_lots": -43.0
-    }
-  ],
-  "comparable": true,
-  "added_shares": 90000,
-  "reduced_shares": 43000,
+  "changes": [],
+  "comparable": false,
+  "added_shares": null,
+  "reduced_shares": null,
   "comparison_note": "持股快照差異不是實際成交紀錄，可能包含申贖、分割或資料修正；海外持股不換算台股張數。",
   "profit_note": "基金及成分股實際買進成本未提供，無法由持股快照計算基金目前獲利。可另外輸入個人持倉成本試算。"
 }
