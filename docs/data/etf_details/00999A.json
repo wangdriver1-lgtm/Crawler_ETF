@@ -1,7 +1,7 @@
 {
   "code": "00999A",
   "name": "主動野村臺灣高息",
-  "asof": "20261220",
+  "asof": "20261221",
   "data_status": "fresh",
   "source_kind": "official",
   "source_name": "投信官方持股頁",
@@ -9,6 +9,13 @@
   "date_basis": "crawl_date",
   "unchanged": true,
   "history": [
+    {
+      "date": "20261221",
+      "previous_date": "20261220",
+      "status": "unchanged",
+      "comparable": false,
+      "changes": []
+    },
     {
       "date": "20261220",
       "previous_date": "20261219",
@@ -71,101 +78,9 @@
       "status": "unchanged",
       "comparable": false,
       "changes": []
-    },
-    {
-      "date": "20261210",
-      "previous_date": "20261209",
-      "status": "changed",
-      "comparable": true,
-      "changes": [
-        {
-          "code": "9958",
-          "name": "世紀鋼鐵結構",
-          "shares": 746000,
-          "weight": "",
-          "lot_size": 1000,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 374000,
-          "delta_shares": 372000,
-          "delta_lots": 372.0
-        },
-        {
-          "code": "4746",
-          "name": "台耀化學",
-          "shares": 156000,
-          "weight": "",
-          "lot_size": 1000,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 312000,
-          "delta_shares": -156000,
-          "delta_lots": -156.0
-        },
-        {
-          "code": "6138",
-          "name": "茂達電子",
-          "shares": 0,
-          "weight": "",
-          "lot_size": 1000,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 95000,
-          "delta_shares": -95000,
-          "delta_lots": -95.0
-        },
-        {
-          "code": "6669",
-          "name": "緯穎科技服務",
-          "shares": 118225,
-          "weight": "",
-          "lot_size": 1000,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 189225,
-          "delta_shares": -71000,
-          "delta_lots": -71.0
-        },
-        {
-          "code": "6781",
-          "name": "AES Holding Co Ltd",
-          "shares": 97000,
-          "weight": "",
-          "lot_size": 1000,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 53000,
-          "delta_shares": 44000,
-          "delta_lots": 44.0
-        },
-        {
-          "code": "3293",
-          "name": "鈊象電子",
-          "shares": 150000,
-          "weight": "",
-          "lot_size": 1000,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 184000,
-          "delta_shares": -34000,
-          "delta_lots": -34.0
-        },
-        {
-          "code": "3443",
-          "name": "創意電子",
-          "shares": 19000,
-          "weight": "",
-          "lot_size": 1000,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 11000,
-          "delta_shares": 8000,
-          "delta_lots": 8.0
-        }
-      ]
     }
   ],
-  "previous_date": "20261219",
+  "previous_date": "20261220",
   "official_url": "https://www.nomurafunds.com.tw/ETFWEB/product-description?fundNo=00999A&tab=Shareholding",
   "holdings": [
     {
