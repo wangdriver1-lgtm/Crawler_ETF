@@ -1,6 +1,6 @@
 {
   "date": "20261222",
-  "updated_at": "2026-12-22T05:26:40.678645+08:00",
+  "updated_at": "2026-12-22T05:59:15.790895+08:00",
   "missing_share_etfs": [
     "00404A",
     "00423A",
@@ -9,7 +9,6 @@
     "00984D"
   ],
   "failed_etfs": [
-    "00987A",
     "00422A"
   ],
   "etfs": {
@@ -89,6 +88,17 @@
       "source_kind": "official",
       "source_name": "投信官方持股頁",
       "source_url": "https://www.fhtrust.com.tw/ETF/etf_detail/ETF23#stockhold"
+    },
+    "00987A": {
+      "name": "主動台新優勢成長",
+      "company": "台新證券投資信託股份有限公司",
+      "price": "N/A",
+      "change": "N/A",
+      "date": "20261222",
+      "status": "fresh",
+      "source_kind": "official",
+      "source_name": "投信官方持股頁",
+      "source_url": "https://www.tsit.com.tw/ETF/Home/ETFSeriesDetail/00987A"
     },
     "00992A": {
       "name": "主動群益科技創新",
@@ -474,17 +484,6 @@
       "source_kind": "official",
       "source_name": "聯博投信官方每日持有明細",
       "source_url": "https://www.abfunds.com.tw/zh-tw/etfs/pcf.TW00000425A0.html"
-    },
-    "00987A": {
-      "name": "主動台新優勢成長",
-      "company": "台新證券投資信託股份有限公司",
-      "price": "N/A",
-      "change": "N/A",
-      "date": "20261221",
-      "status": "stale",
-      "source_kind": "official",
-      "source_name": "投信官方持股頁",
-      "source_url": "https://www.tsit.com.tw/ETF/Home/ETFSeriesDetail/00987A"
     },
     "00422A": {
       "name": "主動摩根歐洲鑫收",
