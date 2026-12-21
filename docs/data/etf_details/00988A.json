@@ -1,7 +1,7 @@
 {
   "code": "00988A",
   "name": "主動統一全球創新",
-  "asof": "20261217",
+  "asof": "20261218",
   "data_status": "fresh",
   "source_kind": "backup",
   "source_name": "ETF資訊網（公開持股備援）",
@@ -9,6 +9,62 @@
   "date_basis": "issuer",
   "unchanged": false,
   "history": [
+    {
+      "date": "20261218",
+      "previous_date": "20261217",
+      "status": "changed",
+      "comparable": true,
+      "changes": [
+        {
+          "code": "1303",
+          "name": "南亞",
+          "shares": 800000,
+          "weight": "0.42%",
+          "lot_size": 1000,
+          "reported_quantity": 800000.0,
+          "quantity_unit": "股",
+          "previous_shares": 1600000,
+          "delta_shares": -800000,
+          "delta_lots": -800.0
+        },
+        {
+          "code": "SAIL US",
+          "name": "SAILPOINT INC",
+          "shares": 350000,
+          "weight": "0.85%",
+          "lot_size": null,
+          "reported_quantity": 350000.0,
+          "quantity_unit": "股",
+          "previous_shares": 0,
+          "delta_shares": 350000,
+          "delta_lots": null
+        },
+        {
+          "code": "6324 JP",
+          "name": "HARMONIC DRIVE SYSTEMS INC.6324jp",
+          "shares": 190700,
+          "weight": "0.62%",
+          "lot_size": null,
+          "reported_quantity": 190700.0,
+          "quantity_unit": "股",
+          "previous_shares": 55700,
+          "delta_shares": 135000,
+          "delta_lots": null
+        },
+        {
+          "code": "6223",
+          "name": "旺矽",
+          "shares": 25000,
+          "weight": "0.25%",
+          "lot_size": 1000,
+          "reported_quantity": 25000.0,
+          "quantity_unit": "股",
+          "previous_shares": 55000,
+          "delta_shares": -30000,
+          "delta_lots": -30.0
+        }
+      ]
+    },
     {
       "date": "20261217",
       "previous_date": "20261216",
@@ -499,108 +555,16 @@
           "delta_lots": null
         }
       ]
-    },
-    {
-      "date": "20261203",
-      "previous_date": "20261202",
-      "status": "changed",
-      "comparable": true,
-      "changes": [
-        {
-          "code": "7532 JP",
-          "name": "DON QUIJOTE CO LTD",
-          "shares": 0,
-          "weight": "0.44%",
-          "lot_size": null,
-          "reported_quantity": 1000000.0,
-          "quantity_unit": "股",
-          "previous_shares": 1000000,
-          "delta_shares": -1000000,
-          "delta_lots": null
-        },
-        {
-          "code": "ANT US",
-          "name": "ANTHROPIC PBC-CL A",
-          "shares": 293157,
-          "weight": "3.01%",
-          "lot_size": null,
-          "reported_quantity": 293157.0,
-          "quantity_unit": "股",
-          "previous_shares": 173157,
-          "delta_shares": 120000,
-          "delta_lots": null
-        },
-        {
-          "code": "007660 KS",
-          "name": "ISUPETASYS CO LTD",
-          "shares": 90000,
-          "weight": "0.49%",
-          "lot_size": null,
-          "reported_quantity": 90000.0,
-          "quantity_unit": "股",
-          "previous_shares": 0,
-          "delta_shares": 90000,
-          "delta_lots": null
-        },
-        {
-          "code": "COHR US",
-          "name": "COHERENT INC",
-          "shares": 91569,
-          "weight": "2.1%",
-          "lot_size": null,
-          "reported_quantity": 91569.0,
-          "quantity_unit": "股",
-          "previous_shares": 46569,
-          "delta_shares": 45000,
-          "delta_lots": null
-        },
-        {
-          "code": "2383",
-          "name": "台光電",
-          "shares": 52000,
-          "weight": "0.61%",
-          "lot_size": 1000,
-          "reported_quantity": 52000.0,
-          "quantity_unit": "股",
-          "previous_shares": 18000,
-          "delta_shares": 34000,
-          "delta_lots": 34.0
-        },
-        {
-          "code": "MSFT US",
-          "name": "MICROSOFT CORP(微軟公司)",
-          "shares": 60000,
-          "weight": "2.38%",
-          "lot_size": null,
-          "reported_quantity": 60000.0,
-          "quantity_unit": "股",
-          "previous_shares": 90000,
-          "delta_shares": -30000,
-          "delta_lots": null
-        },
-        {
-          "code": "009150 KS",
-          "name": "Samsung Electro-Mechanics co(009150 ks)",
-          "shares": 36000,
-          "weight": "2.44%",
-          "lot_size": null,
-          "reported_quantity": 36000.0,
-          "quantity_unit": "股",
-          "previous_shares": 26000,
-          "delta_shares": 10000,
-          "delta_lots": null
-        }
-      ]
     }
   ],
-  "previous_date": "20261216",
+  "previous_date": "20261217",
   "official_url": "https://www.twse.com.tw/zh/products/securities/etf/products/active-list.html",
   "holdings": [
     {
       "code": "SPCX US",
       "name": "SPACE EXPLORATION TECHN-CL A",
       "shares": 665000,
-      "weight": "9.2%",
+      "weight": "9.04%",
       "lot_size": null,
       "reported_quantity": 665000.0,
       "quantity_unit": "股"
@@ -609,7 +573,7 @@
       "code": "ANT US",
       "name": "ANTHROPIC PBC-CL A",
       "shares": 585157,
-      "weight": "7.3%",
+      "weight": "8.01%",
       "lot_size": null,
       "reported_quantity": 585157.0,
       "quantity_unit": "股"
@@ -618,7 +582,7 @@
       "code": "PLTR US",
       "name": "PALANTIR TECHNOLOGIES INC-A",
       "shares": 410000,
-      "weight": "7.25%",
+      "weight": "7.39%",
       "lot_size": null,
       "reported_quantity": 410000.0,
       "quantity_unit": "股"
@@ -627,7 +591,7 @@
       "code": "PANW US",
       "name": "PALO ALTO NETWORKS INC",
       "shares": 160000,
-      "weight": "6.77%",
+      "weight": "6.88%",
       "lot_size": null,
       "reported_quantity": 160000.0,
       "quantity_unit": "股"
@@ -636,7 +600,7 @@
       "code": "NTSK US",
       "name": "NETSKOPE INC-CL A",
       "shares": 1700000,
-      "weight": "5.56%",
+      "weight": "5.9%",
       "lot_size": null,
       "reported_quantity": 1700000.0,
       "quantity_unit": "股"
@@ -645,97 +609,106 @@
       "code": "3443",
       "name": "創意",
       "shares": 240000,
-      "weight": "4.53%",
+      "weight": "4.33%",
       "lot_size": 1000,
       "reported_quantity": 240000.0,
-      "quantity_unit": "股"
-    },
-    {
-      "code": "BE US",
-      "name": "BLOOM ENERGY CORP- A",
-      "shares": 210000,
-      "weight": "4.04%",
-      "lot_size": null,
-      "reported_quantity": 210000.0,
       "quantity_unit": "股"
     },
     {
       "code": "NET US",
       "name": "CLOUDFLARE INC - CLASS A",
       "shares": 120000,
-      "weight": "3.99%",
+      "weight": "3.97%",
       "lot_size": null,
       "reported_quantity": 120000.0,
       "quantity_unit": "股"
     },
     {
-      "code": "3017",
-      "name": "奇鋐",
-      "shares": 550000,
-      "weight": "3.88%",
-      "lot_size": 1000,
-      "reported_quantity": 550000.0,
+      "code": "BE US",
+      "name": "BLOOM ENERGY CORP- A",
+      "shares": 210000,
+      "weight": "3.95%",
+      "lot_size": null,
+      "reported_quantity": 210000.0,
       "quantity_unit": "股"
     },
     {
       "code": "OKTA US",
       "name": "OKTA INC",
       "shares": 190000,
-      "weight": "3.67%",
+      "weight": "3.75%",
       "lot_size": null,
       "reported_quantity": 190000.0,
+      "quantity_unit": "股"
+    },
+    {
+      "code": "3017",
+      "name": "奇鋐",
+      "shares": 550000,
+      "weight": "3.67%",
+      "lot_size": 1000,
+      "reported_quantity": 550000.0,
       "quantity_unit": "股"
     },
     {
       "code": "COHR US",
       "name": "COHERENT INC",
       "shares": 130569,
-      "weight": "3.4%",
+      "weight": "3.38%",
       "lot_size": null,
       "reported_quantity": 130569.0,
-      "quantity_unit": "股"
-    },
-    {
-      "code": "CRWD US",
-      "name": "CROWDSTRIKE HOLDINGS INC - A",
-      "shares": 130000,
-      "weight": "2.84%",
-      "lot_size": null,
-      "reported_quantity": 130000.0,
       "quantity_unit": "股"
     },
     {
       "code": "APP US",
       "name": "APPLOVIN CORP-CLASS A",
       "shares": 68000,
-      "weight": "2.78%",
+      "weight": "2.95%",
       "lot_size": null,
       "reported_quantity": 68000.0,
+      "quantity_unit": "股"
+    },
+    {
+      "code": "CRWD US",
+      "name": "CROWDSTRIKE HOLDINGS INC - A",
+      "shares": 130000,
+      "weight": "2.93%",
+      "lot_size": null,
+      "reported_quantity": 130000.0,
       "quantity_unit": "股"
     },
     {
       "code": "ZS US",
       "name": "ZSCALER INC",
       "shares": 100145,
-      "weight": "2.44%",
+      "weight": "2.51%",
       "lot_size": null,
       "reported_quantity": 100145.0,
-      "quantity_unit": "股"
-    },
-    {
-      "code": "009150 KS",
-      "name": "Samsung Electro-Mechanics co(009150 ks)",
-      "shares": 36000,
-      "weight": "2.37%",
-      "lot_size": null,
-      "reported_quantity": 36000.0,
       "quantity_unit": "股"
     },
     {
       "code": "AMZN US",
       "name": "AMAZON.COM INC(亞馬遜公司)",
       "shares": 100000,
-      "weight": "2.35%",
+      "weight": "2.33%",
+      "lot_size": null,
+      "reported_quantity": 100000.0,
+      "quantity_unit": "股"
+    },
+    {
+      "code": "009150 KS",
+      "name": "Samsung Electro-Mechanics co(009150 ks)",
+      "shares": 36000,
+      "weight": "2.31%",
+      "lot_size": null,
+      "reported_quantity": 36000.0,
+      "quantity_unit": "股"
+    },
+    {
+      "code": "MRNA US",
+      "name": "MODERNA INC",
+      "shares": 100000,
+      "weight": "2.12%",
       "lot_size": null,
       "reported_quantity": 100000.0,
       "quantity_unit": "股"
@@ -744,25 +717,16 @@
       "code": "3037",
       "name": "欣興",
       "shares": 1250000,
-      "weight": "2.24%",
+      "weight": "2.11%",
       "lot_size": 1000,
       "reported_quantity": 1250000.0,
-      "quantity_unit": "股"
-    },
-    {
-      "code": "MRNA US",
-      "name": "MODERNA INC",
-      "shares": 100000,
-      "weight": "2.2%",
-      "lot_size": null,
-      "reported_quantity": 100000.0,
       "quantity_unit": "股"
     },
     {
       "code": "3711",
       "name": "日月光投控",
       "shares": 1500000,
-      "weight": "2.19%",
+      "weight": "2.1%",
       "lot_size": 1000,
       "reported_quantity": 1500000.0,
       "quantity_unit": "股"
@@ -771,7 +735,7 @@
       "code": "SNOW US",
       "name": "SNOWFLAKE INC-CLASS A(Snowflake公司)",
       "shares": 80000,
-      "weight": "2.07%",
+      "weight": "2.08%",
       "lot_size": null,
       "reported_quantity": 80000.0,
       "quantity_unit": "股"
@@ -780,7 +744,7 @@
       "code": "2454",
       "name": "聯發科",
       "shares": 207000,
-      "weight": "2.05%",
+      "weight": "2%",
       "lot_size": 1000,
       "reported_quantity": 207000.0,
       "quantity_unit": "股"
@@ -789,7 +753,7 @@
       "code": "META US",
       "name": "META PLATFORMS INC(Meta平台公司)",
       "shares": 30000,
-      "weight": "1.92%",
+      "weight": "1.89%",
       "lot_size": null,
       "reported_quantity": 30000.0,
       "quantity_unit": "股"
@@ -798,7 +762,7 @@
       "code": "AMD US",
       "name": "ADVANCED MICRO DEVICES.amd us(超微半導體公司)",
       "shares": 40000,
-      "weight": "1.84%",
+      "weight": "1.81%",
       "lot_size": null,
       "reported_quantity": 40000.0,
       "quantity_unit": "股"
@@ -807,7 +771,7 @@
       "code": "2383",
       "name": "台光電",
       "shares": 140000,
-      "weight": "1.54%",
+      "weight": "1.41%",
       "lot_size": 1000,
       "reported_quantity": 140000.0,
       "quantity_unit": "股"
@@ -834,34 +798,34 @@
       "code": "GOOGL US",
       "name": "ALPHABET INC-CL A(Alphabet公司)",
       "shares": 44000,
-      "weight": "1.12%",
+      "weight": "1.1%",
       "lot_size": null,
       "reported_quantity": 44000.0,
       "quantity_unit": "股"
     },
     {
-      "code": "1303",
-      "name": "南亞",
-      "shares": 1600000,
-      "weight": "0.94%",
-      "lot_size": 1000,
-      "reported_quantity": 1600000.0,
+      "code": "SAIL US",
+      "name": "SAILPOINT INC",
+      "shares": 350000,
+      "weight": "0.85%",
+      "lot_size": null,
+      "reported_quantity": 350000.0,
       "quantity_unit": "股"
     },
     {
-      "code": "6223",
-      "name": "旺矽",
-      "shares": 55000,
-      "weight": "0.63%",
-      "lot_size": 1000,
-      "reported_quantity": 55000.0,
+      "code": "6324 JP",
+      "name": "HARMONIC DRIVE SYSTEMS INC.6324jp",
+      "shares": 190700,
+      "weight": "0.62%",
+      "lot_size": null,
+      "reported_quantity": 190700.0,
       "quantity_unit": "股"
     },
     {
       "code": "6532 JP",
       "name": "BAYCURRENT CONSULTING INC",
       "shares": 60000,
-      "weight": "0.48%",
+      "weight": "0.49%",
       "lot_size": null,
       "reported_quantity": 60000.0,
       "quantity_unit": "股"
@@ -870,86 +834,83 @@
       "code": "007660 KS",
       "name": "ISUPETASYS CO LTD",
       "shares": 90000,
-      "weight": "0.47%",
+      "weight": "0.46%",
       "lot_size": null,
       "reported_quantity": 90000.0,
       "quantity_unit": "股"
     },
     {
-      "code": "6324 JP",
-      "name": "HARMONIC DRIVE SYSTEMS INC.6324jp",
-      "shares": 55700,
-      "weight": "0.19%",
-      "lot_size": null,
-      "reported_quantity": 55700.0,
+      "code": "1303",
+      "name": "南亞",
+      "shares": 800000,
+      "weight": "0.42%",
+      "lot_size": 1000,
+      "reported_quantity": 800000.0,
+      "quantity_unit": "股"
+    },
+    {
+      "code": "6223",
+      "name": "旺矽",
+      "shares": 25000,
+      "weight": "0.25%",
+      "lot_size": 1000,
+      "reported_quantity": 25000.0,
       "quantity_unit": "股"
     }
   ],
   "changes": [
     {
-      "code": "NTSK US",
-      "name": "NETSKOPE INC-CL A",
-      "shares": 1700000,
-      "weight": "5.56%",
-      "lot_size": null,
-      "reported_quantity": 1700000.0,
+      "code": "1303",
+      "name": "南亞",
+      "shares": 800000,
+      "weight": "0.42%",
+      "lot_size": 1000,
+      "reported_quantity": 800000.0,
       "quantity_unit": "股",
-      "previous_shares": 1550000,
-      "delta_shares": 150000,
-      "delta_lots": null
+      "previous_shares": 1600000,
+      "delta_shares": -800000,
+      "delta_lots": -800.0
     },
     {
-      "code": "AMZN US",
-      "name": "AMAZON.COM INC(亞馬遜公司)",
-      "shares": 100000,
-      "weight": "2.35%",
+      "code": "SAIL US",
+      "name": "SAILPOINT INC",
+      "shares": 350000,
+      "weight": "0.85%",
       "lot_size": null,
-      "reported_quantity": 100000.0,
+      "reported_quantity": 350000.0,
       "quantity_unit": "股",
-      "previous_shares": 190000,
-      "delta_shares": -90000,
+      "previous_shares": 0,
+      "delta_shares": 350000,
       "delta_lots": null
     },
     {
       "code": "6324 JP",
       "name": "HARMONIC DRIVE SYSTEMS INC.6324jp",
-      "shares": 55700,
-      "weight": "0.19%",
+      "shares": 190700,
+      "weight": "0.62%",
       "lot_size": null,
-      "reported_quantity": 55700.0,
+      "reported_quantity": 190700.0,
       "quantity_unit": "股",
-      "previous_shares": 0,
-      "delta_shares": 55700,
+      "previous_shares": 55700,
+      "delta_shares": 135000,
       "delta_lots": null
     },
     {
-      "code": "ANT US",
-      "name": "ANTHROPIC PBC-CL A",
-      "shares": 585157,
-      "weight": "7.3%",
-      "lot_size": null,
-      "reported_quantity": 585157.0,
-      "quantity_unit": "股",
-      "previous_shares": 550157,
-      "delta_shares": 35000,
-      "delta_lots": null
-    },
-    {
-      "code": "2383",
-      "name": "台光電",
-      "shares": 140000,
-      "weight": "1.54%",
+      "code": "6223",
+      "name": "旺矽",
+      "shares": 25000,
+      "weight": "0.25%",
       "lot_size": 1000,
-      "reported_quantity": 140000.0,
+      "reported_quantity": 25000.0,
       "quantity_unit": "股",
-      "previous_shares": 110000,
-      "delta_shares": 30000,
-      "delta_lots": 30.0
+      "previous_shares": 55000,
+      "delta_shares": -30000,
+      "delta_lots": -30.0
     }
   ],
   "comparable": true,
-  "added_shares": 270700,
-  "reduced_shares": 90000,
+  "added_shares": 485000,
+  "reduced_shares": 830000,
   "comparison_note": "持股快照差異不是實際成交紀錄，可能包含申贖、分割或資料修正；海外持股不換算台股張數。",
   "profit_note": "基金及成分股實際買進成本未提供，無法由持股快照計算基金目前獲利。可另外輸入個人持倉成本試算。"
 }
