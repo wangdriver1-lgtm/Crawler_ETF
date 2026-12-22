@@ -1,7 +1,7 @@
 {
   "code": "00425A",
   "name": "主動聯博未來龍頭",
-  "asof": "20261218",
+  "asof": "20261221",
   "data_status": "fresh",
   "source_kind": "official",
   "source_name": "聯博投信官方每日持有明細",
@@ -9,6 +9,26 @@
   "date_basis": "issuer",
   "unchanged": false,
   "history": [
+    {
+      "date": "20261221",
+      "previous_date": "20261218",
+      "status": "changed",
+      "comparable": true,
+      "changes": [
+        {
+          "code": "SU FP",
+          "name": "SCHNEIDER ELECTRIC SE ORD EUR4",
+          "shares": 269,
+          "weight": "0.747207723000000%",
+          "lot_size": null,
+          "reported_quantity": 269.0,
+          "quantity_unit": "股",
+          "previous_shares": 349,
+          "delta_shares": -80,
+          "delta_lots": null
+        }
+      ]
+    },
     {
       "date": "20261218",
       "previous_date": "20261217",
@@ -2749,1083 +2769,999 @@
       "changes": []
     }
   ],
-  "previous_date": "20261217",
+  "previous_date": "20261218",
   "official_url": "https://www.abfunds.com.tw/zh-tw/etfs/pcf.TW00000425A0.html",
   "holdings": [
-    {
-      "code": "FWONK UW",
-      "name": "LIBERTY MEDIA CORPORATION SERIES C COM NPV",
-      "shares": 750,
-      "weight": "0.931899405000000%",
-      "lot_size": null,
-      "reported_quantity": 750.0,
-      "quantity_unit": "股"
-    },
-    {
-      "code": "VRTX UW",
-      "name": "VERTEX PHARMACEUTICALS INC COM USD0.01",
-      "shares": 84,
-      "weight": "0.498693868000000%",
-      "lot_size": null,
-      "reported_quantity": 84.0,
-      "quantity_unit": "股"
-    },
-    {
-      "code": "MRVL UW",
-      "name": "MARVELL TECHNOLOGY INC COM USD.002000000",
-      "shares": 384,
-      "weight": "0.760840889000000%",
-      "lot_size": null,
-      "reported_quantity": 384.0,
-      "quantity_unit": "股"
-    },
-    {
-      "code": "CRL UN",
-      "name": "CHARLES RIVER LABORATORIES INTERNATIONAL INC COM USD0.01",
-      "shares": 124,
-      "weight": "0.484729392000000%",
-      "lot_size": null,
-      "reported_quantity": 124.0,
-      "quantity_unit": "股"
-    },
-    {
-      "code": "CIEN UN",
-      "name": "CIENA CORP COM USD0.01",
-      "shares": 210,
-      "weight": "0.696586124000000%",
-      "lot_size": null,
-      "reported_quantity": 210.0,
-      "quantity_unit": "股"
-    },
-    {
-      "code": "BSX UN",
-      "name": "BOSTON SCIENTIFIC CORP",
-      "shares": 912,
-      "weight": "0.464229166000000%",
-      "lot_size": null,
-      "reported_quantity": 912.0,
-      "quantity_unit": "股"
-    },
-    {
-      "code": "AMD UW",
-      "name": "ADVANCED MICRO DEVICES INC",
-      "shares": 255,
-      "weight": "1.478940464000000%",
-      "lot_size": null,
-      "reported_quantity": 255.0,
-      "quantity_unit": "股"
-    },
-    {
-      "code": "SAABB SS",
-      "name": "SAAB AB",
-      "shares": 948,
-      "weight": "0.723543186000000%",
-      "lot_size": null,
-      "reported_quantity": 948.0,
-      "quantity_unit": "股"
-    },
-    {
-      "code": "SNPS UW",
-      "name": "SYNOPSYS INC COM USD0.01",
-      "shares": 97,
-      "weight": "0.527517848000000%",
-      "lot_size": null,
-      "reported_quantity": 97.0,
-      "quantity_unit": "股"
-    },
-    {
-      "code": "RGEN UW",
-      "name": "REPLIGEN CORP COM USD 0.01",
-      "shares": 264,
-      "weight": "0.530303365000000%",
-      "lot_size": null,
-      "reported_quantity": 264.0,
-      "quantity_unit": "股"
-    },
-    {
-      "code": "KRMN UN",
-      "name": "KARMAN HOLDINGS INC COM USD .001000000",
-      "shares": 1061,
-      "weight": "0.461240390000000%",
-      "lot_size": null,
-      "reported_quantity": 1061.0,
-      "quantity_unit": "股"
-    },
-    {
-      "code": "AAPL UW",
-      "name": "APPLE INC COM NPV",
-      "shares": 230,
-      "weight": "0.878546209000000%",
-      "lot_size": null,
-      "reported_quantity": 230.0,
-      "quantity_unit": "股"
-    },
-    {
-      "code": "GFS UW",
-      "name": "GLOBALFOUNDRIES INC ORD USD.020000000",
-      "shares": 547,
-      "weight": "0.248185619000000%",
-      "lot_size": null,
-      "reported_quantity": 547.0,
-      "quantity_unit": "股"
-    },
-    {
-      "code": "QNT UQ",
-      "name": "QUANTINUUM INC COM USD .0001",
-      "shares": 996,
-      "weight": "0.762564671000000%",
-      "lot_size": null,
-      "reported_quantity": 996.0,
-      "quantity_unit": "股"
-    },
-    {
-      "code": "P UN",
-      "name": "EVERPURE INC COM USD 0.0001",
-      "shares": 441,
-      "weight": "0.666605099000000%",
-      "lot_size": null,
-      "reported_quantity": 441.0,
-      "quantity_unit": "股"
-    },
-    {
-      "code": "005930 KP",
-      "name": "SAMSUNG ELECTRONICS CO LTD ORD KRW100",
-      "shares": 588,
-      "weight": "0.877911833000000%",
-      "lot_size": null,
-      "reported_quantity": 588.0,
-      "quantity_unit": "股"
-    },
-    {
-      "code": "AMAT UW",
-      "name": "APPLIED MATERIALS INC COM USD0.01",
-      "shares": 202,
-      "weight": "0.749890810000000%",
-      "lot_size": null,
-      "reported_quantity": 202.0,
-      "quantity_unit": "股"
-    },
-    {
-      "code": "AXON UW",
-      "name": "AXON ENTERPRISE INC COM USD0.00001",
-      "shares": 104,
-      "weight": "0.518457917000000%",
-      "lot_size": null,
-      "reported_quantity": 104.0,
-      "quantity_unit": "股"
-    },
-    {
-      "code": "RVTY UN",
-      "name": "REVVITY INC COM USD1",
-      "shares": 272,
-      "weight": "0.486174417000000%",
-      "lot_size": null,
-      "reported_quantity": 272.0,
-      "quantity_unit": "股"
-    },
-    {
-      "code": "ROK UN",
-      "name": "ROCKWELL AUTOMATION INC",
-      "shares": 207,
-      "weight": "0.932063721000000%",
-      "lot_size": null,
-      "reported_quantity": 207.0,
-      "quantity_unit": "股"
-    },
-    {
-      "code": "ASML UW",
-      "name": "ASML HOLDING NV - NY REG SHS EUR0.09 (1 ADR REPS 1 ORD SHR)",
-      "shares": 61,
-      "weight": "0.989550098000000%",
-      "lot_size": null,
-      "reported_quantity": 61.0,
-      "quantity_unit": "股"
-    },
-    {
-      "code": "CARR UN",
-      "name": "CARRIER GLOBAL CORP-WI COM USD.010000000",
-      "shares": 1156,
-      "weight": "0.643077494000000%",
-      "lot_size": null,
-      "reported_quantity": 1156.0,
-      "quantity_unit": "股"
-    },
-    {
-      "code": "LONN SE",
-      "name": "LONZA GROUP AG-REG ORD CHF1",
-      "shares": 136,
-      "weight": "1.250078212000000%",
-      "lot_size": null,
-      "reported_quantity": 136.0,
-      "quantity_unit": "股"
-    },
-    {
-      "code": "SMTC UW",
-      "name": "SEMTECH CORP COM USD0.01",
-      "shares": 548,
-      "weight": "0.776037907000000%",
-      "lot_size": null,
-      "reported_quantity": 548.0,
-      "quantity_unit": "股"
-    },
-    {
-      "code": "6857 JT",
-      "name": "ADVANTEST CORPORATION ORD NPV",
-      "shares": 345,
-      "weight": "0.707709401000000%",
-      "lot_size": null,
-      "reported_quantity": 345.0,
-      "quantity_unit": "股"
-    },
-    {
-      "code": "HON UW",
-      "name": "HONEYWELL INTERNATIONAL INC COM NPV",
-      "shares": 389,
-      "weight": "1.000828467000000%",
-      "lot_size": null,
-      "reported_quantity": 389.0,
-      "quantity_unit": "股"
-    },
-    {
-      "code": "LITE UW",
-      "name": "LUMENTUM HOLDINGS INC COM USD0.001",
-      "shares": 84,
-      "weight": "0.656606755000000%",
-      "lot_size": null,
-      "reported_quantity": 84.0,
-      "quantity_unit": "股"
-    },
-    {
-      "code": "LSCC UW",
-      "name": "LATTICE SEMICONDUCTOR CORP COM USD .01",
-      "shares": 719,
-      "weight": "1.505013772000000%",
-      "lot_size": null,
-      "reported_quantity": 719.0,
-      "quantity_unit": "股"
-    },
-    {
-      "code": "DIM FP",
-      "name": "SARTORIUS STEDIM BIOTECH ORD EUR0.2",
-      "shares": 249,
-      "weight": "0.696525317000000%",
-      "lot_size": null,
-      "reported_quantity": 249.0,
-      "quantity_unit": "股"
-    },
-    {
-      "code": "PRY IM",
-      "name": "PRYSMIAN SPA ORD EUR0.1",
-      "shares": 496,
-      "weight": "0.627901998000000%",
-      "lot_size": null,
-      "reported_quantity": 496.0,
-      "quantity_unit": "股"
-    },
-    {
-      "code": "ITT UN",
-      "name": "ITT INC COM USD1.0",
-      "shares": 301,
-      "weight": "0.777755881000000%",
-      "lot_size": null,
-      "reported_quantity": 301.0,
-      "quantity_unit": "股"
-    },
-    {
-      "code": "META UW",
-      "name": "META PLATFORMS INC COM USD.000006",
-      "shares": 408,
-      "weight": "3.287375000000000%",
-      "lot_size": null,
-      "reported_quantity": 408.0,
-      "quantity_unit": "股"
-    },
-    {
-      "code": "6098 JT",
-      "name": "RECRUIT HOLDINGS CO LTD ORD NPV",
-      "shares": 395,
-      "weight": "0.459299342000000%",
-      "lot_size": null,
-      "reported_quantity": 395.0,
-      "quantity_unit": "股"
-    },
-    {
-      "code": "DELL UN",
-      "name": "DELL TECHNOLOGIES INC COM NPV",
-      "shares": 119,
-      "weight": "0.476744176000000%",
-      "lot_size": null,
-      "reported_quantity": 119.0,
-      "quantity_unit": "股"
-    },
-    {
-      "code": "QCOM UW",
-      "name": "QUALCOMM INC COM USD 0.0001",
-      "shares": 268,
-      "weight": "0.511757851000000%",
-      "lot_size": null,
-      "reported_quantity": 268.0,
-      "quantity_unit": "股"
-    },
-    {
-      "code": "TSLA UW",
-      "name": "TESLA INC COM USD0.001",
-      "shares": 281,
-      "weight": "1.249948058000000%",
-      "lot_size": null,
-      "reported_quantity": 281.0,
-      "quantity_unit": "股"
-    },
-    {
-      "code": "SITM UQ",
-      "name": "SITIME CORP COM USD.000100000",
-      "shares": 293,
-      "weight": "0.580338810000000%",
-      "lot_size": null,
-      "reported_quantity": 293.0,
-      "quantity_unit": "股"
-    },
-    {
-      "code": "PFE UN",
-      "name": "PFIZER INC COM USD 0.05",
-      "shares": 1496,
-      "weight": "0.436326518000000%",
-      "lot_size": null,
-      "reported_quantity": 1496.0,
-      "quantity_unit": "股"
-    },
-    {
-      "code": "EQIX UW",
-      "name": "EQUINIX INC REIT COM USD0.001",
-      "shares": 94,
-      "weight": "1.120791511000000%",
-      "lot_size": null,
-      "reported_quantity": 94.0,
-      "quantity_unit": "股"
-    },
-    {
-      "code": "ARM UW",
-      "name": "ARM HOLDINGS PLC  ADR (1 ADR REPS 1.000000 ORD  SHRS)",
-      "shares": 510,
-      "weight": "1.126133322000000%",
-      "lot_size": null,
-      "reported_quantity": 510.0,
-      "quantity_unit": "股"
-    },
-    {
-      "code": "RTX UN",
-      "name": "RTX CORPORATION",
-      "shares": 437,
-      "weight": "0.996818267000000%",
-      "lot_size": null,
-      "reported_quantity": 437.0,
-      "quantity_unit": "股"
-    },
-    {
-      "code": "2454",
-      "name": "聯發科技",
-      "shares": 790,
-      "weight": "0.979645015000000%",
-      "lot_size": 1000,
-      "reported_quantity": 790.0,
-      "quantity_unit": "股"
-    },
-    {
-      "code": "ENR GY",
-      "name": "SIEMENS ENERGY AG ORD NPV",
-      "shares": 427,
-      "weight": "0.678162225000000%",
-      "lot_size": null,
-      "reported_quantity": 427.0,
-      "quantity_unit": "股"
-    },
-    {
-      "code": "TXG UW",
-      "name": "10X GENOMICS INC-CLASS A COM NPV",
-      "shares": 611,
-      "weight": "0.492880973000000%",
-      "lot_size": null,
-      "reported_quantity": 611.0,
-      "quantity_unit": "股"
-    },
-    {
-      "code": "HUBS UN",
-      "name": "HUBSPOT INC COM USD0.001",
-      "shares": 187,
-      "weight": "0.339552881000000%",
-      "lot_size": null,
-      "reported_quantity": 187.0,
-      "quantity_unit": "股"
-    },
-    {
-      "code": "AMGN UW",
-      "name": "AMGEN INC COM USD0.0001",
-      "shares": 136,
-      "weight": "0.731399272000000%",
-      "lot_size": null,
-      "reported_quantity": 136.0,
-      "quantity_unit": "股"
-    },
-    {
-      "code": "U UN",
-      "name": "UNITY SOFTWARE INC COM NPV",
-      "shares": 903,
-      "weight": "0.509993759000000%",
-      "lot_size": null,
-      "reported_quantity": 903.0,
-      "quantity_unit": "股"
-    },
-    {
-      "code": "BAH UN",
-      "name": "BOOZ ALLEN HAMILTON HOLDING CO COM USD0.01",
-      "shares": 788,
-      "weight": "0.954430523000000%",
-      "lot_size": null,
-      "reported_quantity": 788.0,
-      "quantity_unit": "股"
-    },
-    {
-      "code": "DHR UN",
-      "name": "DANAHER CORPORATION",
-      "shares": 268,
-      "weight": "0.706701641000000%",
-      "lot_size": null,
-      "reported_quantity": 268.0,
-      "quantity_unit": "股"
-    },
-    {
-      "code": "LRCX UW",
-      "name": "LAM RESEARCH CORP COM USD.001000000",
-      "shares": 229,
-      "weight": "0.510654098000000%",
-      "lot_size": null,
-      "reported_quantity": 229.0,
-      "quantity_unit": "股"
-    },
-    {
-      "code": "ILMN UW",
-      "name": "ILLUMINA INC COM USD0.01",
-      "shares": 169,
-      "weight": "0.446217253000000%",
-      "lot_size": null,
-      "reported_quantity": 169.0,
-      "quantity_unit": "股"
-    },
-    {
-      "code": "AVGO UW",
-      "name": "BROADCOM INC COM NPV",
-      "shares": 731,
-      "weight": "3.232795753000000%",
-      "lot_size": null,
-      "reported_quantity": 731.0,
-      "quantity_unit": "股"
-    },
-    {
-      "code": "GOOGL UW",
-      "name": "ALPHABET INC-CL A COM USD0.001",
-      "shares": 290,
-      "weight": "0.926466384000000%",
-      "lot_size": null,
-      "reported_quantity": 290.0,
-      "quantity_unit": "股"
-    },
-    {
-      "code": "NET UN",
-      "name": "CLOUDFLARE INC - CLASS A COM USD.001000000",
-      "shares": 222,
-      "weight": "0.941057038000000%",
-      "lot_size": null,
-      "reported_quantity": 222.0,
-      "quantity_unit": "股"
-    },
-    {
-      "code": "MU UW",
-      "name": "MICRON TECHNOLOGY",
-      "shares": 180,
-      "weight": "1.641479481000000%",
-      "lot_size": null,
-      "reported_quantity": 180.0,
-      "quantity_unit": "股"
-    },
-    {
-      "code": "6920 JT",
-      "name": "LASERTEC CORP ORD NPV",
-      "shares": 200,
-      "weight": "0.536000795000000%",
-      "lot_size": null,
-      "reported_quantity": 200.0,
-      "quantity_unit": "股"
-    },
-    {
-      "code": "NVDA UW",
-      "name": "NVIDIA CORPORATION",
-      "shares": 1599,
-      "weight": "2.553720054000000%",
-      "lot_size": null,
-      "reported_quantity": 1599.0,
-      "quantity_unit": "股"
-    },
-    {
-      "code": "LLY UN",
-      "name": "ELI LILLY & CO",
-      "shares": 147,
-      "weight": "2.186108408000000%",
-      "lot_size": null,
-      "reported_quantity": 147.0,
-      "quantity_unit": "股"
-    },
-    {
-      "code": "ABB SS",
-      "name": "ABB LTD ORD CHF0.86",
-      "shares": 755,
-      "weight": "0.682830373000000%",
-      "lot_size": null,
-      "reported_quantity": 755.0,
-      "quantity_unit": "股"
-    },
-    {
-      "code": "NOC UN",
-      "name": "NORTHROP GRUMMAN CORPORATION",
-      "shares": 150,
-      "weight": "0.951102182000000%",
-      "lot_size": null,
-      "reported_quantity": 150.0,
-      "quantity_unit": "股"
-    },
-    {
-      "code": "RBRK UN",
-      "name": "RUBRIK INC-A COM USD.000025000",
-      "shares": 538,
-      "weight": "0.798564925000000%",
-      "lot_size": null,
-      "reported_quantity": 538.0,
-      "quantity_unit": "股"
-    },
-    {
-      "code": "SNOW UN",
-      "name": "SNOWFLAKE INC-CLASS A COM 1.000000000",
-      "shares": 239,
-      "weight": "0.797024932000000%",
-      "lot_size": null,
-      "reported_quantity": 239.0,
-      "quantity_unit": "股"
-    },
-    {
-      "code": "SU FP",
-      "name": "SCHNEIDER ELECTRIC SE ORD EUR4",
-      "shares": 349,
-      "weight": "0.976254501000000%",
-      "lot_size": null,
-      "reported_quantity": 349.0,
-      "quantity_unit": "股"
-    },
-    {
-      "code": "PH UN",
-      "name": "PARKER HANNIFIN CORPORATION",
-      "shares": 73,
-      "weight": "0.775775548000000%",
-      "lot_size": null,
-      "reported_quantity": 73.0,
-      "quantity_unit": "股"
-    },
-    {
-      "code": "CVNA UN",
-      "name": "CARVANA CO COM USD0.001",
-      "shares": 262,
-      "weight": "0.236031694000000%",
-      "lot_size": null,
-      "reported_quantity": 262.0,
-      "quantity_unit": "股"
-    },
-    {
-      "code": "KLAC UW",
-      "name": "KLA CORP COM USD0.001",
-      "shares": 754,
-      "weight": "1.303107217000000%",
-      "lot_size": null,
-      "reported_quantity": 754.0,
-      "quantity_unit": "股"
-    },
-    {
-      "code": "SHOP UW",
-      "name": "SHOPIFY INC - CLASS A",
-      "shares": 527,
-      "weight": "0.987615541000000%",
-      "lot_size": null,
-      "reported_quantity": 527.0,
-      "quantity_unit": "股"
-    },
-    {
-      "code": "PANW UW",
-      "name": "PALO ALTO NETWORKS INC COM USD0.0001",
-      "shares": 366,
-      "weight": "2.017621900000000%",
-      "lot_size": null,
-      "reported_quantity": 366.0,
-      "quantity_unit": "股"
-    },
-    {
-      "code": "NTAP UW",
-      "name": "NETAPP INC COM USD0.001",
-      "shares": 284,
-      "weight": "0.636158796000000%",
-      "lot_size": null,
-      "reported_quantity": 284.0,
-      "quantity_unit": "股"
-    },
-    {
-      "code": "OKTA UW",
-      "name": "OKTA INC COM NPV",
-      "shares": 365,
-      "weight": "0.924137946000000%",
-      "lot_size": null,
-      "reported_quantity": 365.0,
-      "quantity_unit": "股"
-    },
-    {
-      "code": "ANET UN",
-      "name": "ARISTA NETWORKS INC COM NPV",
-      "shares": 547,
-      "weight": "1.399292595000000%",
-      "lot_size": null,
-      "reported_quantity": 547.0,
-      "quantity_unit": "股"
-    },
     {
       "code": "ETN UN",
       "name": "EATON CORP PLC ORD USD0.01",
       "shares": 195,
-      "weight": "0.739517716000000%",
+      "weight": "0.736591899000000%",
       "lot_size": null,
       "reported_quantity": 195.0,
-      "quantity_unit": "股"
-    },
-    {
-      "code": "EW UN",
-      "name": "EDWARDS LIFESCIENCES CORP ORD USD1",
-      "shares": 666,
-      "weight": "0.797625147000000%",
-      "lot_size": null,
-      "reported_quantity": 666.0,
-      "quantity_unit": "股"
-    },
-    {
-      "code": "PLTR UW",
-      "name": "PALANTIR TECHNOLOGIES INC COM USD0.001",
-      "shares": 712,
-      "weight": "1.644719685000000%",
-      "lot_size": null,
-      "reported_quantity": 712.0,
-      "quantity_unit": "股"
-    },
-    {
-      "code": "2330",
-      "name": "台灣積體電路製造",
-      "shares": 2180,
-      "weight": "1.582524508000000%",
-      "lot_size": 1000,
-      "reported_quantity": 2180.0,
-      "quantity_unit": "股"
-    },
-    {
-      "code": "CRS UN",
-      "name": "CARPENTER TECHNOLOGY CORP COM USD5",
-      "shares": 136,
-      "weight": "0.481114096000000%",
-      "lot_size": null,
-      "reported_quantity": 136.0,
-      "quantity_unit": "股"
-    },
-    {
-      "code": "DE UN",
-      "name": "DEERE AND CO",
-      "shares": 64,
-      "weight": "0.450721769000000%",
-      "lot_size": null,
-      "reported_quantity": 64.0,
-      "quantity_unit": "股"
-    },
-    {
-      "code": "TWLO UN",
-      "name": "TWILIO INC - A SHRS COM NPV",
-      "shares": 146,
-      "weight": "0.278892573000000%",
-      "lot_size": null,
-      "reported_quantity": 146.0,
-      "quantity_unit": "股"
-    },
-    {
-      "code": "DT UN",
-      "name": "DYNATRACE INC COM USD.001000000",
-      "shares": 888,
-      "weight": "0.519196827000000%",
-      "lot_size": null,
-      "reported_quantity": 888.0,
-      "quantity_unit": "股"
-    },
-    {
-      "code": "ANT UW",
-      "name": "ANTHROPIC PBC COM USD .00001",
-      "shares": 1097,
-      "weight": "1.923813810000000%",
-      "lot_size": null,
-      "reported_quantity": 1097.0,
       "quantity_unit": "股"
     },
     {
       "code": "MSFT UW",
       "name": "MICROSOFT CORP",
       "shares": 325,
-      "weight": "1.661860142000000%",
+      "weight": "1.671012438000000%",
       "lot_size": null,
       "reported_quantity": 325.0,
       "quantity_unit": "股"
     },
     {
-      "code": "INTC UW",
-      "name": "INTEL CORP",
-      "shares": 1391,
-      "weight": "0.924981390000000%",
+      "code": "PRY IM",
+      "name": "PRYSMIAN SPA ORD EUR0.1",
+      "shares": 496,
+      "weight": "0.624302618000000%",
       "lot_size": null,
-      "reported_quantity": 1391.0,
+      "reported_quantity": 496.0,
       "quantity_unit": "股"
     },
     {
-      "code": "AMZN UW",
-      "name": "AMAZON COM INC COM USD0.01",
-      "shares": 748,
-      "weight": "2.236447889000000%",
+      "code": "RBRK UN",
+      "name": "RUBRIK INC-A COM USD.000025000",
+      "shares": 538,
+      "weight": "0.840535231000000%",
       "lot_size": null,
-      "reported_quantity": 748.0,
+      "reported_quantity": 538.0,
       "quantity_unit": "股"
     },
     {
-      "code": "DDOG UW",
-      "name": "DATADOG INC - CLASS A COM USD.000010000",
-      "shares": 449,
-      "weight": "1.031401167000000%",
+      "code": "ANT UW",
+      "name": "ANTHROPIC PBC COM USD .00001",
+      "shares": 1097,
+      "weight": "1.825760605000000%",
       "lot_size": null,
-      "reported_quantity": 449.0,
+      "reported_quantity": 1097.0,
       "quantity_unit": "股"
     },
     {
-      "code": "KMAR NO",
-      "name": "KONGSBERG GRUPPEN ASA",
-      "shares": 1362,
-      "weight": "0.096015938000000%",
+      "code": "AVGO UW",
+      "name": "BROADCOM INC COM NPV",
+      "shares": 731,
+      "weight": "3.275367895000000%",
       "lot_size": null,
-      "reported_quantity": 1362.0,
+      "reported_quantity": 731.0,
       "quantity_unit": "股"
     },
     {
-      "code": "BKR UW",
-      "name": "BAKER HUGHES CO COM USD0.0001",
-      "shares": 1350,
-      "weight": "0.720616925000000%",
+      "code": "DE UN",
+      "name": "DEERE AND CO",
+      "shares": 64,
+      "weight": "0.449765479000000%",
       "lot_size": null,
-      "reported_quantity": 1350.0,
+      "reported_quantity": 64.0,
       "quantity_unit": "股"
     },
     {
-      "code": "BA/ LN",
-      "name": "BAE SYSTEMS PLC ORD GBp 2.5",
-      "shares": 3889,
-      "weight": "1.148166709000000%",
+      "code": "SHOP UW",
+      "name": "SHOPIFY INC - CLASS A",
+      "shares": 527,
+      "weight": "1.025643068000000%",
       "lot_size": null,
-      "reported_quantity": 3889.0,
-      "quantity_unit": "股"
-    },
-    {
-      "code": "LDO IM",
-      "name": "LEONARDO SPA",
-      "shares": 1222,
-      "weight": "0.843316293000000%",
-      "lot_size": null,
-      "reported_quantity": 1222.0,
-      "quantity_unit": "股"
-    },
-    {
-      "code": "ADI UW",
-      "name": "ANALOG DEVICES INC COM USD0.167",
-      "shares": 128,
-      "weight": "0.531474074000000%",
-      "lot_size": null,
-      "reported_quantity": 128.0,
-      "quantity_unit": "股"
-    },
-    {
-      "code": "EBAY UW",
-      "name": "EBAY INC",
-      "shares": 504,
-      "weight": "0.576135256000000%",
-      "lot_size": null,
-      "reported_quantity": 504.0,
-      "quantity_unit": "股"
-    },
-    {
-      "code": "ABT UN",
-      "name": "ABBOTT LABORATORIES",
-      "shares": 655,
-      "weight": "0.777266007000000%",
-      "lot_size": null,
-      "reported_quantity": 655.0,
-      "quantity_unit": "股"
-    },
-    {
-      "code": "CLS UN",
-      "name": "CELESTICA INC COM NPV",
-      "shares": 254,
-      "weight": "0.700319276000000%",
-      "lot_size": null,
-      "reported_quantity": 254.0,
-      "quantity_unit": "股"
-    },
-    {
-      "code": "SPOT UN",
-      "name": "SPOTIFY TECHNOLOGY SA COM USD0.000625",
-      "shares": 127,
-      "weight": "0.860016752000000%",
-      "lot_size": null,
-      "reported_quantity": 127.0,
-      "quantity_unit": "股"
-    },
-    {
-      "code": "IFX GY",
-      "name": "INFINEON TECHNOLOGIES AG",
-      "shares": 1100,
-      "weight": "0.666598950000000%",
-      "lot_size": null,
-      "reported_quantity": 1100.0,
-      "quantity_unit": "股"
-    },
-    {
-      "code": "SN UN",
-      "name": "SHARKNINJA INC ORD NPV",
-      "shares": 192,
-      "weight": "0.549395118000000%",
-      "lot_size": null,
-      "reported_quantity": 192.0,
-      "quantity_unit": "股"
-    },
-    {
-      "code": "CSCO UW",
-      "name": "CISCO SYSTEMS INC COM USD 0.001",
-      "shares": 705,
-      "weight": "1.044214064000000%",
-      "lot_size": null,
-      "reported_quantity": 705.0,
-      "quantity_unit": "股"
-    },
-    {
-      "code": "3008",
-      "name": "大立光電",
-      "shares": 290,
-      "weight": "0.399243690000000%",
-      "lot_size": 1000,
-      "reported_quantity": 290.0,
-      "quantity_unit": "股"
-    },
-    {
-      "code": "GILD UW",
-      "name": "GILEAD SCIENCES INC",
-      "shares": 521,
-      "weight": "0.922459258000000%",
-      "lot_size": null,
-      "reported_quantity": 521.0,
-      "quantity_unit": "股"
-    },
-    {
-      "code": "FFIV UW",
-      "name": "F5 INC COM NPV",
-      "shares": 144,
-      "weight": "0.739181910000000%",
-      "lot_size": null,
-      "reported_quantity": 144.0,
-      "quantity_unit": "股"
-    },
-    {
-      "code": "A UN",
-      "name": "AGILENT TECHNOLOGIES INC",
-      "shares": 342,
-      "weight": "0.713903195000000%",
-      "lot_size": null,
-      "reported_quantity": 342.0,
-      "quantity_unit": "股"
-    },
-    {
-      "code": "TMO UN",
-      "name": "THERMO FISHER SCIENTIFIC INC COM USD1",
-      "shares": 85,
-      "weight": "0.684802508000000%",
-      "lot_size": null,
-      "reported_quantity": 85.0,
-      "quantity_unit": "股"
-    },
-    {
-      "code": "SPCX UW",
-      "name": "SPACE EXPLORATION TECHNOLOGIES CORP COM USD .001",
-      "shares": 1207,
-      "weight": "2.102115556000000%",
-      "lot_size": null,
-      "reported_quantity": 1207.0,
+      "reported_quantity": 527.0,
       "quantity_unit": "股"
     },
     {
       "code": "STX UW",
       "name": "SEAGATE TECHNOLOGY HOLDINGS ORD NPV",
       "shares": 83,
-      "weight": "0.575931313000000%",
+      "weight": "0.569001122000000%",
       "lot_size": null,
       "reported_quantity": 83.0,
+      "quantity_unit": "股"
+    },
+    {
+      "code": "OKTA UW",
+      "name": "OKTA INC COM NPV",
+      "shares": 365,
+      "weight": "0.917270255000000%",
+      "lot_size": null,
+      "reported_quantity": 365.0,
+      "quantity_unit": "股"
+    },
+    {
+      "code": "KLAC UW",
+      "name": "KLA CORP COM USD0.001",
+      "shares": 754,
+      "weight": "1.242560716000000%",
+      "lot_size": null,
+      "reported_quantity": 754.0,
+      "quantity_unit": "股"
+    },
+    {
+      "code": "GFS UW",
+      "name": "GLOBALFOUNDRIES INC ORD USD.020000000",
+      "shares": 547,
+      "weight": "0.242156017000000%",
+      "lot_size": null,
+      "reported_quantity": 547.0,
+      "quantity_unit": "股"
+    },
+    {
+      "code": "IFX GY",
+      "name": "INFINEON TECHNOLOGIES AG",
+      "shares": 1100,
+      "weight": "0.657228705000000%",
+      "lot_size": null,
+      "reported_quantity": 1100.0,
+      "quantity_unit": "股"
+    },
+    {
+      "code": "NOC UN",
+      "name": "NORTHROP GRUMMAN CORPORATION",
+      "shares": 150,
+      "weight": "0.952916461000000%",
+      "lot_size": null,
+      "reported_quantity": 150.0,
+      "quantity_unit": "股"
+    },
+    {
+      "code": "NET UN",
+      "name": "CLOUDFLARE INC - CLASS A COM USD.001000000",
+      "shares": 222,
+      "weight": "0.990254386000000%",
+      "lot_size": null,
+      "reported_quantity": 222.0,
+      "quantity_unit": "股"
+    },
+    {
+      "code": "NTAP UW",
+      "name": "NETAPP INC COM USD0.001",
+      "shares": 284,
+      "weight": "0.631496325000000%",
+      "lot_size": null,
+      "reported_quantity": 284.0,
+      "quantity_unit": "股"
+    },
+    {
+      "code": "DELL UN",
+      "name": "DELL TECHNOLOGIES INC COM NPV",
+      "shares": 119,
+      "weight": "0.474370047000000%",
+      "lot_size": null,
+      "reported_quantity": 119.0,
+      "quantity_unit": "股"
+    },
+    {
+      "code": "DHR UN",
+      "name": "DANAHER CORPORATION",
+      "shares": 268,
+      "weight": "0.716364221000000%",
+      "lot_size": null,
+      "reported_quantity": 268.0,
+      "quantity_unit": "股"
+    },
+    {
+      "code": "ASML UW",
+      "name": "ASML HOLDING NV - NY REG SHS EUR0.09 (1 ADR REPS 1 ORD SHR)",
+      "shares": 61,
+      "weight": "0.962977201000000%",
+      "lot_size": null,
+      "reported_quantity": 61.0,
+      "quantity_unit": "股"
+    },
+    {
+      "code": "ILMN UW",
+      "name": "ILLUMINA INC COM USD0.01",
+      "shares": 169,
+      "weight": "0.450449156000000%",
+      "lot_size": null,
+      "reported_quantity": 169.0,
+      "quantity_unit": "股"
+    },
+    {
+      "code": "CIEN UN",
+      "name": "CIENA CORP COM USD0.01",
+      "shares": 210,
+      "weight": "0.690918883000000%",
+      "lot_size": null,
+      "reported_quantity": 210.0,
+      "quantity_unit": "股"
+    },
+    {
+      "code": "DDOG UW",
+      "name": "DATADOG INC - CLASS A COM USD.000010000",
+      "shares": 449,
+      "weight": "1.027271339000000%",
+      "lot_size": null,
+      "reported_quantity": 449.0,
+      "quantity_unit": "股"
+    },
+    {
+      "code": "3008",
+      "name": "大立光電",
+      "shares": 290,
+      "weight": "0.415719722000000%",
+      "lot_size": 1000,
+      "reported_quantity": 290.0,
+      "quantity_unit": "股"
+    },
+    {
+      "code": "6098 JT",
+      "name": "RECRUIT HOLDINGS CO LTD ORD NPV",
+      "shares": 395,
+      "weight": "0.454486413000000%",
+      "lot_size": null,
+      "reported_quantity": 395.0,
+      "quantity_unit": "股"
+    },
+    {
+      "code": "ADI UW",
+      "name": "ANALOG DEVICES INC COM USD0.167",
+      "shares": 128,
+      "weight": "0.528236330000000%",
+      "lot_size": null,
+      "reported_quantity": 128.0,
+      "quantity_unit": "股"
+    },
+    {
+      "code": "TWLO UN",
+      "name": "TWILIO INC - A SHRS COM NPV",
+      "shares": 146,
+      "weight": "0.291801824000000%",
+      "lot_size": null,
+      "reported_quantity": 146.0,
       "quantity_unit": "股"
     },
     {
       "code": "MPWR UW",
       "name": "MONOLITHIC POWER SYSTEMS INC COM USD0.001",
       "shares": 47,
-      "weight": "0.817315407000000%",
+      "weight": "0.807272904000000%",
       "lot_size": null,
       "reported_quantity": 47.0,
       "quantity_unit": "股"
     },
     {
-      "code": "CRWD UW",
-      "name": "CROWDSTRIKE HOLDINGS INC COM NPV",
-      "shares": 628,
-      "weight": "1.812035825000000%",
+      "code": "6920 JT",
+      "name": "LASERTEC CORP ORD NPV",
+      "shares": 200,
+      "weight": "0.559338035000000%",
       "lot_size": null,
-      "reported_quantity": 628.0,
+      "reported_quantity": 200.0,
+      "quantity_unit": "股"
+    },
+    {
+      "code": "VRTX UW",
+      "name": "VERTEX PHARMACEUTICALS INC COM USD0.01",
+      "shares": 84,
+      "weight": "0.493443448000000%",
+      "lot_size": null,
+      "reported_quantity": 84.0,
+      "quantity_unit": "股"
+    },
+    {
+      "code": "SITM UQ",
+      "name": "SITIME CORP COM USD.000100000",
+      "shares": 293,
+      "weight": "0.565932210000000%",
+      "lot_size": null,
+      "reported_quantity": 293.0,
+      "quantity_unit": "股"
+    },
+    {
+      "code": "BAH UN",
+      "name": "BOOZ ALLEN HAMILTON HOLDING CO COM USD0.01",
+      "shares": 788,
+      "weight": "0.947801947000000%",
+      "lot_size": null,
+      "reported_quantity": 788.0,
       "quantity_unit": "股"
     },
     {
       "code": "MRK UN",
       "name": "MERCK & CO INC COM USD 0.5",
       "shares": 581,
-      "weight": "0.893732296000000%",
+      "weight": "0.886096959000000%",
       "lot_size": null,
       "reported_quantity": 581.0,
+      "quantity_unit": "股"
+    },
+    {
+      "code": "A UN",
+      "name": "AGILENT TECHNOLOGIES INC",
+      "shares": 342,
+      "weight": "0.716231218000000%",
+      "lot_size": null,
+      "reported_quantity": 342.0,
+      "quantity_unit": "股"
+    },
+    {
+      "code": "FFIV UW",
+      "name": "F5 INC COM NPV",
+      "shares": 144,
+      "weight": "0.731962574000000%",
+      "lot_size": null,
+      "reported_quantity": 144.0,
+      "quantity_unit": "股"
+    },
+    {
+      "code": "CARR UN",
+      "name": "CARRIER GLOBAL CORP-WI COM USD.010000000",
+      "shares": 1156,
+      "weight": "0.640930049000000%",
+      "lot_size": null,
+      "reported_quantity": 1156.0,
+      "quantity_unit": "股"
+    },
+    {
+      "code": "005930 KP",
+      "name": "SAMSUNG ELECTRONICS CO LTD ORD KRW100",
+      "shares": 588,
+      "weight": "0.916963534000000%",
+      "lot_size": null,
+      "reported_quantity": 588.0,
+      "quantity_unit": "股"
+    },
+    {
+      "code": "QNT UQ",
+      "name": "QUANTINUUM INC COM USD .0001",
+      "shares": 996,
+      "weight": "0.747902258000000%",
+      "lot_size": null,
+      "reported_quantity": 996.0,
+      "quantity_unit": "股"
+    },
+    {
+      "code": "QCOM UW",
+      "name": "QUALCOMM INC COM USD 0.0001",
+      "shares": 268,
+      "weight": "0.496048545000000%",
+      "lot_size": null,
+      "reported_quantity": 268.0,
+      "quantity_unit": "股"
+    },
+    {
+      "code": "AMD UW",
+      "name": "ADVANCED MICRO DEVICES INC",
+      "shares": 255,
+      "weight": "1.443080974000000%",
+      "lot_size": null,
+      "reported_quantity": 255.0,
+      "quantity_unit": "股"
+    },
+    {
+      "code": "RKLB UR",
+      "name": "ROCKET LAB CORP COM NPV",
+      "shares": 616,
+      "weight": "0.421963406000000%",
+      "lot_size": null,
+      "reported_quantity": 616.0,
+      "quantity_unit": "股"
+    },
+    {
+      "code": "SPOT UN",
+      "name": "SPOTIFY TECHNOLOGY SA COM USD0.000625",
+      "shares": 127,
+      "weight": "0.869871591000000%",
+      "lot_size": null,
+      "reported_quantity": 127.0,
+      "quantity_unit": "股"
+    },
+    {
+      "code": "DT UN",
+      "name": "DYNATRACE INC COM USD.001000000",
+      "shares": 888,
+      "weight": "0.513240562000000%",
+      "lot_size": null,
+      "reported_quantity": 888.0,
+      "quantity_unit": "股"
+    },
+    {
+      "code": "RGEN UW",
+      "name": "REPLIGEN CORP COM USD 0.01",
+      "shares": 264,
+      "weight": "0.535393732000000%",
+      "lot_size": null,
+      "reported_quantity": 264.0,
+      "quantity_unit": "股"
+    },
+    {
+      "code": "AAPL UW",
+      "name": "APPLE INC COM NPV",
+      "shares": 230,
+      "weight": "0.881611835000000%",
+      "lot_size": null,
+      "reported_quantity": 230.0,
+      "quantity_unit": "股"
+    },
+    {
+      "code": "CVNA UN",
+      "name": "CARVANA CO COM USD0.001",
+      "shares": 262,
+      "weight": "0.237993561000000%",
+      "lot_size": null,
+      "reported_quantity": 262.0,
+      "quantity_unit": "股"
+    },
+    {
+      "code": "AXON UW",
+      "name": "AXON ENTERPRISE INC COM USD0.00001",
+      "shares": 104,
+      "weight": "0.519571445000000%",
+      "lot_size": null,
+      "reported_quantity": 104.0,
+      "quantity_unit": "股"
+    },
+    {
+      "code": "INTC UW",
+      "name": "INTEL CORP",
+      "shares": 1391,
+      "weight": "0.922910675000000%",
+      "lot_size": null,
+      "reported_quantity": 1391.0,
+      "quantity_unit": "股"
+    },
+    {
+      "code": "SAABB SS",
+      "name": "SAAB AB",
+      "shares": 948,
+      "weight": "0.743075125000000%",
+      "lot_size": null,
+      "reported_quantity": 948.0,
+      "quantity_unit": "股"
+    },
+    {
+      "code": "ANET UN",
+      "name": "ARISTA NETWORKS INC COM NPV",
+      "shares": 547,
+      "weight": "1.414129713000000%",
+      "lot_size": null,
+      "reported_quantity": 547.0,
       "quantity_unit": "股"
     },
     {
       "code": "DASH UW",
       "name": "DOORDASH INC - A COM USD.000010000",
       "shares": 260,
-      "weight": "0.504773222000000%",
+      "weight": "0.511575308000000%",
       "lot_size": null,
       "reported_quantity": 260.0,
       "quantity_unit": "股"
     },
     {
-      "code": "RKLB UR",
-      "name": "ROCKET LAB CORP COM NPV",
-      "shares": 616,
-      "weight": "0.417497123000000%",
+      "code": "GOOGL UW",
+      "name": "ALPHABET INC-CL A COM USD0.001",
+      "shares": 290,
+      "weight": "0.943075245000000%",
       "lot_size": null,
-      "reported_quantity": 616.0,
+      "reported_quantity": 290.0,
       "quantity_unit": "股"
-    }
-  ],
-  "changes": [
-    {
-      "code": "TXG UW",
-      "name": "10X GENOMICS INC-CLASS A COM NPV",
-      "shares": 611,
-      "weight": "0.492880973000000%",
-      "lot_size": null,
-      "reported_quantity": 611.0,
-      "quantity_unit": "股",
-      "previous_shares": 294,
-      "delta_shares": 317,
-      "delta_lots": null
     },
     {
-      "code": "RKLB UR",
-      "name": "ROCKET LAB CORP COM NPV",
-      "shares": 616,
-      "weight": "0.417497123000000%",
+      "code": "DIM FP",
+      "name": "SARTORIUS STEDIM BIOTECH ORD EUR0.2",
+      "shares": 249,
+      "weight": "0.699719824000000%",
       "lot_size": null,
-      "reported_quantity": 616.0,
-      "quantity_unit": "股",
-      "previous_shares": 421,
-      "delta_shares": 195,
-      "delta_lots": null
+      "reported_quantity": 249.0,
+      "quantity_unit": "股"
     },
     {
-      "code": "NVDA UW",
-      "name": "NVIDIA CORPORATION",
-      "shares": 1599,
-      "weight": "2.553720054000000%",
+      "code": "BSX UN",
+      "name": "BOSTON SCIENTIFIC CORP",
+      "shares": 912,
+      "weight": "0.465477496000000%",
       "lot_size": null,
-      "reported_quantity": 1599.0,
-      "quantity_unit": "股",
-      "previous_shares": 1462,
-      "delta_shares": 137,
-      "delta_lots": null
+      "reported_quantity": 912.0,
+      "quantity_unit": "股"
+    },
+    {
+      "code": "PFE UN",
+      "name": "PFIZER INC COM USD 0.05",
+      "shares": 1496,
+      "weight": "0.437773140000000%",
+      "lot_size": null,
+      "reported_quantity": 1496.0,
+      "quantity_unit": "股"
+    },
+    {
+      "code": "HUBS UN",
+      "name": "HUBSPOT INC COM USD0.001",
+      "shares": 187,
+      "weight": "0.337300104000000%",
+      "lot_size": null,
+      "reported_quantity": 187.0,
+      "quantity_unit": "股"
+    },
+    {
+      "code": "SN UN",
+      "name": "SHARKNINJA INC ORD NPV",
+      "shares": 192,
+      "weight": "0.545192877000000%",
+      "lot_size": null,
+      "reported_quantity": 192.0,
+      "quantity_unit": "股"
+    },
+    {
+      "code": "FWONK UW",
+      "name": "LIBERTY MEDIA CORPORATION SERIES C COM NPV",
+      "shares": 750,
+      "weight": "0.933785381000000%",
+      "lot_size": null,
+      "reported_quantity": 750.0,
+      "quantity_unit": "股"
+    },
+    {
+      "code": "ITT UN",
+      "name": "ITT INC COM USD1.0",
+      "shares": 301,
+      "weight": "0.774785523000000%",
+      "lot_size": null,
+      "reported_quantity": 301.0,
+      "quantity_unit": "股"
+    },
+    {
+      "code": "ARM UW",
+      "name": "ARM HOLDINGS PLC  ADR (1 ADR REPS 1.000000 ORD  SHRS)",
+      "shares": 510,
+      "weight": "1.127165879000000%",
+      "lot_size": null,
+      "reported_quantity": 510.0,
+      "quantity_unit": "股"
+    },
+    {
+      "code": "CRL UN",
+      "name": "CHARLES RIVER LABORATORIES INTERNATIONAL INC COM USD0.01",
+      "shares": 124,
+      "weight": "0.486505229000000%",
+      "lot_size": null,
+      "reported_quantity": 124.0,
+      "quantity_unit": "股"
+    },
+    {
+      "code": "BKR UW",
+      "name": "BAKER HUGHES CO COM USD0.0001",
+      "shares": 1350,
+      "weight": "0.727459806000000%",
+      "lot_size": null,
+      "reported_quantity": 1350.0,
+      "quantity_unit": "股"
+    },
+    {
+      "code": "LONN SE",
+      "name": "LONZA GROUP AG-REG ORD CHF1",
+      "shares": 136,
+      "weight": "1.246743191000000%",
+      "lot_size": null,
+      "reported_quantity": 136.0,
+      "quantity_unit": "股"
+    },
+    {
+      "code": "BA/ LN",
+      "name": "BAE SYSTEMS PLC ORD GBp 2.5",
+      "shares": 3889,
+      "weight": "1.196975577000000%",
+      "lot_size": null,
+      "reported_quantity": 3889.0,
+      "quantity_unit": "股"
+    },
+    {
+      "code": "AMZN UW",
+      "name": "AMAZON COM INC COM USD0.01",
+      "shares": 748,
+      "weight": "2.260291793000000%",
+      "lot_size": null,
+      "reported_quantity": 748.0,
+      "quantity_unit": "股"
+    },
+    {
+      "code": "AMGN UW",
+      "name": "AMGEN INC COM USD0.0001",
+      "shares": 136,
+      "weight": "0.716584762000000%",
+      "lot_size": null,
+      "reported_quantity": 136.0,
+      "quantity_unit": "股"
+    },
+    {
+      "code": "EBAY UW",
+      "name": "EBAY INC",
+      "shares": 504,
+      "weight": "0.559494449000000%",
+      "lot_size": null,
+      "reported_quantity": 504.0,
+      "quantity_unit": "股"
+    },
+    {
+      "code": "2330",
+      "name": "台灣積體電路製造",
+      "shares": 2180,
+      "weight": "1.623554736000000%",
+      "lot_size": 1000,
+      "reported_quantity": 2180.0,
+      "quantity_unit": "股"
+    },
+    {
+      "code": "SNOW UN",
+      "name": "SNOWFLAKE INC-CLASS A COM 1.000000000",
+      "shares": 239,
+      "weight": "0.795331459000000%",
+      "lot_size": null,
+      "reported_quantity": 239.0,
+      "quantity_unit": "股"
+    },
+    {
+      "code": "TSLA UW",
+      "name": "TESLA INC COM USD0.001",
+      "shares": 281,
+      "weight": "1.233085598000000%",
+      "lot_size": null,
+      "reported_quantity": 281.0,
+      "quantity_unit": "股"
     },
     {
       "code": "HON UW",
       "name": "HONEYWELL INTERNATIONAL INC COM NPV",
       "shares": 389,
-      "weight": "1.000828467000000%",
+      "weight": "1.000995749000000%",
       "lot_size": null,
       "reported_quantity": 389.0,
-      "quantity_unit": "股",
-      "previous_shares": 268,
-      "delta_shares": 121,
-      "delta_lots": null
+      "quantity_unit": "股"
+    },
+    {
+      "code": "PH UN",
+      "name": "PARKER HANNIFIN CORPORATION",
+      "shares": 73,
+      "weight": "0.773987504000000%",
+      "lot_size": null,
+      "reported_quantity": 73.0,
+      "quantity_unit": "股"
     },
     {
       "code": "MRVL UW",
       "name": "MARVELL TECHNOLOGY INC COM USD.002000000",
       "shares": 384,
-      "weight": "0.760840889000000%",
+      "weight": "0.752717176000000%",
       "lot_size": null,
       "reported_quantity": 384.0,
-      "quantity_unit": "股",
-      "previous_shares": 265,
-      "delta_shares": 119,
-      "delta_lots": null
+      "quantity_unit": "股"
     },
     {
-      "code": "SHOP UW",
-      "name": "SHOPIFY INC - CLASS A",
-      "shares": 527,
-      "weight": "0.987615541000000%",
+      "code": "LSCC UW",
+      "name": "LATTICE SEMICONDUCTOR CORP COM USD .01",
+      "shares": 719,
+      "weight": "1.531708585000000%",
       "lot_size": null,
-      "reported_quantity": 527.0,
-      "quantity_unit": "股",
-      "previous_shares": 610,
-      "delta_shares": -83,
-      "delta_lots": null
+      "reported_quantity": 719.0,
+      "quantity_unit": "股"
     },
     {
-      "code": "CIEN UN",
-      "name": "CIENA CORP COM USD0.01",
-      "shares": 210,
-      "weight": "0.696586124000000%",
+      "code": "KRMN UN",
+      "name": "KARMAN HOLDINGS INC COM USD .001000000",
+      "shares": 1061,
+      "weight": "0.493485520000000%",
       "lot_size": null,
-      "reported_quantity": 210.0,
-      "quantity_unit": "股",
-      "previous_shares": 166,
-      "delta_shares": 44,
-      "delta_lots": null
+      "reported_quantity": 1061.0,
+      "quantity_unit": "股"
+    },
+    {
+      "code": "SMTC UW",
+      "name": "SEMTECH CORP COM USD0.01",
+      "shares": 548,
+      "weight": "0.753837185000000%",
+      "lot_size": null,
+      "reported_quantity": 548.0,
+      "quantity_unit": "股"
+    },
+    {
+      "code": "CSCO UW",
+      "name": "CISCO SYSTEMS INC COM USD 0.001",
+      "shares": 705,
+      "weight": "1.039024137000000%",
+      "lot_size": null,
+      "reported_quantity": 705.0,
+      "quantity_unit": "股"
+    },
+    {
+      "code": "ABB SS",
+      "name": "ABB LTD ORD CHF0.86",
+      "shares": 755,
+      "weight": "0.676659382000000%",
+      "lot_size": null,
+      "reported_quantity": 755.0,
+      "quantity_unit": "股"
+    },
+    {
+      "code": "EW UN",
+      "name": "EDWARDS LIFESCIENCES CORP ORD USD1",
+      "shares": 666,
+      "weight": "0.790088691000000%",
+      "lot_size": null,
+      "reported_quantity": 666.0,
+      "quantity_unit": "股"
+    },
+    {
+      "code": "LLY UN",
+      "name": "ELI LILLY & CO",
+      "shares": 147,
+      "weight": "2.165602698000000%",
+      "lot_size": null,
+      "reported_quantity": 147.0,
+      "quantity_unit": "股"
+    },
+    {
+      "code": "LITE UW",
+      "name": "LUMENTUM HOLDINGS INC COM USD0.001",
+      "shares": 84,
+      "weight": "0.648441335000000%",
+      "lot_size": null,
+      "reported_quantity": 84.0,
+      "quantity_unit": "股"
+    },
+    {
+      "code": "P UN",
+      "name": "EVERPURE INC COM USD 0.0001",
+      "shares": 441,
+      "weight": "0.677967021000000%",
+      "lot_size": null,
+      "reported_quantity": 441.0,
+      "quantity_unit": "股"
+    },
+    {
+      "code": "6857 JT",
+      "name": "ADVANTEST CORPORATION ORD NPV",
+      "shares": 345,
+      "weight": "0.717657948000000%",
+      "lot_size": null,
+      "reported_quantity": 345.0,
+      "quantity_unit": "股"
+    },
+    {
+      "code": "AMAT UW",
+      "name": "APPLIED MATERIALS INC COM USD0.01",
+      "shares": 202,
+      "weight": "0.719362221000000%",
+      "lot_size": null,
+      "reported_quantity": 202.0,
+      "quantity_unit": "股"
     },
     {
       "code": "MU UW",
       "name": "MICRON TECHNOLOGY",
       "shares": 180,
-      "weight": "1.641479481000000%",
+      "weight": "1.613887577000000%",
       "lot_size": null,
       "reported_quantity": 180.0,
+      "quantity_unit": "股"
+    },
+    {
+      "code": "LRCX UW",
+      "name": "LAM RESEARCH CORP COM USD.001000000",
+      "shares": 229,
+      "weight": "0.490540789000000%",
+      "lot_size": null,
+      "reported_quantity": 229.0,
+      "quantity_unit": "股"
+    },
+    {
+      "code": "TMO UN",
+      "name": "THERMO FISHER SCIENTIFIC INC COM USD1",
+      "shares": 85,
+      "weight": "0.687398031000000%",
+      "lot_size": null,
+      "reported_quantity": 85.0,
+      "quantity_unit": "股"
+    },
+    {
+      "code": "CRWD UW",
+      "name": "CROWDSTRIKE HOLDINGS INC COM NPV",
+      "shares": 628,
+      "weight": "1.802660466000000%",
+      "lot_size": null,
+      "reported_quantity": 628.0,
+      "quantity_unit": "股"
+    },
+    {
+      "code": "ROK UN",
+      "name": "ROCKWELL AUTOMATION INC",
+      "shares": 207,
+      "weight": "0.923391794000000%",
+      "lot_size": null,
+      "reported_quantity": 207.0,
+      "quantity_unit": "股"
+    },
+    {
+      "code": "SU FP",
+      "name": "SCHNEIDER ELECTRIC SE ORD EUR4",
+      "shares": 269,
+      "weight": "0.747207723000000%",
+      "lot_size": null,
+      "reported_quantity": 269.0,
+      "quantity_unit": "股"
+    },
+    {
+      "code": "NVDA UW",
+      "name": "NVIDIA CORPORATION",
+      "shares": 1599,
+      "weight": "2.534728900000000%",
+      "lot_size": null,
+      "reported_quantity": 1599.0,
+      "quantity_unit": "股"
+    },
+    {
+      "code": "GILD UW",
+      "name": "GILEAD SCIENCES INC",
+      "shares": 521,
+      "weight": "0.908919896000000%",
+      "lot_size": null,
+      "reported_quantity": 521.0,
+      "quantity_unit": "股"
+    },
+    {
+      "code": "EQIX UW",
+      "name": "EQUINIX INC REIT COM USD0.001",
+      "shares": 94,
+      "weight": "1.111474220000000%",
+      "lot_size": null,
+      "reported_quantity": 94.0,
+      "quantity_unit": "股"
+    },
+    {
+      "code": "PANW UW",
+      "name": "PALO ALTO NETWORKS INC COM USD0.0001",
+      "shares": 366,
+      "weight": "2.023334775000000%",
+      "lot_size": null,
+      "reported_quantity": 366.0,
+      "quantity_unit": "股"
+    },
+    {
+      "code": "LDO IM",
+      "name": "LEONARDO SPA",
+      "shares": 1222,
+      "weight": "0.874180622000000%",
+      "lot_size": null,
+      "reported_quantity": 1222.0,
+      "quantity_unit": "股"
+    },
+    {
+      "code": "2454",
+      "name": "聯發科技",
+      "shares": 790,
+      "weight": "1.026601234000000%",
+      "lot_size": 1000,
+      "reported_quantity": 790.0,
+      "quantity_unit": "股"
+    },
+    {
+      "code": "CRS UN",
+      "name": "CARPENTER TECHNOLOGY CORP COM USD5",
+      "shares": 136,
+      "weight": "0.486960222000000%",
+      "lot_size": null,
+      "reported_quantity": 136.0,
+      "quantity_unit": "股"
+    },
+    {
+      "code": "PLTR UW",
+      "name": "PALANTIR TECHNOLOGIES INC COM USD0.001",
+      "shares": 712,
+      "weight": "1.652133113000000%",
+      "lot_size": null,
+      "reported_quantity": 712.0,
+      "quantity_unit": "股"
+    },
+    {
+      "code": "SPCX UW",
+      "name": "SPACE EXPLORATION TECHNOLOGIES CORP COM USD .001",
+      "shares": 1207,
+      "weight": "2.053071161000000%",
+      "lot_size": null,
+      "reported_quantity": 1207.0,
+      "quantity_unit": "股"
+    },
+    {
+      "code": "KMAR NO",
+      "name": "KONGSBERG GRUPPEN ASA",
+      "shares": 1362,
+      "weight": "0.095981804000000%",
+      "lot_size": null,
+      "reported_quantity": 1362.0,
+      "quantity_unit": "股"
+    },
+    {
+      "code": "TXG UW",
+      "name": "10X GENOMICS INC-CLASS A COM NPV",
+      "shares": 611,
+      "weight": "0.500506866000000%",
+      "lot_size": null,
+      "reported_quantity": 611.0,
+      "quantity_unit": "股"
+    },
+    {
+      "code": "SNPS UW",
+      "name": "SYNOPSYS INC COM USD0.01",
+      "shares": 97,
+      "weight": "0.513746110000000%",
+      "lot_size": null,
+      "reported_quantity": 97.0,
+      "quantity_unit": "股"
+    },
+    {
+      "code": "U UN",
+      "name": "UNITY SOFTWARE INC COM NPV",
+      "shares": 903,
+      "weight": "0.547818332000000%",
+      "lot_size": null,
+      "reported_quantity": 903.0,
+      "quantity_unit": "股"
+    },
+    {
+      "code": "RTX UN",
+      "name": "RTX CORPORATION",
+      "shares": 437,
+      "weight": "1.006036637000000%",
+      "lot_size": null,
+      "reported_quantity": 437.0,
+      "quantity_unit": "股"
+    },
+    {
+      "code": "CLS UN",
+      "name": "CELESTICA INC COM NPV",
+      "shares": 254,
+      "weight": "0.692834196000000%",
+      "lot_size": null,
+      "reported_quantity": 254.0,
+      "quantity_unit": "股"
+    },
+    {
+      "code": "ENR GY",
+      "name": "SIEMENS ENERGY AG ORD NPV",
+      "shares": 427,
+      "weight": "0.686342827000000%",
+      "lot_size": null,
+      "reported_quantity": 427.0,
+      "quantity_unit": "股"
+    },
+    {
+      "code": "RVTY UN",
+      "name": "REVVITY INC COM USD1",
+      "shares": 272,
+      "weight": "0.482844588000000%",
+      "lot_size": null,
+      "reported_quantity": 272.0,
+      "quantity_unit": "股"
+    },
+    {
+      "code": "ABT UN",
+      "name": "ABBOTT LABORATORIES",
+      "shares": 655,
+      "weight": "0.774837095000000%",
+      "lot_size": null,
+      "reported_quantity": 655.0,
+      "quantity_unit": "股"
+    },
+    {
+      "code": "META UW",
+      "name": "META PLATFORMS INC COM USD.000006",
+      "shares": 408,
+      "weight": "3.303716570000000%",
+      "lot_size": null,
+      "reported_quantity": 408.0,
+      "quantity_unit": "股"
+    }
+  ],
+  "changes": [
+    {
+      "code": "SU FP",
+      "name": "SCHNEIDER ELECTRIC SE ORD EUR4",
+      "shares": 269,
+      "weight": "0.747207723000000%",
+      "lot_size": null,
+      "reported_quantity": 269.0,
       "quantity_unit": "股",
-      "previous_shares": 164,
-      "delta_shares": 16,
+      "previous_shares": 349,
+      "delta_shares": -80,
       "delta_lots": null
     }
   ],
   "comparable": true,
-  "added_shares": 949,
-  "reduced_shares": 83,
+  "added_shares": 0,
+  "reduced_shares": 80,
   "comparison_note": "持股快照差異不是實際成交紀錄，可能包含申贖、分割或資料修正；海外持股不換算台股張數。",
   "profit_note": "基金及成分股實際買進成本未提供，無法由持股快照計算基金目前獲利。可另外輸入個人持倉成本試算。"
 }

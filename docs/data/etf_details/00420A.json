@@ -1,14 +1,21 @@
 {
   "code": "00420A",
   "name": "主動野村亞洲科技",
-  "asof": "20261222",
+  "asof": "20261223",
   "data_status": "fresh",
   "source_kind": "official",
   "source_name": "投信官方持股頁",
   "source_url": "https://www.nomurafunds.com.tw/ETFWEB/product-description?fundNo=00420A&tab=Shareholding",
   "date_basis": "crawl_date",
-  "unchanged": false,
+  "unchanged": true,
   "history": [
+    {
+      "date": "20261223",
+      "previous_date": "20261222",
+      "status": "unchanged",
+      "comparable": false,
+      "changes": []
+    },
     {
       "date": "20261222",
       "previous_date": "20261221",
@@ -303,16 +310,9 @@
           "delta_lots": 1.0
         }
       ]
-    },
-    {
-      "date": "20261213",
-      "previous_date": "20261211",
-      "status": "unchanged",
-      "comparable": false,
-      "changes": []
     }
   ],
-  "previous_date": "20261221",
+  "previous_date": "20261222",
   "official_url": "https://www.nomurafunds.com.tw/ETFWEB/product-description?fundNo=00420A&tab=Shareholding",
   "holdings": [
     {
@@ -361,18 +361,18 @@
       "quantity_unit": null
     },
     {
-      "code": "2383",
-      "name": "台光電子材料",
-      "shares": 7000,
+      "code": "3081",
+      "name": "聯亞光電工業",
+      "shares": 17000,
       "weight": "",
       "lot_size": 1000,
       "reported_quantity": null,
       "quantity_unit": null
     },
     {
-      "code": "3081",
-      "name": "聯亞光電工業",
-      "shares": 17000,
+      "code": "2383",
+      "name": "台光電子材料",
+      "shares": 7000,
       "weight": "",
       "lot_size": 1000,
       "reported_quantity": null,
@@ -388,15 +388,6 @@
       "quantity_unit": null
     },
     {
-      "code": "3653",
-      "name": "健策精密工業",
-      "shares": 4000,
-      "weight": "",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null
-    },
-    {
       "code": "6701 JP",
       "name": "日本電氣公司",
       "shares": 18800,
@@ -406,11 +397,11 @@
       "quantity_unit": null
     },
     {
-      "code": "4004 JP",
-      "name": "Resonac",
-      "shares": 6700,
+      "code": "3653",
+      "name": "健策精密工業",
+      "shares": 4000,
       "weight": "",
-      "lot_size": null,
+      "lot_size": 1000,
       "reported_quantity": null,
       "quantity_unit": null
     },
@@ -418,6 +409,15 @@
       "code": "5801 JP",
       "name": "古河電氣工業",
       "shares": 46600,
+      "weight": "",
+      "lot_size": null,
+      "reported_quantity": null,
+      "quantity_unit": null
+    },
+    {
+      "code": "4004 JP",
+      "name": "Resonac",
+      "shares": 6700,
       "weight": "",
       "lot_size": null,
       "reported_quantity": null,
@@ -442,20 +442,20 @@
       "quantity_unit": null
     },
     {
-      "code": "000660 KS",
-      "name": "愛思開海力士公司",
-      "shares": 582,
-      "weight": "",
-      "lot_size": null,
-      "reported_quantity": null,
-      "quantity_unit": null
-    },
-    {
       "code": "3711",
       "name": "日月光投資控股",
       "shares": 33000,
       "weight": "",
       "lot_size": 1000,
+      "reported_quantity": null,
+      "quantity_unit": null
+    },
+    {
+      "code": "000660 KS",
+      "name": "愛思開海力士公司",
+      "shares": 582,
+      "weight": "",
+      "lot_size": null,
       "reported_quantity": null,
       "quantity_unit": null
     },
@@ -559,95 +559,10 @@
       "quantity_unit": null
     }
   ],
-  "changes": [
-    {
-      "code": "8035 JP",
-      "name": "東京威力科創",
-      "shares": 0,
-      "weight": "",
-      "lot_size": null,
-      "reported_quantity": null,
-      "quantity_unit": null,
-      "previous_shares": 5200,
-      "delta_shares": -5200,
-      "delta_lots": null
-    },
-    {
-      "code": "3081",
-      "name": "聯亞光電工業",
-      "shares": 17000,
-      "weight": "",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null,
-      "previous_shares": 19000,
-      "delta_shares": -2000,
-      "delta_lots": -2.0
-    },
-    {
-      "code": "6223",
-      "name": "旺矽科技",
-      "shares": 2000,
-      "weight": "",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null,
-      "previous_shares": 3000,
-      "delta_shares": -1000,
-      "delta_lots": -1.0
-    },
-    {
-      "code": "688200 C1",
-      "name": "北京華峰測控技術",
-      "shares": 4562,
-      "weight": "",
-      "lot_size": null,
-      "reported_quantity": null,
-      "quantity_unit": null,
-      "previous_shares": 3728,
-      "delta_shares": 834,
-      "delta_lots": null
-    },
-    {
-      "code": "FORM US",
-      "name": "福達電子公司",
-      "shares": 3225,
-      "weight": "",
-      "lot_size": null,
-      "reported_quantity": null,
-      "quantity_unit": null,
-      "previous_shares": 2652,
-      "delta_shares": 573,
-      "delta_lots": null
-    },
-    {
-      "code": "688072 C1",
-      "name": "拓荊科技",
-      "shares": 1902,
-      "weight": "",
-      "lot_size": null,
-      "reported_quantity": null,
-      "quantity_unit": null,
-      "previous_shares": 1365,
-      "delta_shares": 537,
-      "delta_lots": null
-    },
-    {
-      "code": "AVGO US",
-      "name": "博通公司",
-      "shares": 633,
-      "weight": "",
-      "lot_size": null,
-      "reported_quantity": null,
-      "quantity_unit": null,
-      "previous_shares": 554,
-      "delta_shares": 79,
-      "delta_lots": null
-    }
-  ],
-  "comparable": true,
-  "added_shares": 2023,
-  "reduced_shares": 8200,
+  "changes": [],
+  "comparable": false,
+  "added_shares": null,
+  "reduced_shares": null,
   "comparison_note": "持股快照差異不是實際成交紀錄，可能包含申贖、分割或資料修正；海外持股不換算台股張數。",
   "profit_note": "基金及成分股實際買進成本未提供，無法由持股快照計算基金目前獲利。可另外輸入個人持倉成本試算。"
 }

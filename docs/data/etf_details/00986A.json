@@ -1,7 +1,7 @@
 {
   "code": "00986A",
   "name": "主動台新龍頭成長",
-  "asof": "20261222",
+  "asof": "20261223",
   "data_status": "fresh",
   "source_kind": "official",
   "source_name": "投信官方持股頁",
@@ -9,6 +9,98 @@
   "date_basis": "crawl_date",
   "unchanged": false,
   "history": [
+    {
+      "date": "20261223",
+      "previous_date": "20261222",
+      "status": "changed",
+      "comparable": true,
+      "changes": [
+        {
+          "code": "NTSK US",
+          "name": "Netskope Inc",
+          "shares": 2500,
+          "weight": "0.6799%",
+          "lot_size": null,
+          "reported_quantity": null,
+          "quantity_unit": null,
+          "previous_shares": 1500,
+          "delta_shares": 1000,
+          "delta_lots": null
+        },
+        {
+          "code": "COHR US",
+          "name": "連貫公司",
+          "shares": 322,
+          "weight": "0.6434%",
+          "lot_size": null,
+          "reported_quantity": null,
+          "quantity_unit": null,
+          "previous_shares": 0,
+          "delta_shares": 322,
+          "delta_lots": null
+        },
+        {
+          "code": "SPCX US",
+          "name": "太空探索科技公司",
+          "shares": 1000,
+          "weight": "1.0657%",
+          "lot_size": null,
+          "reported_quantity": null,
+          "quantity_unit": null,
+          "previous_shares": 825,
+          "delta_shares": 175,
+          "delta_lots": null
+        },
+        {
+          "code": "STX US",
+          "name": "希捷科技控股公開有限公司",
+          "shares": 113,
+          "weight": "0.4854%",
+          "lot_size": null,
+          "reported_quantity": null,
+          "quantity_unit": null,
+          "previous_shares": 0,
+          "delta_shares": 113,
+          "delta_lots": null
+        },
+        {
+          "code": "PLTR US",
+          "name": "帕蘭提爾科技公司",
+          "shares": 2300,
+          "weight": "3.3438%",
+          "lot_size": null,
+          "reported_quantity": null,
+          "quantity_unit": null,
+          "previous_shares": 2200,
+          "delta_shares": 100,
+          "delta_lots": null
+        },
+        {
+          "code": "TSLA US",
+          "name": "特斯拉公司",
+          "shares": 400,
+          "weight": "1.0998%",
+          "lot_size": null,
+          "reported_quantity": null,
+          "quantity_unit": null,
+          "previous_shares": 350,
+          "delta_shares": 50,
+          "delta_lots": null
+        },
+        {
+          "code": "META US",
+          "name": "Meta平台公司",
+          "shares": 450,
+          "weight": "2.2830%",
+          "lot_size": null,
+          "reported_quantity": null,
+          "quantity_unit": null,
+          "previous_shares": 413,
+          "delta_shares": 37,
+          "delta_lots": null
+        }
+      ]
+    },
     {
       "date": "20261222",
       "previous_date": "20261221",
@@ -254,23 +346,16 @@
       "status": "changed",
       "comparable": true,
       "changes": []
-    },
-    {
-      "date": "20261213",
-      "previous_date": "20261212",
-      "status": "unchanged",
-      "comparable": false,
-      "changes": []
     }
   ],
-  "previous_date": "20261221",
+  "previous_date": "20261222",
   "official_url": "https://www.tsit.com.tw/ETF/Home/ETFSeriesDetail/00986A",
   "holdings": [
     {
       "code": "2330 TT",
       "name": "台積電",
       "shares": 18000,
-      "weight": "8.0805%",
+      "weight": "8.3895%",
       "lot_size": 1000,
       "reported_quantity": null,
       "quantity_unit": null
@@ -279,7 +364,7 @@
       "code": "GOOGL US",
       "name": "Alphabet 公司",
       "shares": 3000,
-      "weight": "5.9276%",
+      "weight": "6.1126%",
       "lot_size": null,
       "reported_quantity": null,
       "quantity_unit": null
@@ -288,7 +373,7 @@
       "code": "CRWD US",
       "name": "Crowdstrike控股公司",
       "shares": 3000,
-      "weight": "5.3537%",
+      "weight": "5.3955%",
       "lot_size": null,
       "reported_quantity": null,
       "quantity_unit": null
@@ -297,16 +382,7 @@
       "code": "AMZN US",
       "name": "AMAZON. COM INC",
       "shares": 2800,
-      "weight": "5.1777%",
-      "lot_size": null,
-      "reported_quantity": null,
-      "quantity_unit": null
-    },
-    {
-      "code": "AMD US",
-      "name": "超微半導體公司",
-      "shares": 1400,
-      "weight": "5.0218%",
+      "weight": "5.3012%",
       "lot_size": null,
       "reported_quantity": null,
       "quantity_unit": null
@@ -315,7 +391,16 @@
       "code": "AVGO US",
       "name": "博通公司",
       "shares": 1800,
-      "weight": "4.9233%",
+      "weight": "5.0532%",
+      "lot_size": null,
+      "reported_quantity": null,
+      "quantity_unit": null
+    },
+    {
+      "code": "AMD US",
+      "name": "超微半導體公司",
+      "shares": 1400,
+      "weight": "4.9640%",
       "lot_size": null,
       "reported_quantity": null,
       "quantity_unit": null
@@ -324,7 +409,7 @@
       "code": "MSFT US",
       "name": "Microsoft Corp",
       "shares": 1500,
-      "weight": "4.7438%",
+      "weight": "4.8322%",
       "lot_size": null,
       "reported_quantity": null,
       "quantity_unit": null
@@ -333,7 +418,7 @@
       "code": "MU US",
       "name": "美光科技公司",
       "shares": 800,
-      "weight": "4.5121%",
+      "weight": "4.4941%",
       "lot_size": null,
       "reported_quantity": null,
       "quantity_unit": null
@@ -342,7 +427,7 @@
       "code": "LLY US",
       "name": "禮來公司",
       "shares": 450,
-      "weight": "4.1389%",
+      "weight": "4.1536%",
       "lot_size": null,
       "reported_quantity": null,
       "quantity_unit": null
@@ -351,7 +436,7 @@
       "code": "LITE US",
       "name": "魯門特姆控股公司",
       "shares": 780,
-      "weight": "3.7709%",
+      "weight": "3.7726%",
       "lot_size": null,
       "reported_quantity": null,
       "quantity_unit": null
@@ -360,7 +445,7 @@
       "code": "NET US",
       "name": "Cloudflare公司",
       "shares": 1200,
-      "weight": "3.1461%",
+      "weight": "3.3537%",
       "lot_size": null,
       "reported_quantity": null,
       "quantity_unit": null
@@ -368,8 +453,8 @@
     {
       "code": "PLTR US",
       "name": "帕蘭提爾科技公司",
-      "shares": 2200,
-      "weight": "3.1431%",
+      "shares": 2300,
+      "weight": "3.3438%",
       "lot_size": null,
       "reported_quantity": null,
       "quantity_unit": null
@@ -378,7 +463,7 @@
       "code": "BE US",
       "name": "布魯姆能源公司",
       "shares": 2000,
-      "weight": "2.9778%",
+      "weight": "2.9594%",
       "lot_size": null,
       "reported_quantity": null,
       "quantity_unit": null
@@ -387,7 +472,7 @@
       "code": "ETN US",
       "name": "伊頓公開有限公司",
       "shares": 1000,
-      "weight": "2.3455%",
+      "weight": "2.3667%",
       "lot_size": null,
       "reported_quantity": null,
       "quantity_unit": null
@@ -396,7 +481,16 @@
       "code": "SNOW US",
       "name": "Snowflake公司",
       "shares": 1100,
-      "weight": "2.2688%",
+      "weight": "2.2935%",
+      "lot_size": null,
+      "reported_quantity": null,
+      "quantity_unit": null
+    },
+    {
+      "code": "META US",
+      "name": "Meta平台公司",
+      "shares": 450,
+      "weight": "2.2830%",
       "lot_size": null,
       "reported_quantity": null,
       "quantity_unit": null
@@ -405,16 +499,7 @@
       "code": "ANET US",
       "name": "Arista網路公司",
       "shares": 1350,
-      "weight": "2.1359%",
-      "lot_size": null,
-      "reported_quantity": null,
-      "quantity_unit": null
-    },
-    {
-      "code": "META US",
-      "name": "Meta平台公司",
-      "shares": 413,
-      "weight": "2.0581%",
+      "weight": "2.1867%",
       "lot_size": null,
       "reported_quantity": null,
       "quantity_unit": null
@@ -423,7 +508,7 @@
       "code": "AAPL US",
       "name": "蘋果公司",
       "shares": 800,
-      "weight": "1.8899%",
+      "weight": "1.9213%",
       "lot_size": null,
       "reported_quantity": null,
       "quantity_unit": null
@@ -432,16 +517,7 @@
       "code": "JPM US",
       "name": "摩根大通銀行",
       "shares": 800,
-      "weight": "1.7023%",
-      "lot_size": null,
-      "reported_quantity": null,
-      "quantity_unit": null
-    },
-    {
-      "code": "MA US",
-      "name": "萬事達卡",
-      "shares": 350,
-      "weight": "1.6030%",
+      "weight": "1.7186%",
       "lot_size": null,
       "reported_quantity": null,
       "quantity_unit": null
@@ -450,8 +526,17 @@
       "code": "2454 TT",
       "name": "聯發科",
       "shares": 2000,
-      "weight": "1.5337%",
+      "weight": "1.6265%",
       "lot_size": 1000,
+      "reported_quantity": null,
+      "quantity_unit": null
+    },
+    {
+      "code": "MA US",
+      "name": "萬事達卡",
+      "shares": 350,
+      "weight": "1.6196%",
+      "lot_size": null,
       "reported_quantity": null,
       "quantity_unit": null
     },
@@ -459,7 +544,7 @@
       "code": "RBRK US",
       "name": "Rubrik Inc",
       "shares": 1400,
-      "weight": "1.2852%",
+      "weight": "1.3704%",
       "lot_size": null,
       "reported_quantity": null,
       "quantity_unit": null
@@ -468,7 +553,7 @@
       "code": "GEV US",
       "name": "奇異維諾瓦公司",
       "shares": 200,
-      "weight": "1.1438%",
+      "weight": "1.1547%",
       "lot_size": null,
       "reported_quantity": null,
       "quantity_unit": null
@@ -477,7 +562,25 @@
       "code": "SKHY US",
       "name": "愛思開海力士公司",
       "shares": 1200,
-      "weight": "1.1101%",
+      "weight": "1.1070%",
+      "lot_size": null,
+      "reported_quantity": null,
+      "quantity_unit": null
+    },
+    {
+      "code": "TSLA US",
+      "name": "特斯拉公司",
+      "shares": 400,
+      "weight": "1.0998%",
+      "lot_size": null,
+      "reported_quantity": null,
+      "quantity_unit": null
+    },
+    {
+      "code": "SPCX US",
+      "name": "太空探索科技公司",
+      "shares": 1000,
+      "weight": "1.0657%",
       "lot_size": null,
       "reported_quantity": null,
       "quantity_unit": null
@@ -486,25 +589,16 @@
       "code": "ANT US",
       "name": "Anthropic PBC",
       "shares": 1000,
-      "weight": "1.0846%",
+      "weight": "1.0428%",
       "lot_size": null,
       "reported_quantity": null,
       "quantity_unit": null
     },
     {
-      "code": "TSLA US",
-      "name": "特斯拉公司",
-      "shares": 350,
-      "weight": "0.9629%",
-      "lot_size": null,
-      "reported_quantity": null,
-      "quantity_unit": null
-    },
-    {
-      "code": "SPCX US",
-      "name": "太空探索科技公司",
-      "shares": 825,
-      "weight": "0.8886%",
+      "code": "NTSK US",
+      "name": "Netskope Inc",
+      "shares": 2500,
+      "weight": "0.6799%",
       "lot_size": null,
       "reported_quantity": null,
       "quantity_unit": null
@@ -513,7 +607,16 @@
       "code": "P US",
       "name": "愛惠浦公司",
       "shares": 700,
-      "weight": "0.6544%",
+      "weight": "0.6743%",
+      "lot_size": null,
+      "reported_quantity": null,
+      "quantity_unit": null
+    },
+    {
+      "code": "COHR US",
+      "name": "連貫公司",
+      "shares": 322,
+      "weight": "0.6434%",
       "lot_size": null,
       "reported_quantity": null,
       "quantity_unit": null
@@ -522,7 +625,16 @@
       "code": "JAZZ US",
       "name": "爵士製藥公眾有限公司",
       "shares": 300,
-      "weight": "0.5023%",
+      "weight": "0.5042%",
+      "lot_size": null,
+      "reported_quantity": null,
+      "quantity_unit": null
+    },
+    {
+      "code": "STX US",
+      "name": "希捷科技控股公開有限公司",
+      "shares": 113,
+      "weight": "0.4854%",
       "lot_size": null,
       "reported_quantity": null,
       "quantity_unit": null
@@ -531,24 +643,100 @@
       "code": "CRDO US",
       "name": "Credo Technology Group Holding",
       "shares": 600,
-      "weight": "0.4298%",
-      "lot_size": null,
-      "reported_quantity": null,
-      "quantity_unit": null
-    },
-    {
-      "code": "NTSK US",
-      "name": "Netskope Inc",
-      "shares": 1500,
-      "weight": "0.4122%",
+      "weight": "0.4248%",
       "lot_size": null,
       "reported_quantity": null,
       "quantity_unit": null
     }
   ],
-  "changes": [],
+  "changes": [
+    {
+      "code": "NTSK US",
+      "name": "Netskope Inc",
+      "shares": 2500,
+      "weight": "0.6799%",
+      "lot_size": null,
+      "reported_quantity": null,
+      "quantity_unit": null,
+      "previous_shares": 1500,
+      "delta_shares": 1000,
+      "delta_lots": null
+    },
+    {
+      "code": "COHR US",
+      "name": "連貫公司",
+      "shares": 322,
+      "weight": "0.6434%",
+      "lot_size": null,
+      "reported_quantity": null,
+      "quantity_unit": null,
+      "previous_shares": 0,
+      "delta_shares": 322,
+      "delta_lots": null
+    },
+    {
+      "code": "SPCX US",
+      "name": "太空探索科技公司",
+      "shares": 1000,
+      "weight": "1.0657%",
+      "lot_size": null,
+      "reported_quantity": null,
+      "quantity_unit": null,
+      "previous_shares": 825,
+      "delta_shares": 175,
+      "delta_lots": null
+    },
+    {
+      "code": "STX US",
+      "name": "希捷科技控股公開有限公司",
+      "shares": 113,
+      "weight": "0.4854%",
+      "lot_size": null,
+      "reported_quantity": null,
+      "quantity_unit": null,
+      "previous_shares": 0,
+      "delta_shares": 113,
+      "delta_lots": null
+    },
+    {
+      "code": "PLTR US",
+      "name": "帕蘭提爾科技公司",
+      "shares": 2300,
+      "weight": "3.3438%",
+      "lot_size": null,
+      "reported_quantity": null,
+      "quantity_unit": null,
+      "previous_shares": 2200,
+      "delta_shares": 100,
+      "delta_lots": null
+    },
+    {
+      "code": "TSLA US",
+      "name": "特斯拉公司",
+      "shares": 400,
+      "weight": "1.0998%",
+      "lot_size": null,
+      "reported_quantity": null,
+      "quantity_unit": null,
+      "previous_shares": 350,
+      "delta_shares": 50,
+      "delta_lots": null
+    },
+    {
+      "code": "META US",
+      "name": "Meta平台公司",
+      "shares": 450,
+      "weight": "2.2830%",
+      "lot_size": null,
+      "reported_quantity": null,
+      "quantity_unit": null,
+      "previous_shares": 413,
+      "delta_shares": 37,
+      "delta_lots": null
+    }
+  ],
   "comparable": true,
-  "added_shares": 0,
+  "added_shares": 1797,
   "reduced_shares": 0,
   "comparison_note": "持股快照差異不是實際成交紀錄，可能包含申贖、分割或資料修正；海外持股不換算台股張數。",
   "profit_note": "基金及成分股實際買進成本未提供，無法由持股快照計算基金目前獲利。可另外輸入個人持倉成本試算。"
