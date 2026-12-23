@@ -1,14 +1,70 @@
 {
   "code": "00420A",
   "name": "主動野村亞洲科技",
-  "asof": "20261223",
+  "asof": "20261224",
   "data_status": "fresh",
   "source_kind": "official",
   "source_name": "投信官方持股頁",
   "source_url": "https://www.nomurafunds.com.tw/ETFWEB/product-description?fundNo=00420A&tab=Shareholding",
   "date_basis": "crawl_date",
-  "unchanged": true,
+  "unchanged": false,
   "history": [
+    {
+      "date": "20261224",
+      "previous_date": "20261223",
+      "status": "changed",
+      "comparable": true,
+      "changes": [
+        {
+          "code": "3037",
+          "name": "欣興電子",
+          "shares": 45000,
+          "weight": "",
+          "lot_size": 1000,
+          "reported_quantity": null,
+          "quantity_unit": null,
+          "previous_shares": 48000,
+          "delta_shares": -3000,
+          "delta_lots": -3.0
+        },
+        {
+          "code": "2454",
+          "name": "聯發科技",
+          "shares": 4000,
+          "weight": "",
+          "lot_size": 1000,
+          "reported_quantity": null,
+          "quantity_unit": null,
+          "previous_shares": 5000,
+          "delta_shares": -1000,
+          "delta_lots": -1.0
+        },
+        {
+          "code": "6857 JP",
+          "name": "愛德萬測試",
+          "shares": 5700,
+          "weight": "",
+          "lot_size": null,
+          "reported_quantity": null,
+          "quantity_unit": null,
+          "previous_shares": 6500,
+          "delta_shares": -800,
+          "delta_lots": null
+        },
+        {
+          "code": "AMD US",
+          "name": "超微半導體公司",
+          "shares": 307,
+          "weight": "",
+          "lot_size": null,
+          "reported_quantity": null,
+          "quantity_unit": null,
+          "previous_shares": 0,
+          "delta_shares": 307,
+          "delta_lots": null
+        }
+      ]
+    },
     {
       "date": "20261223",
       "previous_date": "20261222",
@@ -254,65 +310,9 @@
       "status": "unchanged",
       "comparable": false,
       "changes": []
-    },
-    {
-      "date": "20261214",
-      "previous_date": "20261213",
-      "status": "changed",
-      "comparable": true,
-      "changes": [
-        {
-          "code": "5803 JP",
-          "name": "藤倉",
-          "shares": 0,
-          "weight": "",
-          "lot_size": null,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 8800,
-          "delta_shares": -8800,
-          "delta_lots": null
-        },
-        {
-          "code": "095340 KS",
-          "name": "ISC",
-          "shares": 0,
-          "weight": "",
-          "lot_size": null,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 3206,
-          "delta_shares": -3206,
-          "delta_lots": null
-        },
-        {
-          "code": "8035 JP",
-          "name": "東京威力科創",
-          "shares": 5200,
-          "weight": "",
-          "lot_size": null,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 6700,
-          "delta_shares": -1500,
-          "delta_lots": null
-        },
-        {
-          "code": "3653",
-          "name": "健策精密工業",
-          "shares": 3000,
-          "weight": "",
-          "lot_size": 1000,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 2000,
-          "delta_shares": 1000,
-          "delta_lots": 1.0
-        }
-      ]
     }
   ],
-  "previous_date": "20261222",
+  "previous_date": "20261223",
   "official_url": "https://www.nomurafunds.com.tw/ETFWEB/product-description?fundNo=00420A&tab=Shareholding",
   "holdings": [
     {
@@ -327,7 +327,7 @@
     {
       "code": "6857 JP",
       "name": "愛德萬測試",
-      "shares": 6500,
+      "shares": 5700,
       "weight": "",
       "lot_size": null,
       "reported_quantity": null,
@@ -345,7 +345,7 @@
     {
       "code": "3037",
       "name": "欣興電子",
-      "shares": 48000,
+      "shares": 45000,
       "weight": "",
       "lot_size": 1000,
       "reported_quantity": null,
@@ -379,15 +379,6 @@
       "quantity_unit": null
     },
     {
-      "code": "6981 JP",
-      "name": "村田製作所",
-      "shares": 19500,
-      "weight": "",
-      "lot_size": null,
-      "reported_quantity": null,
-      "quantity_unit": null
-    },
-    {
       "code": "6701 JP",
       "name": "日本電氣公司",
       "shares": 18800,
@@ -397,27 +388,9 @@
       "quantity_unit": null
     },
     {
-      "code": "3653",
-      "name": "健策精密工業",
-      "shares": 4000,
-      "weight": "",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null
-    },
-    {
-      "code": "5801 JP",
-      "name": "古河電氣工業",
-      "shares": 46600,
-      "weight": "",
-      "lot_size": null,
-      "reported_quantity": null,
-      "quantity_unit": null
-    },
-    {
-      "code": "4004 JP",
-      "name": "Resonac",
-      "shares": 6700,
+      "code": "6981 JP",
+      "name": "村田製作所",
+      "shares": 19500,
       "weight": "",
       "lot_size": null,
       "reported_quantity": null,
@@ -433,11 +406,29 @@
       "quantity_unit": null
     },
     {
-      "code": "2454",
-      "name": "聯發科技",
-      "shares": 5000,
+      "code": "5801 JP",
+      "name": "古河電氣工業",
+      "shares": 46600,
+      "weight": "",
+      "lot_size": null,
+      "reported_quantity": null,
+      "quantity_unit": null
+    },
+    {
+      "code": "3653",
+      "name": "健策精密工業",
+      "shares": 4000,
       "weight": "",
       "lot_size": 1000,
+      "reported_quantity": null,
+      "quantity_unit": null
+    },
+    {
+      "code": "4004 JP",
+      "name": "Resonac",
+      "shares": 6700,
+      "weight": "",
+      "lot_size": null,
       "reported_quantity": null,
       "quantity_unit": null
     },
@@ -469,6 +460,15 @@
       "quantity_unit": null
     },
     {
+      "code": "2454",
+      "name": "聯發科技",
+      "shares": 4000,
+      "weight": "",
+      "lot_size": 1000,
+      "reported_quantity": null,
+      "quantity_unit": null
+    },
+    {
       "code": "2455",
       "name": "全新光電科技",
       "shares": 32000,
@@ -487,15 +487,6 @@
       "quantity_unit": null
     },
     {
-      "code": "FORM US",
-      "name": "福達電子公司",
-      "shares": 3225,
-      "weight": "",
-      "lot_size": null,
-      "reported_quantity": null,
-      "quantity_unit": null
-    },
-    {
       "code": "6861 JP",
       "name": "Keyence Corp",
       "shares": 2700,
@@ -508,6 +499,15 @@
       "code": "AVGO US",
       "name": "博通公司",
       "shares": 633,
+      "weight": "",
+      "lot_size": null,
+      "reported_quantity": null,
+      "quantity_unit": null
+    },
+    {
+      "code": "FORM US",
+      "name": "福達電子公司",
+      "shares": 3225,
       "weight": "",
       "lot_size": null,
       "reported_quantity": null,
@@ -557,12 +557,70 @@
       "lot_size": null,
       "reported_quantity": null,
       "quantity_unit": null
+    },
+    {
+      "code": "AMD US",
+      "name": "超微半導體公司",
+      "shares": 307,
+      "weight": "",
+      "lot_size": null,
+      "reported_quantity": null,
+      "quantity_unit": null
     }
   ],
-  "changes": [],
-  "comparable": false,
-  "added_shares": null,
-  "reduced_shares": null,
+  "changes": [
+    {
+      "code": "3037",
+      "name": "欣興電子",
+      "shares": 45000,
+      "weight": "",
+      "lot_size": 1000,
+      "reported_quantity": null,
+      "quantity_unit": null,
+      "previous_shares": 48000,
+      "delta_shares": -3000,
+      "delta_lots": -3.0
+    },
+    {
+      "code": "2454",
+      "name": "聯發科技",
+      "shares": 4000,
+      "weight": "",
+      "lot_size": 1000,
+      "reported_quantity": null,
+      "quantity_unit": null,
+      "previous_shares": 5000,
+      "delta_shares": -1000,
+      "delta_lots": -1.0
+    },
+    {
+      "code": "6857 JP",
+      "name": "愛德萬測試",
+      "shares": 5700,
+      "weight": "",
+      "lot_size": null,
+      "reported_quantity": null,
+      "quantity_unit": null,
+      "previous_shares": 6500,
+      "delta_shares": -800,
+      "delta_lots": null
+    },
+    {
+      "code": "AMD US",
+      "name": "超微半導體公司",
+      "shares": 307,
+      "weight": "",
+      "lot_size": null,
+      "reported_quantity": null,
+      "quantity_unit": null,
+      "previous_shares": 0,
+      "delta_shares": 307,
+      "delta_lots": null
+    }
+  ],
+  "comparable": true,
+  "added_shares": 307,
+  "reduced_shares": 4800,
   "comparison_note": "持股快照差異不是實際成交紀錄，可能包含申贖、分割或資料修正；海外持股不換算台股張數。",
   "profit_note": "基金及成分股實際買進成本未提供，無法由持股快照計算基金目前獲利。可另外輸入個人持倉成本試算。"
 }
