@@ -2,11 +2,6 @@
     "date": "20261224",
     "total_etfs": 44,
     "unchanged_etfs": [
-        "00980A",
-        "00999A"
-    ],
-    "successful_etfs": 43,
-    "updated_etfs": [
         "00400A",
         "00401A",
         "00402A",
@@ -51,7 +46,53 @@
         "00997A",
         "00999A"
     ],
-    "reused_etfs": [],
+    "successful_etfs": 43,
+    "updated_etfs": [],
+    "reused_etfs": [
+        "00400A",
+        "00401A",
+        "00402A",
+        "00403A",
+        "00404A",
+        "00405A",
+        "00406A",
+        "00407A",
+        "00408A",
+        "00409A",
+        "00410A",
+        "00412A",
+        "00413A",
+        "00415A",
+        "00416A",
+        "00418A",
+        "00419A",
+        "00420A",
+        "00421A",
+        "00423A",
+        "00425A",
+        "00980A",
+        "00981A",
+        "00982A",
+        "00982D",
+        "00983A",
+        "00983D",
+        "00984A",
+        "00984D",
+        "00985A",
+        "00986A",
+        "00987A",
+        "00988A",
+        "00989A",
+        "00990A",
+        "00991A",
+        "00992A",
+        "00993A",
+        "00994A",
+        "00995A",
+        "00996A",
+        "00997A",
+        "00999A"
+    ],
     "failed_etfs": [
         "00422A"
     ],
@@ -86,7 +127,7 @@
         "00983D",
         "00984D"
     ],
-    "updated_at": "2026-12-24T03:28:48.250000+08:00",
+    "updated_at": "2026-12-24T04:05:04.879148+08:00",
     "etfs": {
         "00980A": {
             "name": "主動野村臺灣優選",
@@ -1040,7 +1081,7 @@
                     "_date_basis": "issuer"
                 }
             ],
-            "unchanged": false,
+            "unchanged": true,
             "company": "群益證券投資信託股份有限公司"
         },
         "00981A": {
@@ -1522,7 +1563,7 @@
                     "_date_basis": "crawl_date"
                 }
             ],
-            "unchanged": false,
+            "unchanged": true,
             "company": "統一證券投資信託股份有限公司"
         },
         "00984A": {
@@ -2319,7 +2360,7 @@
                     "_date_basis": "crawl_date"
                 }
             ],
-            "unchanged": false,
+            "unchanged": true,
             "company": "安聯證券投資信託股份有限公司"
         },
         "00985A": {
@@ -2783,7 +2824,7 @@
                     "_date_basis": "crawl_date"
                 }
             ],
-            "unchanged": false,
+            "unchanged": true,
             "company": "野村證券投資信託股份有限公司"
         },
         "00986A": {
@@ -3094,7 +3135,7 @@
                     "_date_basis": "crawl_date"
                 }
             ],
-            "unchanged": false,
+            "unchanged": true,
             "company": "台新證券投資信託股份有限公司"
         },
         "00991A": {
@@ -3608,7 +3649,7 @@
                     "_date_basis": "crawl_date"
                 }
             ],
-            "unchanged": false,
+            "unchanged": true,
             "company": "復華證券投資信託股份有限公司"
         },
         "00987A": {
@@ -3784,7 +3825,7 @@
                     "_date_basis": "crawl_date"
                 }
             ],
-            "unchanged": false,
+            "unchanged": true,
             "company": "台新證券投資信託股份有限公司"
         },
         "00992A": {
@@ -4176,7 +4217,7 @@
                     "_date_basis": "issuer"
                 }
             ],
-            "unchanged": false,
+            "unchanged": true,
             "company": "群益證券投資信託股份有限公司"
         },
         "00994A": {
@@ -4478,7 +4519,7 @@
                     "_date_basis": "crawl_date"
                 }
             ],
-            "unchanged": false,
+            "unchanged": true,
             "company": "第一金證券投資信託股份有限公司"
         },
         "00995A": {
@@ -5119,7 +5160,7 @@
                     "_date_basis": "source"
                 }
             ],
-            "unchanged": false,
+            "unchanged": true,
             "company": "中國信託證券投資信託股份有限公司"
         },
         "00993A": {
@@ -5583,7 +5624,7 @@
                     "_date_basis": "crawl_date"
                 }
             ],
-            "unchanged": false,
+            "unchanged": true,
             "company": "安聯證券投資信託股份有限公司"
         },
         "00996A": {
@@ -6147,7 +6188,7 @@
                     "_date_basis": "issuer"
                 }
             ],
-            "unchanged": false,
+            "unchanged": true,
             "company": "兆豐國際證券投資信託股份有限公司"
         },
         "00400A": {
@@ -6777,7 +6818,7 @@
                     "_date_basis": "issuer"
                 }
             ],
-            "unchanged": false,
+            "unchanged": true,
             "company": "國泰證券投資信託股份有限公司"
         },
         "00401A": {
@@ -7277,7 +7318,7 @@
                     "_date_basis": "crawl_date"
                 }
             ],
-            "unchanged": false,
+            "unchanged": true,
             "company": "摩根證券投資信託股份有限公司"
         },
         "00997A": {
@@ -7660,7 +7701,7 @@
                     "_date_basis": "issuer"
                 }
             ],
-            "unchanged": false,
+            "unchanged": true,
             "company": "群益證券投資信託股份有限公司"
         },
         "00983A": {
@@ -8070,7 +8111,7 @@
                     "_date_basis": "source"
                 }
             ],
-            "unchanged": false,
+            "unchanged": true,
             "company": "中國信託證券投資信託股份有限公司"
         },
         "00982D": {
@@ -8777,7 +8818,7 @@
                     "_date_basis": "issuer"
                 }
             ],
-            "unchanged": false,
+            "unchanged": true,
             "company": "富邦證券投資信託股份有限公司"
         },
         "00983D": {
@@ -9671,7 +9712,7 @@
                     "_date_basis": "issuer"
                 }
             ],
-            "unchanged": false,
+            "unchanged": true,
             "company": "富邦證券投資信託股份有限公司"
         },
         "00989A": {
@@ -10433,7 +10474,7 @@
                     "_date_basis": "issuer"
                 }
             ],
-            "unchanged": false,
+            "unchanged": true,
             "company": "摩根證券投資信託股份有限公司"
         },
         "00988A": {
@@ -10788,7 +10829,7 @@
                     "_date_basis": "issuer"
                 }
             ],
-            "unchanged": false,
+            "unchanged": true,
             "company": "統一證券投資信託股份有限公司"
         },
         "00990A": {
@@ -11165,7 +11206,7 @@
                     "_date_basis": "issuer"
                 }
             ],
-            "unchanged": false,
+            "unchanged": true,
             "company": "元大證券投資信託股份有限公司"
         },
         "00984D": {
@@ -15392,7 +15433,7 @@
                     "_date_basis": "issuer"
                 }
             ],
-            "unchanged": false,
+            "unchanged": true,
             "company": "聯博證券投資信託股份有限公司"
         },
         "00999A": {
@@ -16510,7 +16551,7 @@
                     "_date_basis": "issuer"
                 }
             ],
-            "unchanged": false,
+            "unchanged": true,
             "company": "統一證券投資信託股份有限公司"
         },
         "00402A": {
@@ -17019,7 +17060,7 @@
                     "_date_basis": "issuer"
                 }
             ],
-            "unchanged": false,
+            "unchanged": true,
             "company": "安聯證券投資信託股份有限公司"
         },
         "00404A": {
@@ -17616,7 +17657,7 @@
                     "_date_basis": "issuer"
                 }
             ],
-            "unchanged": false,
+            "unchanged": true,
             "company": "聯博證券投資信託股份有限公司"
         },
         "00405A": {
@@ -18015,7 +18056,7 @@
                     "_date_basis": "issuer"
                 }
             ],
-            "unchanged": false,
+            "unchanged": true,
             "company": "富邦證券投資信託股份有限公司"
         },
         "00406A": {
@@ -18667,7 +18708,7 @@
                     "_date_basis": "source"
                 }
             ],
-            "unchanged": false,
+            "unchanged": true,
             "company": "中國信託證券投資信託股份有限公司"
         },
         "00407A": {
@@ -19231,7 +19272,7 @@
                     "_date_basis": "issuer"
                 }
             ],
-            "unchanged": false,
+            "unchanged": true,
             "company": "凱基證券投資信託股份有限公司"
         },
         "00408A": {
@@ -19663,7 +19704,7 @@
                     "_date_basis": "issuer"
                 }
             ],
-            "unchanged": false,
+            "unchanged": true,
             "company": "第一金證券投資信託股份有限公司"
         },
         "00410A": {
@@ -19864,7 +19905,7 @@
                     "_date_basis": "issuer"
                 }
             ],
-            "unchanged": false,
+            "unchanged": true,
             "company": "永豐證券投資信託股份有限公司"
         },
         "00409A": {
@@ -20428,7 +20469,7 @@
                     "_date_basis": "issuer"
                 }
             ],
-            "unchanged": false,
+            "unchanged": true,
             "company": "復華證券投資信託股份有限公司"
         },
         "00412A": {
@@ -21014,7 +21055,7 @@
                     "_date_basis": "issuer"
                 }
             ],
-            "unchanged": false,
+            "unchanged": true,
             "company": "安聯證券投資信託股份有限公司"
         },
         "00415A": {
@@ -21578,7 +21619,7 @@
                     "_date_basis": "source"
                 }
             ],
-            "unchanged": false,
+            "unchanged": true,
             "company": "群益證券投資信託股份有限公司"
         },
         "00416A": {
@@ -21853,7 +21894,7 @@
                     "_date_basis": "crawl_date"
                 }
             ],
-            "unchanged": false,
+            "unchanged": true,
             "company": "台新證券投資信託股份有限公司"
         },
         "00413A": {
@@ -22164,7 +22205,7 @@
                     "_date_basis": "source"
                 }
             ],
-            "unchanged": false,
+            "unchanged": true,
             "company": "玉山證券投資信託股份有限公司"
         },
         "00418A": {
@@ -22574,7 +22615,7 @@
                     "_date_basis": "source"
                 }
             ],
-            "unchanged": false,
+            "unchanged": true,
             "company": "復華證券投資信託股份有限公司"
         },
         "00420A": {
@@ -22840,7 +22881,7 @@
                     "_date_basis": "crawl_date"
                 }
             ],
-            "unchanged": false,
+            "unchanged": true,
             "company": "野村證券投資信託股份有限公司"
         },
         "00419A": {
@@ -23160,7 +23201,7 @@
                     "_date_basis": "issuer"
                 }
             ],
-            "unchanged": false,
+            "unchanged": true,
             "company": "施羅德證券投資信託股份有限公司"
         },
         "00421A": {
@@ -24538,7 +24579,7 @@
                     "_date_basis": "source"
                 }
             ],
-            "unchanged": false,
+            "unchanged": true,
             "company": "摩根證券投資信託股份有限公司"
         },
         "00423A": {
@@ -26081,7 +26122,7 @@
                     "_date_basis": "issuer"
                 }
             ],
-            "unchanged": false,
+            "unchanged": true,
             "company": "聯博證券投資信託股份有限公司"
         },
         "00425A": {
@@ -27261,7 +27302,7 @@
                     "_date_basis": "issuer"
                 }
             ],
-            "unchanged": false,
+            "unchanged": true,
             "company": "聯博證券投資信託股份有限公司"
         },
         "00422A": {
