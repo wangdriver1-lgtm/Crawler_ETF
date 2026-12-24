@@ -1,7 +1,7 @@
 {
   "code": "00421A",
   "name": "主動摩根日本鑫收",
-  "asof": "20261222",
+  "asof": "20261223",
   "data_status": "fresh",
   "source_kind": "backup",
   "source_name": "ETF資訊網（公開持股備援）",
@@ -9,6 +9,13 @@
   "date_basis": "source",
   "unchanged": false,
   "history": [
+    {
+      "date": "20261223",
+      "previous_date": "20261222",
+      "status": "changed",
+      "comparable": true,
+      "changes": []
+    },
     {
       "date": "20261222",
       "previous_date": "20261221",
@@ -3088,59 +3095,52 @@
       "status": "changed",
       "comparable": true,
       "changes": []
-    },
-    {
-      "date": "20261209",
-      "previous_date": "20261208",
-      "status": "changed",
-      "comparable": true,
-      "changes": []
     }
   ],
-  "previous_date": "20261221",
+  "previous_date": "20261222",
   "official_url": "https://www.twse.com.tw/zh/products/securities/etf/products/active-list.html",
   "holdings": [
-    {
-      "code": "8306",
-      "name": "MITSUBISHI UFJ FINANCIAL GRO",
-      "shares": 22800,
-      "weight": "4.33%",
-      "lot_size": 1000,
-      "reported_quantity": 22800.0,
-      "quantity_unit": "股"
-    },
     {
       "code": "7203",
       "name": "TOYOTA MOTOR CORP",
       "shares": 19300,
-      "weight": "4.3%",
+      "weight": "4.36%",
       "lot_size": 1000,
       "reported_quantity": 19300.0,
       "quantity_unit": "股"
     },
     {
-      "code": "6501",
-      "name": "HITACHI LTD",
-      "shares": 9200,
-      "weight": "3.38%",
+      "code": "8306",
+      "name": "MITSUBISHI UFJ FINANCIAL GRO",
+      "shares": 22800,
+      "weight": "4.34%",
       "lot_size": 1000,
-      "reported_quantity": 9200.0,
+      "reported_quantity": 22800.0,
       "quantity_unit": "股"
     },
     {
       "code": "6758",
       "name": "SONY GROUP CORP",
       "shares": 12500,
-      "weight": "3.32%",
+      "weight": "3.34%",
       "lot_size": 1000,
       "reported_quantity": 12500.0,
+      "quantity_unit": "股"
+    },
+    {
+      "code": "6501",
+      "name": "HITACHI LTD",
+      "shares": 9200,
+      "weight": "3.34%",
+      "lot_size": 1000,
+      "reported_quantity": 9200.0,
       "quantity_unit": "股"
     },
     {
       "code": "6098",
       "name": "RECRUIT HOLDINGS CO LTD",
       "shares": 2800,
-      "weight": "2.85%",
+      "weight": "2.88%",
       "lot_size": 1000,
       "reported_quantity": 2800.0,
       "quantity_unit": "股"
@@ -3149,7 +3149,7 @@
       "code": "8316",
       "name": "SUMITOMO MITSUI FINANCIAL GR",
       "shares": 15200,
-      "weight": "2.82%",
+      "weight": "2.8%",
       "lot_size": 1000,
       "reported_quantity": 15200.0,
       "quantity_unit": "股"
@@ -3158,7 +3158,7 @@
       "code": "6857",
       "name": "ADVANTEST CORP",
       "shares": 1500,
-      "weight": "2.7%",
+      "weight": "2.56%",
       "lot_size": 1000,
       "reported_quantity": 1500.0,
       "quantity_unit": "股"
@@ -3167,7 +3167,7 @@
       "code": "8035",
       "name": "TOKYO ELECTRON LTD",
       "shares": 4600,
-      "weight": "2.37%",
+      "weight": "2.33%",
       "lot_size": 1000,
       "reported_quantity": 4600.0,
       "quantity_unit": "股"
@@ -3176,7 +3176,7 @@
       "code": "6861",
       "name": "睿生光電",
       "shares": 2300,
-      "weight": "2.24%",
+      "weight": "2.21%",
       "lot_size": 1000,
       "reported_quantity": 2300.0,
       "quantity_unit": "股"
@@ -3185,7 +3185,7 @@
       "code": "8766",
       "name": "TOKIO MARINE HOLDINGS INC",
       "shares": 60300,
-      "weight": "2.18%",
+      "weight": "2.19%",
       "lot_size": 1000,
       "reported_quantity": 60300.0,
       "quantity_unit": "股"
@@ -3194,7 +3194,7 @@
       "code": "9983",
       "name": "FAST RETAILING CO LTD",
       "shares": 420,
-      "weight": "2.02%",
+      "weight": "2.01%",
       "lot_size": 1000,
       "reported_quantity": 420.0,
       "quantity_unit": "股"
@@ -3203,7 +3203,7 @@
       "code": "9984",
       "name": "SOFTBANK GROUP CORP",
       "shares": 7000,
-      "weight": "1.93%",
+      "weight": "1.95%",
       "lot_size": 1000,
       "reported_quantity": 7000.0,
       "quantity_unit": "股"
@@ -3212,7 +3212,7 @@
       "code": "8411",
       "name": "福貞-KY",
       "shares": 3900,
-      "weight": "1.84%",
+      "weight": "1.83%",
       "lot_size": 1000,
       "reported_quantity": 3900.0,
       "quantity_unit": "股"
@@ -3221,7 +3221,7 @@
       "code": "8001",
       "name": "ITOCHU CORP",
       "shares": 12400,
-      "weight": "1.83%",
+      "weight": "1.82%",
       "lot_size": 1000,
       "reported_quantity": 12400.0,
       "quantity_unit": "股"
@@ -3230,7 +3230,7 @@
       "code": "4502",
       "name": "健信",
       "shares": 3900,
-      "weight": "1.7%",
+      "weight": "1.69%",
       "lot_size": 1000,
       "reported_quantity": 3900.0,
       "quantity_unit": "股"
@@ -3239,7 +3239,7 @@
       "code": "8031",
       "name": "MITSUI & CO LTD",
       "shares": 5400,
-      "weight": "1.61%",
+      "weight": "1.64%",
       "lot_size": 1000,
       "reported_quantity": 5400.0,
       "quantity_unit": "股"
@@ -3257,7 +3257,7 @@
       "code": "6503",
       "name": "MITSUBISHI ELECTRIC CORP",
       "shares": 4700,
-      "weight": "1.55%",
+      "weight": "1.56%",
       "lot_size": 1000,
       "reported_quantity": 4700.0,
       "quantity_unit": "股"
@@ -3266,7 +3266,7 @@
       "code": "9433",
       "name": "KDDI CORP",
       "shares": 8500,
-      "weight": "1.54%",
+      "weight": "1.53%",
       "lot_size": 1000,
       "reported_quantity": 8500.0,
       "quantity_unit": "股"
@@ -3275,7 +3275,7 @@
       "code": "7741",
       "name": "HOYA CORP",
       "shares": 900,
-      "weight": "1.4%",
+      "weight": "1.39%",
       "lot_size": 1000,
       "reported_quantity": 900.0,
       "quantity_unit": "股"
@@ -3284,7 +3284,7 @@
       "code": "285A",
       "name": "KIOXIA HOLDINGS CORP",
       "shares": 2400,
-      "weight": "1.37%",
+      "weight": "1.38%",
       "lot_size": null,
       "reported_quantity": 2400.0,
       "quantity_unit": "股"
@@ -3293,7 +3293,7 @@
       "code": "4063",
       "name": "SHIN-ETSU CHEMICAL CO LTD",
       "shares": 3800,
-      "weight": "1.31%",
+      "weight": "1.32%",
       "lot_size": 1000,
       "reported_quantity": 3800.0,
       "quantity_unit": "股"
@@ -3302,7 +3302,7 @@
       "code": "7974",
       "name": "NINTENDO CO LTD",
       "shares": 2000,
-      "weight": "1.15%",
+      "weight": "1.16%",
       "lot_size": 1000,
       "reported_quantity": 2000.0,
       "quantity_unit": "股"
@@ -3311,34 +3311,34 @@
       "code": "7267",
       "name": "HONDA MOTOR CO LTD",
       "shares": 9400,
-      "weight": "1.13%",
+      "weight": "1.14%",
       "lot_size": 1000,
       "reported_quantity": 9400.0,
-      "quantity_unit": "股"
-    },
-    {
-      "code": "6981",
-      "name": "MURATA MANUFACTURING CO LTD",
-      "shares": 3100,
-      "weight": "1.06%",
-      "lot_size": 1000,
-      "reported_quantity": 3100.0,
       "quantity_unit": "股"
     },
     {
       "code": "6752",
       "name": "叡揚",
       "shares": 5700,
-      "weight": "1.04%",
+      "weight": "1.05%",
       "lot_size": 1000,
       "reported_quantity": 5700.0,
+      "quantity_unit": "股"
+    },
+    {
+      "code": "6981",
+      "name": "MURATA MANUFACTURING CO LTD",
+      "shares": 3100,
+      "weight": "1.03%",
+      "lot_size": 1000,
+      "reported_quantity": 3100.0,
       "quantity_unit": "股"
     },
     {
       "code": "7011",
       "name": "MITSUBISHI HEAVY INDUSTRIES",
       "shares": 4700,
-      "weight": "1.02%",
+      "weight": "1.03%",
       "lot_size": 1000,
       "reported_quantity": 4700.0,
       "quantity_unit": "股"
@@ -3347,7 +3347,7 @@
       "code": "9022",
       "name": "CENTRAL JAPAN RAILWAY CO",
       "shares": 3300,
-      "weight": "0.92%",
+      "weight": "0.93%",
       "lot_size": 1000,
       "reported_quantity": 3300.0,
       "quantity_unit": "股"
@@ -3365,7 +3365,7 @@
       "code": "7182",
       "name": "JAPAN POST BANK CO LTD",
       "shares": 5100,
-      "weight": "0.89%",
+      "weight": "0.9%",
       "lot_size": 1000,
       "reported_quantity": 5100.0,
       "quantity_unit": "股"
@@ -3374,7 +3374,7 @@
       "code": "8725",
       "name": "MS&AD INSURANCE GROUP HOLDIN",
       "shares": 2700,
-      "weight": "0.88%",
+      "weight": "0.87%",
       "lot_size": 1000,
       "reported_quantity": 2700.0,
       "quantity_unit": "股"
@@ -3401,7 +3401,7 @@
       "code": "7269",
       "name": "SUZUKI MOTOR CORP",
       "shares": 5700,
-      "weight": "0.79%",
+      "weight": "0.78%",
       "lot_size": 1000,
       "reported_quantity": 5700.0,
       "quantity_unit": "股"
@@ -3425,21 +3425,21 @@
       "quantity_unit": "股"
     },
     {
+      "code": "4543",
+      "name": "萬在",
+      "shares": 4400,
+      "weight": "0.75%",
+      "lot_size": 1000,
+      "reported_quantity": 4400.0,
+      "quantity_unit": "股"
+    },
+    {
       "code": "6367",
       "name": "DAIKIN INDUSTRIES LTD",
       "shares": 500,
       "weight": "0.74%",
       "lot_size": 1000,
       "reported_quantity": 500.0,
-      "quantity_unit": "股"
-    },
-    {
-      "code": "4543",
-      "name": "萬在",
-      "shares": 4400,
-      "weight": "0.72%",
-      "lot_size": 1000,
-      "reported_quantity": 4400.0,
       "quantity_unit": "股"
     },
     {
@@ -3452,15 +3452,6 @@
       "quantity_unit": "股"
     },
     {
-      "code": "6954",
-      "name": "FANUC CORP",
-      "shares": 1800,
-      "weight": "0.69%",
-      "lot_size": 1000,
-      "reported_quantity": 1800.0,
-      "quantity_unit": "股"
-    },
-    {
       "code": "4901",
       "name": "FUJIFILM HOLDINGS CORP",
       "shares": 2600,
@@ -3470,10 +3461,19 @@
       "quantity_unit": "股"
     },
     {
+      "code": "6954",
+      "name": "FANUC CORP",
+      "shares": 1800,
+      "weight": "0.68%",
+      "lot_size": 1000,
+      "reported_quantity": 1800.0,
+      "quantity_unit": "股"
+    },
+    {
       "code": "8795",
       "name": "T&D HOLDINGS INC",
       "shares": 2300,
-      "weight": "0.67%",
+      "weight": "0.68%",
       "lot_size": 1000,
       "reported_quantity": 2300.0,
       "quantity_unit": "股"
@@ -3482,7 +3482,7 @@
       "code": "2914",
       "name": "JAPAN TOBACCO INC",
       "shares": 1800,
-      "weight": "0.67%",
+      "weight": "0.68%",
       "lot_size": 1000,
       "reported_quantity": 1800.0,
       "quantity_unit": "股"
@@ -3491,7 +3491,7 @@
       "code": "5802",
       "name": "SUMITOMO ELECTRIC INDUSTRIES",
       "shares": 6900,
-      "weight": "0.66%",
+      "weight": "0.67%",
       "lot_size": 1000,
       "reported_quantity": 6900.0,
       "quantity_unit": "股"
@@ -3500,7 +3500,7 @@
       "code": "7013",
       "name": "IHI CORP",
       "shares": 3600,
-      "weight": "0.62%",
+      "weight": "0.63%",
       "lot_size": 1000,
       "reported_quantity": 3600.0,
       "quantity_unit": "股"
@@ -3509,18 +3509,9 @@
       "code": "9104",
       "name": "MITSUI OSK LINES LTD",
       "shares": 1400,
-      "weight": "0.61%",
+      "weight": "0.62%",
       "lot_size": 1000,
       "reported_quantity": 1400.0,
-      "quantity_unit": "股"
-    },
-    {
-      "code": "9766",
-      "name": "KONAMI GROUP CORP",
-      "shares": 300,
-      "weight": "0.61%",
-      "lot_size": 1000,
-      "reported_quantity": 300.0,
       "quantity_unit": "股"
     },
     {
@@ -3551,6 +3542,15 @@
       "quantity_unit": "股"
     },
     {
+      "code": "9766",
+      "name": "KONAMI GROUP CORP",
+      "shares": 300,
+      "weight": "0.6%",
+      "lot_size": 1000,
+      "reported_quantity": 300.0,
+      "quantity_unit": "股"
+    },
+    {
       "code": "8801",
       "name": "MITSUI FUDOSAN CO LTD",
       "shares": 5900,
@@ -3563,7 +3563,7 @@
       "code": "6146",
       "name": "耕興",
       "shares": 200,
-      "weight": "0.58%",
+      "weight": "0.57%",
       "lot_size": 1000,
       "reported_quantity": 200.0,
       "quantity_unit": "股"
@@ -3581,7 +3581,7 @@
       "code": "1605",
       "name": "華新",
       "shares": 2600,
-      "weight": "0.54%",
+      "weight": "0.55%",
       "lot_size": 1000,
       "reported_quantity": 2600.0,
       "quantity_unit": "股"
@@ -3590,18 +3590,9 @@
       "code": "6326",
       "name": "KUBOTA CORP",
       "shares": 3300,
-      "weight": "0.51%",
+      "weight": "0.52%",
       "lot_size": 1000,
       "reported_quantity": 3300.0,
-      "quantity_unit": "股"
-    },
-    {
-      "code": "7832",
-      "name": "BANDAI NAMCO HOLDINGS INC",
-      "shares": 1100,
-      "weight": "0.5%",
-      "lot_size": 1000,
-      "reported_quantity": 1100.0,
       "quantity_unit": "股"
     },
     {
@@ -3614,10 +3605,19 @@
       "quantity_unit": "股"
     },
     {
+      "code": "7832",
+      "name": "BANDAI NAMCO HOLDINGS INC",
+      "shares": 1100,
+      "weight": "0.5%",
+      "lot_size": 1000,
+      "reported_quantity": 1100.0,
+      "quantity_unit": "股"
+    },
+    {
       "code": "8053",
       "name": "SUMITOMO CORP",
       "shares": 4600,
-      "weight": "0.48%",
+      "weight": "0.47%",
       "lot_size": 1000,
       "reported_quantity": 4600.0,
       "quantity_unit": "股"
@@ -3635,7 +3635,7 @@
       "code": "4578",
       "name": "OTSUKA HOLDINGS CO LTD",
       "shares": 600,
-      "weight": "0.46%",
+      "weight": "0.47%",
       "lot_size": 1000,
       "reported_quantity": 600.0,
       "quantity_unit": "股"
@@ -3659,21 +3659,21 @@
       "quantity_unit": "股"
     },
     {
-      "code": "4503",
-      "name": "金雨",
-      "shares": 2600,
-      "weight": "0.44%",
-      "lot_size": 1000,
-      "reported_quantity": 2600.0,
-      "quantity_unit": "股"
-    },
-    {
       "code": "8002",
       "name": "MARUBENI CORP",
       "shares": 1500,
       "weight": "0.44%",
       "lot_size": 1000,
       "reported_quantity": 1500.0,
+      "quantity_unit": "股"
+    },
+    {
+      "code": "4503",
+      "name": "金雨",
+      "shares": 2600,
+      "weight": "0.44%",
+      "lot_size": 1000,
+      "reported_quantity": 2600.0,
       "quantity_unit": "股"
     },
     {
@@ -3704,15 +3704,6 @@
       "quantity_unit": "股"
     },
     {
-      "code": "8630",
-      "name": "SOMPO HOLDINGS INC",
-      "shares": 900,
-      "weight": "0.4%",
-      "lot_size": 1000,
-      "reported_quantity": 900.0,
-      "quantity_unit": "股"
-    },
-    {
       "code": "9531",
       "name": "TOKYO GAS CO LTD",
       "shares": 900,
@@ -3722,12 +3713,12 @@
       "quantity_unit": "股"
     },
     {
-      "code": "8697",
-      "name": "JAPAN EXCHANGE GROUP INC",
-      "shares": 2800,
-      "weight": "0.39%",
+      "code": "8630",
+      "name": "SOMPO HOLDINGS INC",
+      "shares": 900,
+      "weight": "0.4%",
       "lot_size": 1000,
-      "reported_quantity": 2800.0,
+      "reported_quantity": 900.0,
       "quantity_unit": "股"
     },
     {
@@ -3740,12 +3731,21 @@
       "quantity_unit": "股"
     },
     {
-      "code": "5108",
-      "name": "BRIDGESTONE CORP",
-      "shares": 1400,
+      "code": "8697",
+      "name": "JAPAN EXCHANGE GROUP INC",
+      "shares": 2800,
+      "weight": "0.39%",
+      "lot_size": 1000,
+      "reported_quantity": 2800.0,
+      "quantity_unit": "股"
+    },
+    {
+      "code": "8604",
+      "name": "NOMURA HOLDINGS INC",
+      "shares": 4300,
       "weight": "0.38%",
       "lot_size": 1000,
-      "reported_quantity": 1400.0,
+      "reported_quantity": 4300.0,
       "quantity_unit": "股"
     },
     {
@@ -3758,12 +3758,12 @@
       "quantity_unit": "股"
     },
     {
-      "code": "8604",
-      "name": "NOMURA HOLDINGS INC",
-      "shares": 4300,
+      "code": "5108",
+      "name": "BRIDGESTONE CORP",
+      "shares": 1400,
       "weight": "0.38%",
       "lot_size": 1000,
-      "reported_quantity": 4300.0,
+      "reported_quantity": 1400.0,
       "quantity_unit": "股"
     },
     {
@@ -3788,7 +3788,7 @@
       "code": "9532",
       "name": "OSAKA GAS CO LTD",
       "shares": 900,
-      "weight": "0.34%",
+      "weight": "0.35%",
       "lot_size": 1000,
       "reported_quantity": 900.0,
       "quantity_unit": "股"
@@ -3797,7 +3797,7 @@
       "code": "6301",
       "name": "KOMATSU LTD",
       "shares": 900,
-      "weight": "0.34%",
+      "weight": "0.35%",
       "lot_size": 1000,
       "reported_quantity": 900.0,
       "quantity_unit": "股"
@@ -3815,7 +3815,7 @@
       "code": "5401",
       "name": "NIPPON STEEL CORP",
       "shares": 7700,
-      "weight": "0.33%",
+      "weight": "0.34%",
       "lot_size": 1000,
       "reported_quantity": 7700.0,
       "quantity_unit": "股"
@@ -3851,18 +3851,9 @@
       "code": "6902",
       "name": "GOGOLOOK",
       "shares": 2400,
-      "weight": "0.3%",
+      "weight": "0.31%",
       "lot_size": 1000,
       "reported_quantity": 2400.0,
-      "quantity_unit": "股"
-    },
-    {
-      "code": "6361",
-      "name": "EBARA CORP",
-      "shares": 1300,
-      "weight": "0.3%",
-      "lot_size": 1000,
-      "reported_quantity": 1300.0,
       "quantity_unit": "股"
     },
     {
@@ -3872,6 +3863,15 @@
       "weight": "0.3%",
       "lot_size": 1000,
       "reported_quantity": 1800.0,
+      "quantity_unit": "股"
+    },
+    {
+      "code": "6361",
+      "name": "EBARA CORP",
+      "shares": 1300,
+      "weight": "0.3%",
+      "lot_size": 1000,
+      "reported_quantity": 1300.0,
       "quantity_unit": "股"
     },
     {
@@ -3887,9 +3887,18 @@
       "code": "8750",
       "name": "DAI-ICHI LIFE HOLDINGS INC",
       "shares": 2500,
-      "weight": "0.27%",
+      "weight": "0.28%",
       "lot_size": 1000,
       "reported_quantity": 2500.0,
+      "quantity_unit": "股"
+    },
+    {
+      "code": "5020",
+      "name": "ENEOS HOLDINGS INC",
+      "shares": 3500,
+      "weight": "0.27%",
+      "lot_size": 1000,
+      "reported_quantity": 3500.0,
       "quantity_unit": "股"
     },
     {
@@ -3899,15 +3908,6 @@
       "weight": "0.27%",
       "lot_size": 1000,
       "reported_quantity": 8000.0,
-      "quantity_unit": "股"
-    },
-    {
-      "code": "5020",
-      "name": "ENEOS HOLDINGS INC",
-      "shares": 3500,
-      "weight": "0.26%",
-      "lot_size": 1000,
-      "reported_quantity": 3500.0,
       "quantity_unit": "股"
     },
     {
@@ -3923,7 +3923,7 @@
       "code": "4062",
       "name": "IBIDEN CO LTD",
       "shares": 700,
-      "weight": "0.25%",
+      "weight": "0.24%",
       "lot_size": 1000,
       "reported_quantity": 700.0,
       "quantity_unit": "股"
@@ -4022,7 +4022,7 @@
       "code": "4507",
       "name": "SHIONOGI & CO LTD",
       "shares": 900,
-      "weight": "0.18%",
+      "weight": "0.19%",
       "lot_size": 1000,
       "reported_quantity": 900.0,
       "quantity_unit": "股"
@@ -4127,21 +4127,21 @@
       "quantity_unit": "股"
     },
     {
-      "code": "1802",
-      "name": "台玻",
-      "shares": 500,
-      "weight": "0.11%",
-      "lot_size": 1000,
-      "reported_quantity": 500.0,
-      "quantity_unit": "股"
-    },
-    {
       "code": "5713",
       "name": "SUMITOMO METAL MINING CO LTD",
       "shares": 300,
       "weight": "0.11%",
       "lot_size": 1000,
       "reported_quantity": 300.0,
+      "quantity_unit": "股"
+    },
+    {
+      "code": "1802",
+      "name": "台玻",
+      "shares": 500,
+      "weight": "0.11%",
+      "lot_size": 1000,
+      "reported_quantity": 500.0,
       "quantity_unit": "股"
     },
     {
@@ -4157,7 +4157,7 @@
       "code": "4612",
       "name": "NIPPON PAINT HOLDINGS CO LTD",
       "shares": 1100,
-      "weight": "0.11%",
+      "weight": "0.1%",
       "lot_size": 1000,
       "reported_quantity": 1100.0,
       "quantity_unit": "股"
@@ -4217,23 +4217,10 @@
       "quantity_unit": "股"
     }
   ],
-  "changes": [
-    {
-      "code": "9983",
-      "name": "FAST RETAILING CO LTD",
-      "shares": 420,
-      "weight": "2.02%",
-      "lot_size": 1000,
-      "reported_quantity": 420.0,
-      "quantity_unit": "股",
-      "previous_shares": 460,
-      "delta_shares": -40,
-      "delta_lots": -0.04
-    }
-  ],
+  "changes": [],
   "comparable": true,
   "added_shares": 0,
-  "reduced_shares": 40,
+  "reduced_shares": 0,
   "comparison_note": "持股快照差異不是實際成交紀錄，可能包含申贖、分割或資料修正；海外持股不換算台股張數。",
   "profit_note": "基金及成分股實際買進成本未提供，無法由持股快照計算基金目前獲利。可另外輸入個人持倉成本試算。"
 }

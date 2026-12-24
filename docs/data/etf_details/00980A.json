@@ -1,7 +1,7 @@
 {
   "code": "00980A",
   "name": "主動野村臺灣優選",
-  "asof": "20261224",
+  "asof": "20261225",
   "data_status": "fresh",
   "source_kind": "official",
   "source_name": "投信官方持股頁",
@@ -9,6 +9,13 @@
   "date_basis": "crawl_date",
   "unchanged": true,
   "history": [
+    {
+      "date": "20261225",
+      "previous_date": "20261224",
+      "status": "unchanged",
+      "comparable": false,
+      "changes": []
+    },
     {
       "date": "20261224",
       "previous_date": "20261223",
@@ -71,16 +78,9 @@
       "status": "unchanged",
       "comparable": false,
       "changes": []
-    },
-    {
-      "date": "20261215",
-      "previous_date": "20261214",
-      "status": "unchanged",
-      "comparable": false,
-      "changes": []
     }
   ],
-  "previous_date": "20261223",
+  "previous_date": "20261224",
   "official_url": "https://www.nomurafunds.com.tw/ETFWEB/product-description?fundNo=00980A&tab=Shareholding",
   "holdings": [
     {
@@ -129,18 +129,18 @@
       "quantity_unit": null
     },
     {
-      "code": "2059",
-      "name": "川湖科技",
-      "shares": 84000,
+      "code": "3653",
+      "name": "健策精密工業",
+      "shares": 96000,
       "weight": "",
       "lot_size": 1000,
       "reported_quantity": null,
       "quantity_unit": null
     },
     {
-      "code": "3653",
-      "name": "健策精密工業",
-      "shares": 96000,
+      "code": "2059",
+      "name": "川湖科技",
+      "shares": 84000,
       "weight": "",
       "lot_size": 1000,
       "reported_quantity": null,
@@ -165,15 +165,6 @@
       "quantity_unit": null
     },
     {
-      "code": "3711",
-      "name": "日月光投資控股",
-      "shares": 771000,
-      "weight": "",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null
-    },
-    {
       "code": "6213",
       "name": "聯茂電子",
       "shares": 969000,
@@ -183,9 +174,9 @@
       "quantity_unit": null
     },
     {
-      "code": "3044",
-      "name": "健鼎科技",
-      "shares": 785000,
+      "code": "3711",
+      "name": "日月光投資控股",
+      "shares": 771000,
       "weight": "",
       "lot_size": 1000,
       "reported_quantity": null,
@@ -195,6 +186,15 @@
       "code": "3443",
       "name": "創意電子",
       "shares": 59000,
+      "weight": "",
+      "lot_size": 1000,
+      "reported_quantity": null,
+      "quantity_unit": null
+    },
+    {
+      "code": "3044",
+      "name": "健鼎科技",
+      "shares": 785000,
       "weight": "",
       "lot_size": 1000,
       "reported_quantity": null,
@@ -228,15 +228,6 @@
       "quantity_unit": null
     },
     {
-      "code": "3231",
-      "name": "緯創資通",
-      "shares": 1763000,
-      "weight": "",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null
-    },
-    {
       "code": "2368",
       "name": "金像電子（股）公司",
       "shares": 431000,
@@ -246,9 +237,9 @@
       "quantity_unit": null
     },
     {
-      "code": "2382",
-      "name": "廣達電腦",
-      "shares": 791000,
+      "code": "3231",
+      "name": "緯創資通",
+      "shares": 1763000,
       "weight": "",
       "lot_size": 1000,
       "reported_quantity": null,
@@ -264,9 +255,9 @@
       "quantity_unit": null
     },
     {
-      "code": "5274",
-      "name": "信驊科技",
-      "shares": 21300,
+      "code": "2382",
+      "name": "廣達電腦",
+      "shares": 791000,
       "weight": "",
       "lot_size": 1000,
       "reported_quantity": null,
@@ -282,9 +273,27 @@
       "quantity_unit": null
     },
     {
+      "code": "5274",
+      "name": "信驊科技",
+      "shares": 21300,
+      "weight": "",
+      "lot_size": 1000,
+      "reported_quantity": null,
+      "quantity_unit": null
+    },
+    {
       "code": "2344",
       "name": "華邦電子",
       "shares": 2057000,
+      "weight": "",
+      "lot_size": 1000,
+      "reported_quantity": null,
+      "quantity_unit": null
+    },
+    {
+      "code": "3036",
+      "name": "文曄科技",
+      "shares": 906000,
       "weight": "",
       "lot_size": 1000,
       "reported_quantity": null,
@@ -318,15 +327,6 @@
       "quantity_unit": null
     },
     {
-      "code": "3036",
-      "name": "文曄科技",
-      "shares": 906000,
-      "weight": "",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null
-    },
-    {
       "code": "2376",
       "name": "技嘉科技",
       "shares": 739000,
@@ -354,15 +354,6 @@
       "quantity_unit": null
     },
     {
-      "code": "3529",
-      "name": "力旺電子",
-      "shares": 39000,
-      "weight": "",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null
-    },
-    {
       "code": "3189",
       "name": "景碩科技",
       "shares": 410000,
@@ -375,6 +366,15 @@
       "code": "6223",
       "name": "旺矽科技",
       "shares": 49000,
+      "weight": "",
+      "lot_size": 1000,
+      "reported_quantity": null,
+      "quantity_unit": null
+    },
+    {
+      "code": "3529",
+      "name": "力旺電子",
+      "shares": 39000,
       "weight": "",
       "lot_size": 1000,
       "reported_quantity": null,
@@ -471,15 +471,6 @@
       "quantity_unit": null
     },
     {
-      "code": "7751",
-      "name": "竑騰科技",
-      "shares": 91000,
-      "weight": "",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null
-    },
-    {
       "code": "8996",
       "name": "高力熱處理工業",
       "shares": 58000,
@@ -492,6 +483,15 @@
       "code": "6805",
       "name": "富世達",
       "shares": 54000,
+      "weight": "",
+      "lot_size": 1000,
+      "reported_quantity": null,
+      "quantity_unit": null
+    },
+    {
+      "code": "7751",
+      "name": "竑騰科技",
+      "shares": 91000,
       "weight": "",
       "lot_size": 1000,
       "reported_quantity": null,

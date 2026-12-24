@@ -1,14 +1,21 @@
 {
   "code": "00416A",
   "name": "主動台新臺灣中小",
-  "asof": "20261224",
+  "asof": "20261225",
   "data_status": "fresh",
   "source_kind": "official",
   "source_name": "投信官方持股頁",
   "source_url": "https://www.tsit.com.tw/ETF/Home/ETFSeriesDetail/00416A",
   "date_basis": "crawl_date",
-  "unchanged": false,
+  "unchanged": true,
   "history": [
+    {
+      "date": "20261225",
+      "previous_date": "20261224",
+      "status": "unchanged",
+      "comparable": false,
+      "changes": []
+    },
     {
       "date": "20261224",
       "previous_date": "20261223",
@@ -196,65 +203,9 @@
       "status": "unchanged",
       "comparable": false,
       "changes": []
-    },
-    {
-      "date": "20261215",
-      "previous_date": "20261214",
-      "status": "changed",
-      "comparable": true,
-      "changes": [
-        {
-          "code": "6213 TT",
-          "name": "聯茂",
-          "shares": 139000,
-          "weight": "1.0321%",
-          "lot_size": 1000,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 278000,
-          "delta_shares": -139000,
-          "delta_lots": -139.0
-        },
-        {
-          "code": "1303 TT",
-          "name": "南亞",
-          "shares": 660000,
-          "weight": "2.1355%",
-          "lot_size": 1000,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 600000,
-          "delta_shares": 60000,
-          "delta_lots": 60.0
-        },
-        {
-          "code": "3455 TT",
-          "name": "由田",
-          "shares": 0,
-          "weight": "0.1301%",
-          "lot_size": 1000,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 59000,
-          "delta_shares": -59000,
-          "delta_lots": -59.0
-        },
-        {
-          "code": "5274 TT",
-          "name": "信驊",
-          "shares": 18000,
-          "weight": "3.3102%",
-          "lot_size": 1000,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 16000,
-          "delta_shares": 2000,
-          "delta_lots": 2.0
-        }
-      ]
     }
   ],
-  "previous_date": "20261223",
+  "previous_date": "20261224",
   "official_url": "https://www.tsit.com.tw/ETF/Home/ETFSeriesDetail/00416A",
   "holdings": [
     {
@@ -519,35 +470,10 @@
       "quantity_unit": null
     }
   ],
-  "changes": [
-    {
-      "code": "6231 TT",
-      "name": "系微",
-      "shares": 179000,
-      "weight": "0.9054%",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null,
-      "previous_shares": 0,
-      "delta_shares": 179000,
-      "delta_lots": 179.0
-    },
-    {
-      "code": "3008 TT",
-      "name": "大立光",
-      "shares": 25000,
-      "weight": "1.7061%",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null,
-      "previous_shares": 42000,
-      "delta_shares": -17000,
-      "delta_lots": -17.0
-    }
-  ],
-  "comparable": true,
-  "added_shares": 179000,
-  "reduced_shares": 17000,
+  "changes": [],
+  "comparable": false,
+  "added_shares": null,
+  "reduced_shares": null,
   "comparison_note": "持股快照差異不是實際成交紀錄，可能包含申贖、分割或資料修正；海外持股不換算台股張數。",
   "profit_note": "基金及成分股實際買進成本未提供，無法由持股快照計算基金目前獲利。可另外輸入個人持倉成本試算。"
 }

@@ -1,14 +1,21 @@
 {
   "code": "00986A",
   "name": "主動台新龍頭成長",
-  "asof": "20261224",
+  "asof": "20261225",
   "data_status": "fresh",
   "source_kind": "official",
   "source_name": "投信官方持股頁",
   "source_url": "https://www.tsit.com.tw/ETF/Home/ETFSeriesDetail/00986A",
   "date_basis": "crawl_date",
-  "unchanged": false,
+  "unchanged": true,
   "history": [
+    {
+      "date": "20261225",
+      "previous_date": "20261224",
+      "status": "unchanged",
+      "comparable": false,
+      "changes": []
+    },
     {
       "date": "20261224",
       "previous_date": "20261223",
@@ -302,53 +309,9 @@
       "status": "unchanged",
       "comparable": false,
       "changes": []
-    },
-    {
-      "date": "20261215",
-      "previous_date": "20261214",
-      "status": "changed",
-      "comparable": true,
-      "changes": [
-        {
-          "code": "NVDA US",
-          "name": "輝達",
-          "shares": 0,
-          "weight": "1.8873%",
-          "lot_size": null,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 2000,
-          "delta_shares": -2000,
-          "delta_lots": null
-        },
-        {
-          "code": "ANT US",
-          "name": "Anthropic PBC",
-          "shares": 700,
-          "weight": "0.6528%",
-          "lot_size": null,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 0,
-          "delta_shares": 700,
-          "delta_lots": null
-        },
-        {
-          "code": "META US",
-          "name": "Meta平台公司",
-          "shares": 400,
-          "weight": "1.9956%",
-          "lot_size": null,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 200,
-          "delta_shares": 200,
-          "delta_lots": null
-        }
-      ]
     }
   ],
-  "previous_date": "20261223",
+  "previous_date": "20261224",
   "official_url": "https://www.tsit.com.tw/ETF/Home/ETFSeriesDetail/00986A",
   "holdings": [
     {
@@ -650,9 +613,9 @@
     }
   ],
   "changes": [],
-  "comparable": true,
-  "added_shares": 0,
-  "reduced_shares": 0,
+  "comparable": false,
+  "added_shares": null,
+  "reduced_shares": null,
   "comparison_note": "持股快照差異不是實際成交紀錄，可能包含申贖、分割或資料修正；海外持股不換算台股張數。",
   "profit_note": "基金及成分股實際買進成本未提供，無法由持股快照計算基金目前獲利。可另外輸入個人持倉成本試算。"
 }
