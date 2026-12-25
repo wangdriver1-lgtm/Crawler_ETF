@@ -1,14 +1,21 @@
 {
   "code": "00981A",
   "name": "主動統一台股增長",
-  "asof": "20261225",
+  "asof": "20261226",
   "data_status": "fresh",
   "source_kind": "official",
   "source_name": "投信官方持股頁",
   "source_url": "https://www.ezmoney.com.tw/ETF/Fund/Info?fundCode=49YTW",
   "date_basis": "crawl_date",
-  "unchanged": false,
+  "unchanged": true,
   "history": [
+    {
+      "date": "20261226",
+      "previous_date": "20261225",
+      "status": "unchanged",
+      "comparable": false,
+      "changes": []
+    },
     {
       "date": "20261225",
       "previous_date": "20261224",
@@ -510,16 +517,9 @@
           "delta_lots": 50.0
         }
       ]
-    },
-    {
-      "date": "20261216",
-      "previous_date": "20261215",
-      "status": "unchanged",
-      "comparable": false,
-      "changes": []
     }
   ],
-  "previous_date": "20261224",
+  "previous_date": "20261225",
   "official_url": "https://www.ezmoney.com.tw/ETF/Fund/Info?fundCode=49YTW",
   "holdings": [
     {
@@ -973,71 +973,10 @@
       "quantity_unit": null
     }
   ],
-  "changes": [
-    {
-      "code": "2303",
-      "name": "聯電",
-      "shares": 39621000,
-      "weight": "1.38%",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null,
-      "previous_shares": 44024000,
-      "delta_shares": -4403000,
-      "delta_lots": -4403.0
-    },
-    {
-      "code": "2301",
-      "name": "光寶科",
-      "shares": 1692000,
-      "weight": "0.15%",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null,
-      "previous_shares": 592000,
-      "delta_shares": 1100000,
-      "delta_lots": 1100.0
-    },
-    {
-      "code": "6669",
-      "name": "緯穎",
-      "shares": 4027561,
-      "weight": "2.86%",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null,
-      "previous_shares": 3897561,
-      "delta_shares": 130000,
-      "delta_lots": 130.0
-    },
-    {
-      "code": "2408",
-      "name": "南亞科",
-      "shares": 0,
-      "weight": "0%",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null,
-      "previous_shares": 1000,
-      "delta_shares": -1000,
-      "delta_lots": -1.0
-    },
-    {
-      "code": "4958",
-      "name": "臻鼎-KY",
-      "shares": 0,
-      "weight": "0%",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null,
-      "previous_shares": 1000,
-      "delta_shares": -1000,
-      "delta_lots": -1.0
-    }
-  ],
-  "comparable": true,
-  "added_shares": 1230000,
-  "reduced_shares": 4405000,
+  "changes": [],
+  "comparable": false,
+  "added_shares": null,
+  "reduced_shares": null,
   "comparison_note": "持股快照差異不是實際成交紀錄，可能包含申贖、分割或資料修正；海外持股不換算台股張數。",
   "profit_note": "基金及成分股實際買進成本未提供，無法由持股快照計算基金目前獲利。可另外輸入個人持倉成本試算。"
 }

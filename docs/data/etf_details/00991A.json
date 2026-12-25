@@ -1,14 +1,21 @@
 {
   "code": "00991A",
   "name": "主動復華未來50",
-  "asof": "20261225",
+  "asof": "20261226",
   "data_status": "fresh",
   "source_kind": "official",
   "source_name": "投信官方持股頁",
   "source_url": "https://www.fhtrust.com.tw/ETF/etf_detail/ETF23#stockhold",
   "date_basis": "crawl_date",
-  "unchanged": false,
+  "unchanged": true,
   "history": [
+    {
+      "date": "20261226",
+      "previous_date": "20261225",
+      "status": "unchanged",
+      "comparable": false,
+      "changes": []
+    },
     {
       "date": "20261225",
       "previous_date": "20261224",
@@ -378,16 +385,9 @@
           "delta_lots": -1.0
         }
       ]
-    },
-    {
-      "date": "20261216",
-      "previous_date": "20261215",
-      "status": "unchanged",
-      "comparable": false,
-      "changes": []
     }
   ],
-  "previous_date": "20261224",
+  "previous_date": "20261225",
   "official_url": "https://www.fhtrust.com.tw/ETF/etf_detail/ETF23#stockhold",
   "holdings": [
     {
@@ -841,35 +841,10 @@
       "quantity_unit": null
     }
   ],
-  "changes": [
-    {
-      "code": "2313",
-      "name": "華通電腦",
-      "shares": 6000000,
-      "weight": "2.183%",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null,
-      "previous_shares": 5500000,
-      "delta_shares": 500000,
-      "delta_lots": 500.0
-    },
-    {
-      "code": "3529",
-      "name": "力旺電子",
-      "shares": 390000,
-      "weight": "2.917%",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null,
-      "previous_shares": 370000,
-      "delta_shares": 20000,
-      "delta_lots": 20.0
-    }
-  ],
-  "comparable": true,
-  "added_shares": 520000,
-  "reduced_shares": 0,
+  "changes": [],
+  "comparable": false,
+  "added_shares": null,
+  "reduced_shares": null,
   "comparison_note": "持股快照差異不是實際成交紀錄，可能包含申贖、分割或資料修正；海外持股不換算台股張數。",
   "profit_note": "基金及成分股實際買進成本未提供，無法由持股快照計算基金目前獲利。可另外輸入個人持倉成本試算。"
 }
