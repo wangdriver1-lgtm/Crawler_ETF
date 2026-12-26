@@ -1,7 +1,7 @@
 {
   "code": "00401A",
   "name": "主動摩根台灣鑫收",
-  "asof": "20261226",
+  "asof": "20261227",
   "data_status": "fresh",
   "source_kind": "official",
   "source_name": "投信官方持股頁",
@@ -9,6 +9,13 @@
   "date_basis": "crawl_date",
   "unchanged": true,
   "history": [
+    {
+      "date": "20261227",
+      "previous_date": "20261226",
+      "status": "unchanged",
+      "comparable": false,
+      "changes": []
+    },
     {
       "date": "20261226",
       "previous_date": "20261225",
@@ -292,65 +299,9 @@
           "delta_lots": 2.0
         }
       ]
-    },
-    {
-      "date": "20261217",
-      "previous_date": "20261216",
-      "status": "changed",
-      "comparable": true,
-      "changes": [
-        {
-          "code": "3005",
-          "name": "神基",
-          "shares": 362000,
-          "weight": "0.9342%",
-          "lot_size": 1000,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 0,
-          "delta_shares": 362000,
-          "delta_lots": 362.0
-        },
-        {
-          "code": "2455",
-          "name": "全新光電科技",
-          "shares": 43000,
-          "weight": "0.3031%",
-          "lot_size": 1000,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 108000,
-          "delta_shares": -65000,
-          "delta_lots": -65.0
-        },
-        {
-          "code": "6187",
-          "name": "萬潤科技",
-          "shares": 12000,
-          "weight": "0.201%",
-          "lot_size": 1000,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 39000,
-          "delta_shares": -27000,
-          "delta_lots": -27.0
-        },
-        {
-          "code": "7769",
-          "name": "鴻勁",
-          "shares": 0,
-          "weight": "0.1497%",
-          "lot_size": 1000,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 2300,
-          "delta_shares": -2300,
-          "delta_lots": -2.3
-        }
-      ]
     }
   ],
-  "previous_date": "20261225",
+  "previous_date": "20261226",
   "official_url": "https://am.jpmorgan.com/tw/zh/asset-management/twetf/products/jpmorgan-taiwan-taiwan-equity-high-income-active-etf-tw00000401a1#/portfolio",
   "holdings": [
     {

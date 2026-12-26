@@ -1,7 +1,7 @@
 {
   "code": "00991A",
   "name": "主動復華未來50",
-  "asof": "20261226",
+  "asof": "20261227",
   "data_status": "fresh",
   "source_kind": "official",
   "source_name": "投信官方持股頁",
@@ -9,6 +9,13 @@
   "date_basis": "crawl_date",
   "unchanged": true,
   "history": [
+    {
+      "date": "20261227",
+      "previous_date": "20261226",
+      "status": "unchanged",
+      "comparable": false,
+      "changes": []
+    },
     {
       "date": "20261226",
       "previous_date": "20261225",
@@ -281,113 +288,9 @@
           "delta_lots": 1.0
         }
       ]
-    },
-    {
-      "date": "20261217",
-      "previous_date": "20261216",
-      "status": "changed",
-      "comparable": true,
-      "changes": [
-        {
-          "code": "2345",
-          "name": "智邦科技",
-          "shares": 1400000,
-          "weight": "4.650%",
-          "lot_size": 1000,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 1300000,
-          "delta_shares": 100000,
-          "delta_lots": 100.0
-        },
-        {
-          "code": "6223",
-          "name": "旺矽科技",
-          "shares": 500000,
-          "weight": "3.722%",
-          "lot_size": 1000,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 460000,
-          "delta_shares": 40000,
-          "delta_lots": 40.0
-        },
-        {
-          "code": "3653",
-          "name": "健策精密",
-          "shares": 480000,
-          "weight": "4.694%",
-          "lot_size": 1000,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 470000,
-          "delta_shares": 10000,
-          "delta_lots": 10.0
-        },
-        {
-          "code": "2883",
-          "name": "凱基金融",
-          "shares": 0,
-          "weight": "0.000%",
-          "lot_size": 1000,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 8000,
-          "delta_shares": -8000,
-          "delta_lots": -8.0
-        },
-        {
-          "code": "5274",
-          "name": "信驊科技",
-          "shares": 175500,
-          "weight": "3.998%",
-          "lot_size": 1000,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 170500,
-          "delta_shares": 5000,
-          "delta_lots": 5.0
-        },
-        {
-          "code": "2474",
-          "name": "可成科技",
-          "shares": 1000,
-          "weight": "0.000%",
-          "lot_size": 1000,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 0,
-          "delta_shares": 1000,
-          "delta_lots": 1.0
-        },
-        {
-          "code": "2542",
-          "name": "興富發建",
-          "shares": 1000,
-          "weight": "0.000%",
-          "lot_size": 1000,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 0,
-          "delta_shares": 1000,
-          "delta_lots": 1.0
-        },
-        {
-          "code": "8299",
-          "name": "群聯電子",
-          "shares": 0,
-          "weight": "0.003%",
-          "lot_size": 1000,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 1000,
-          "delta_shares": -1000,
-          "delta_lots": -1.0
-        }
-      ]
     }
   ],
-  "previous_date": "20261225",
+  "previous_date": "20261226",
   "official_url": "https://www.fhtrust.com.tw/ETF/etf_detail/ETF23#stockhold",
   "holdings": [
     {
