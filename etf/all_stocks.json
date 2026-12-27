@@ -16,6 +16,7 @@
         "00412A",
         "00413A",
         "00415A",
+        "00416A",
         "00418A",
         "00419A",
         "00420A",
@@ -31,6 +32,7 @@
         "00984A",
         "00984D",
         "00985A",
+        "00986A",
         "00988A",
         "00989A",
         "00990A",
@@ -43,8 +45,11 @@
         "00997A",
         "00999A"
     ],
-    "successful_etfs": 42,
+    "successful_etfs": 43,
     "updated_etfs": [
+        "00987A"
+    ],
+    "reused_etfs": [
         "00400A",
         "00401A",
         "00402A",
@@ -88,9 +93,7 @@
         "00997A",
         "00999A"
     ],
-    "reused_etfs": [],
     "failed_etfs": [
-        "00987A",
         "00422A"
     ],
     "backup_etfs": [
@@ -124,7 +127,7 @@
         "00983D",
         "00984D"
     ],
-    "updated_at": "2026-12-28T02:23:01.901849+08:00",
+    "updated_at": "2026-12-28T02:55:01.429513+08:00",
     "etfs": {
         "00980A": {
             "name": "主動野村臺灣優選",
@@ -3114,7 +3117,7 @@
                     "_date_basis": "crawl_date"
                 }
             ],
-            "unchanged": false,
+            "unchanged": true,
             "company": "台新證券投資信託股份有限公司"
         },
         "00991A": {
@@ -3630,6 +3633,182 @@
             ],
             "unchanged": true,
             "company": "復華證券投資信託股份有限公司"
+        },
+        "00987A": {
+            "name": "主動台新優勢成長",
+            "date": "20261228",
+            "status": "fresh",
+            "source_kind": "official",
+            "source_name": "投信官方持股頁",
+            "source_url": "https://www.tsit.com.tw/ETF/Home/ETFSeriesDetail/00987A",
+            "upstream_source": null,
+            "date_basis": "crawl_date",
+            "stocks": [
+                {
+                    "股票代號": "2383 TT",
+                    "股票名稱": "台光電",
+                    "ETF股票代號": "00987A",
+                    "股數": "38,000",
+                    "持股比例": "7.8718%",
+                    "_source_kind": "official",
+                    "_date_basis": "crawl_date"
+                },
+                {
+                    "股票代號": "3017 TT",
+                    "股票名稱": "奇鋐",
+                    "ETF股票代號": "00987A",
+                    "股數": "52,000",
+                    "持股比例": "7.7060%",
+                    "_source_kind": "official",
+                    "_date_basis": "crawl_date"
+                },
+                {
+                    "股票代號": "2330 TT",
+                    "股票名稱": "台積電",
+                    "ETF股票代號": "00987A",
+                    "股數": "54,000",
+                    "持股比例": "7.2968%",
+                    "_source_kind": "official",
+                    "_date_basis": "crawl_date"
+                },
+                {
+                    "股票代號": "3443 TT",
+                    "股票名稱": "創意",
+                    "ETF股票代號": "00987A",
+                    "股數": "17,000",
+                    "持股比例": "6.9836%",
+                    "_source_kind": "official",
+                    "_date_basis": "crawl_date"
+                },
+                {
+                    "股票代號": "2454 TT",
+                    "股票名稱": "聯發科",
+                    "ETF股票代號": "00987A",
+                    "股數": "27,000",
+                    "持股比例": "6.0491%",
+                    "_source_kind": "official",
+                    "_date_basis": "crawl_date"
+                },
+                {
+                    "股票代號": "3653 TT",
+                    "股票名稱": "健策",
+                    "ETF股票代號": "00987A",
+                    "股數": "18,000",
+                    "持股比例": "5.6505%",
+                    "_source_kind": "official",
+                    "_date_basis": "crawl_date"
+                },
+                {
+                    "股票代號": "9933 TT",
+                    "股票名稱": "中鼎",
+                    "ETF股票代號": "00987A",
+                    "股數": "1,488,000",
+                    "持股比例": "5.5389%",
+                    "_source_kind": "official",
+                    "_date_basis": "crawl_date"
+                },
+                {
+                    "股票代號": "3491 TT",
+                    "股票名稱": "昇達科",
+                    "ETF股票代號": "00987A",
+                    "股數": "52,000",
+                    "持股比例": "5.1374%",
+                    "_source_kind": "official",
+                    "_date_basis": "crawl_date"
+                },
+                {
+                    "股票代號": "3264 TT",
+                    "股票名稱": "欣銓",
+                    "ETF股票代號": "00987A",
+                    "股數": "530,000",
+                    "持股比例": "4.8983%",
+                    "_source_kind": "official",
+                    "_date_basis": "crawl_date"
+                },
+                {
+                    "股票代號": "3037 TT",
+                    "股票名稱": "欣興",
+                    "ETF股票代號": "00987A",
+                    "股數": "116,000",
+                    "持股比例": "4.1479%",
+                    "_source_kind": "official",
+                    "_date_basis": "crawl_date"
+                },
+                {
+                    "股票代號": "6223 TT",
+                    "股票名稱": "旺矽",
+                    "ETF股票代號": "00987A",
+                    "股數": "21,000",
+                    "持股比例": "3.9553%",
+                    "_source_kind": "official",
+                    "_date_basis": "crawl_date"
+                },
+                {
+                    "股票代號": "1303 TT",
+                    "股票名稱": "南亞",
+                    "ETF股票代號": "00987A",
+                    "股數": "317,000",
+                    "持股比例": "3.7077%",
+                    "_source_kind": "official",
+                    "_date_basis": "crawl_date"
+                },
+                {
+                    "股票代號": "2395 TT",
+                    "股票名稱": "研華",
+                    "ETF股票代號": "00987A",
+                    "股數": "67,000",
+                    "持股比例": "3.4463%",
+                    "_source_kind": "official",
+                    "_date_basis": "crawl_date"
+                },
+                {
+                    "股票代號": "8996 TT",
+                    "股票名稱": "高力",
+                    "ETF股票代號": "00987A",
+                    "股數": "43,000",
+                    "持股比例": "3.3300%",
+                    "_source_kind": "official",
+                    "_date_basis": "crawl_date"
+                },
+                {
+                    "股票代號": "8358 TT",
+                    "股票名稱": "金居",
+                    "ETF股票代號": "00987A",
+                    "股數": "200,000",
+                    "持股比例": "2.8683%",
+                    "_source_kind": "official",
+                    "_date_basis": "crawl_date"
+                },
+                {
+                    "股票代號": "3081 TT",
+                    "股票名稱": "聯亞",
+                    "ETF股票代號": "00987A",
+                    "股數": "29,800",
+                    "持股比例": "2.4408%",
+                    "_source_kind": "official",
+                    "_date_basis": "crawl_date"
+                },
+                {
+                    "股票代號": "3105 TT",
+                    "股票名稱": "穩懋",
+                    "ETF股票代號": "00987A",
+                    "股數": "60,000",
+                    "持股比例": "2.0537%",
+                    "_source_kind": "official",
+                    "_date_basis": "crawl_date"
+                },
+                {
+                    "股票代號": "2455 TT",
+                    "股票名稱": "全新",
+                    "ETF股票代號": "00987A",
+                    "股數": "115,000",
+                    "持股比例": "1.9608%",
+                    "_source_kind": "official",
+                    "_date_basis": "crawl_date"
+                }
+            ],
+            "unchanged": false,
+            "company": "台新證券投資信託股份有限公司"
         },
         "00992A": {
             "name": "主動群益科技創新",
@@ -21675,7 +21854,7 @@
                     "_date_basis": "crawl_date"
                 }
             ],
-            "unchanged": false,
+            "unchanged": true,
             "company": "台新證券投資信託股份有限公司"
         },
         "00413A": {
@@ -27085,181 +27264,6 @@
             ],
             "unchanged": true,
             "company": "聯博證券投資信託股份有限公司"
-        },
-        "00987A": {
-            "source_kind": "official",
-            "source_name": "投信官方持股頁",
-            "source_url": "https://www.tsit.com.tw/ETF/Home/ETFSeriesDetail/00987A",
-            "upstream_source": null,
-            "date_basis": "crawl_date",
-            "name": "主動台新優勢成長",
-            "stocks": [
-                {
-                    "股票代號": "2383 TT",
-                    "股票名稱": "台光電",
-                    "ETF股票代號": "00987A",
-                    "股數": "38,000",
-                    "持股比例": "7.7026%",
-                    "_source_kind": "official",
-                    "_date_basis": "crawl_date"
-                },
-                {
-                    "股票代號": "2330 TT",
-                    "股票名稱": "台積電",
-                    "ETF股票代號": "00987A",
-                    "股數": "54,000",
-                    "持股比例": "7.3149%",
-                    "_source_kind": "official",
-                    "_date_basis": "crawl_date"
-                },
-                {
-                    "股票代號": "3017 TT",
-                    "股票名稱": "奇鋐",
-                    "ETF股票代號": "00987A",
-                    "股數": "52,000",
-                    "持股比例": "7.2145%",
-                    "_source_kind": "official",
-                    "_date_basis": "crawl_date"
-                },
-                {
-                    "股票代號": "3443 TT",
-                    "股票名稱": "創意",
-                    "ETF股票代號": "00987A",
-                    "股數": "17,000",
-                    "持股比例": "6.7245%",
-                    "_source_kind": "official",
-                    "_date_basis": "crawl_date"
-                },
-                {
-                    "股票代號": "2454 TT",
-                    "股票名稱": "聯發科",
-                    "ETF股票代號": "00987A",
-                    "股數": "27,000",
-                    "持股比例": "6.2168%",
-                    "_source_kind": "official",
-                    "_date_basis": "crawl_date"
-                },
-                {
-                    "股票代號": "9933 TT",
-                    "股票名稱": "中鼎",
-                    "ETF股票代號": "00987A",
-                    "股數": "1,488,000",
-                    "持股比例": "5.7590%",
-                    "_source_kind": "official",
-                    "_date_basis": "crawl_date"
-                },
-                {
-                    "股票代號": "3653 TT",
-                    "股票名稱": "健策",
-                    "ETF股票代號": "00987A",
-                    "股數": "18,000",
-                    "持股比例": "5.2899%",
-                    "_source_kind": "official",
-                    "_date_basis": "crawl_date"
-                },
-                {
-                    "股票代號": "3491 TT",
-                    "股票名稱": "昇達科",
-                    "ETF股票代號": "00987A",
-                    "股數": "52,000",
-                    "持股比例": "5.2020%",
-                    "_source_kind": "official",
-                    "_date_basis": "crawl_date"
-                },
-                {
-                    "股票代號": "3264 TT",
-                    "股票名稱": "欣銓",
-                    "ETF股票代號": "00987A",
-                    "股數": "530,000",
-                    "持股比例": "4.8674%",
-                    "_source_kind": "official",
-                    "_date_basis": "crawl_date"
-                },
-                {
-                    "股票代號": "6223 TT",
-                    "股票名稱": "旺矽",
-                    "ETF股票代號": "00987A",
-                    "股數": "21,000",
-                    "持股比例": "4.0914%",
-                    "_source_kind": "official",
-                    "_date_basis": "crawl_date"
-                },
-                {
-                    "股票代號": "3037 TT",
-                    "股票名稱": "欣興",
-                    "ETF股票代號": "00987A",
-                    "股數": "116,000",
-                    "持股比例": "4.0482%",
-                    "_source_kind": "official",
-                    "_date_basis": "crawl_date"
-                },
-                {
-                    "股票代號": "1303 TT",
-                    "股票名稱": "南亞",
-                    "ETF股票代號": "00987A",
-                    "股數": "317,000",
-                    "持股比例": "3.8158%",
-                    "_source_kind": "official",
-                    "_date_basis": "crawl_date"
-                },
-                {
-                    "股票代號": "1815 TT",
-                    "股票名稱": "富喬",
-                    "ETF股票代號": "00987A",
-                    "股數": "580,000",
-                    "持股比例": "3.3710%",
-                    "_source_kind": "official",
-                    "_date_basis": "crawl_date"
-                },
-                {
-                    "股票代號": "8996 TT",
-                    "股票名稱": "高力",
-                    "ETF股票代號": "00987A",
-                    "股數": "43,000",
-                    "持股比例": "3.2015%",
-                    "_source_kind": "official",
-                    "_date_basis": "crawl_date"
-                },
-                {
-                    "股票代號": "8358 TT",
-                    "股票名稱": "金居",
-                    "ETF股票代號": "00987A",
-                    "股數": "200,000",
-                    "持股比例": "2.8667%",
-                    "_source_kind": "official",
-                    "_date_basis": "crawl_date"
-                },
-                {
-                    "股票代號": "3081 TT",
-                    "股票名稱": "聯亞",
-                    "ETF股票代號": "00987A",
-                    "股數": "29,800",
-                    "持股比例": "2.6293%",
-                    "_source_kind": "official",
-                    "_date_basis": "crawl_date"
-                },
-                {
-                    "股票代號": "3105 TT",
-                    "股票名稱": "穩懋",
-                    "ETF股票代號": "00987A",
-                    "股數": "60,000",
-                    "持股比例": "2.0388%",
-                    "_source_kind": "official",
-                    "_date_basis": "crawl_date"
-                },
-                {
-                    "股票代號": "2455 TT",
-                    "股票名稱": "全新",
-                    "ETF股票代號": "00987A",
-                    "股數": "115,000",
-                    "持股比例": "2.0104%",
-                    "_source_kind": "official",
-                    "_date_basis": "crawl_date"
-                }
-            ],
-            "date": "20261227",
-            "status": "stale",
-            "company": "台新證券投資信託股份有限公司"
         },
         "00422A": {
             "source_kind": null,
