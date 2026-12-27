@@ -1,7 +1,7 @@
 {
   "code": "00985A",
   "name": "主動野村台灣50",
-  "asof": "20261227",
+  "asof": "20261228",
   "data_status": "fresh",
   "source_kind": "official",
   "source_name": "投信官方持股頁",
@@ -9,6 +9,13 @@
   "date_basis": "crawl_date",
   "unchanged": true,
   "history": [
+    {
+      "date": "20261228",
+      "previous_date": "20261227",
+      "status": "unchanged",
+      "comparable": false,
+      "changes": []
+    },
     {
       "date": "20261227",
       "previous_date": "20261226",
@@ -362,29 +369,9 @@
           "delta_lots": -79.0
         }
       ]
-    },
-    {
-      "date": "20261218",
-      "previous_date": "20261217",
-      "status": "changed",
-      "comparable": true,
-      "changes": [
-        {
-          "code": "TX",
-          "name": "台灣證交所加權股價指數",
-          "shares": 0,
-          "weight": "",
-          "lot_size": null,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 105,
-          "delta_shares": -105,
-          "delta_lots": null
-        }
-      ]
     }
   ],
-  "previous_date": "20261226",
+  "previous_date": "20261227",
   "official_url": "https://www.nomurafunds.com.tw/ETFWEB/product-description?fundNo=00985A&tab=Shareholding",
   "holdings": [
     {
