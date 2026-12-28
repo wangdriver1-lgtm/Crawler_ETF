@@ -9,16 +9,9 @@
     "source": "https://openapi.twse.com.tw/v1/exchangeReport/STOCK_DAY_ALL"
   },
   "quote_status": "ok",
-  "dividends": [
-    {
-      "ex_date": "115年07月06日",
-      "record_date": "115年07月12日",
-      "pay_date": "115年07月30日",
-      "cash_per_unit": 0.37
-    }
-  ],
-  "dividend_status": "ok",
+  "dividends": [],
+  "dividend_status": "unavailable",
   "dividend_source": "https://www.twse.com.tw/zh/products/securities/etf/products/div.html",
   "dividend_period": "2025/01/01–2026/12/31",
-  "retrieved_at": "2026-12-29T07:11:03.485410+08:00"
+  "retrieved_at": "2026-12-29T07:49:09.845981+08:00"
 }
