@@ -1,54 +1,17 @@
 {
   "code": "00406A",
   "quote": {
-    "date": "20261224",
-    "close": 6.02,
-    "change": 0.16,
-    "volume": 570616425,
+    "date": "20261228",
+    "close": 5.99,
+    "change": -0.03,
+    "volume": 686259239,
     "currency": "TWD",
     "source": "https://openapi.twse.com.tw/v1/exchangeReport/STOCK_DAY_ALL"
   },
   "quote_status": "ok",
-  "dividends": [
-    {
-      "ex_date": "116年01月04日",
-      "record_date": "116年01月10日",
-      "pay_date": "116年01月28日",
-      "cash_per_unit": null
-    },
-    {
-      "ex_date": "115年12月02日",
-      "record_date": "115年12月08日",
-      "pay_date": "115年12月29日",
-      "cash_per_unit": 0.138
-    },
-    {
-      "ex_date": "115年11月03日",
-      "record_date": "115年11月09日",
-      "pay_date": "115年11月27日",
-      "cash_per_unit": 0.138
-    },
-    {
-      "ex_date": "115年10月05日",
-      "record_date": "115年10月11日",
-      "pay_date": "115年11月02日",
-      "cash_per_unit": 0.138
-    },
-    {
-      "ex_date": "115年09月02日",
-      "record_date": "115年09月08日",
-      "pay_date": "115年09月30日",
-      "cash_per_unit": 0.138
-    },
-    {
-      "ex_date": "115年07月31日",
-      "record_date": "115年08月08日",
-      "pay_date": "115年08月26日",
-      "cash_per_unit": 0.128
-    }
-  ],
-  "dividend_status": "ok",
+  "dividends": [],
+  "dividend_status": "unavailable",
   "dividend_source": "https://www.twse.com.tw/zh/products/securities/etf/products/div.html",
   "dividend_period": "2025/01/01–2026/12/31",
-  "retrieved_at": "2026-12-28T02:56:49.110957+08:00"
+  "retrieved_at": "2026-12-29T07:11:40.508004+08:00"
 }

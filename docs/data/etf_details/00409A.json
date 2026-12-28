@@ -1,7 +1,7 @@
 {
   "code": "00409A",
   "name": "主動復華全球50",
-  "asof": "20261223",
+  "asof": "20261224",
   "data_status": "fresh",
   "source_kind": "backup",
   "source_name": "ETF資訊網（公開持股備援）",
@@ -9,6 +9,86 @@
   "date_basis": "issuer",
   "unchanged": false,
   "history": [
+    {
+      "date": "20261224",
+      "previous_date": "20261223",
+      "status": "changed",
+      "comparable": true,
+      "changes": [
+        {
+          "code": "3661",
+          "name": "世芯-KY",
+          "shares": 0,
+          "weight": "0.761%",
+          "lot_size": 1000,
+          "reported_quantity": 19000.0,
+          "quantity_unit": "股",
+          "previous_shares": 19000,
+          "delta_shares": -19000,
+          "delta_lots": -19.0
+        },
+        {
+          "code": "ANT US",
+          "name": "Anthropic公司",
+          "shares": 150000,
+          "weight": "7.375%",
+          "lot_size": null,
+          "reported_quantity": 150000.0,
+          "quantity_unit": "股",
+          "previous_shares": 139000,
+          "delta_shares": 11000,
+          "delta_lots": null
+        },
+        {
+          "code": "BE US",
+          "name": "布魯姆能源公司",
+          "shares": 44300,
+          "weight": "2.946%",
+          "lot_size": null,
+          "reported_quantity": 44300.0,
+          "quantity_unit": "股",
+          "previous_shares": 38000,
+          "delta_shares": 6300,
+          "delta_lots": null
+        },
+        {
+          "code": "ANET US",
+          "name": "Arista網路公司",
+          "shares": 53880,
+          "weight": "3.956%",
+          "lot_size": null,
+          "reported_quantity": 53880.0,
+          "quantity_unit": "股",
+          "previous_shares": 48000,
+          "delta_shares": 5880,
+          "delta_lots": null
+        },
+        {
+          "code": "FTNT US",
+          "name": "防特網公司",
+          "shares": 33500,
+          "weight": "2.12%",
+          "lot_size": null,
+          "reported_quantity": 33500.0,
+          "quantity_unit": "股",
+          "previous_shares": 28000,
+          "delta_shares": 5500,
+          "delta_lots": null
+        },
+        {
+          "code": "P US",
+          "name": "愛惠浦公司",
+          "shares": 3000,
+          "weight": "0.132%",
+          "lot_size": null,
+          "reported_quantity": 3000.0,
+          "quantity_unit": "股",
+          "previous_shares": 0,
+          "delta_shares": 3000,
+          "delta_lots": null
+        }
+      ]
+    },
     {
       "date": "20261223",
       "previous_date": "20261222",
@@ -1243,144 +1323,16 @@
           "delta_lots": null
         }
       ]
-    },
-    {
-      "date": "20261209",
-      "previous_date": "20261208",
-      "status": "changed",
-      "comparable": true,
-      "changes": [
-        {
-          "code": "3711",
-          "name": "日月光投控",
-          "shares": 0,
-          "weight": "0.977%",
-          "lot_size": 1000,
-          "reported_quantity": 185000.0,
-          "quantity_unit": "股",
-          "previous_shares": 185000,
-          "delta_shares": -185000,
-          "delta_lots": -185.0
-        },
-        {
-          "code": "CSCO US",
-          "name": "思科",
-          "shares": 30000,
-          "weight": "1.193%",
-          "lot_size": null,
-          "reported_quantity": 30000.0,
-          "quantity_unit": "股",
-          "previous_shares": 0,
-          "delta_shares": 30000,
-          "delta_lots": null
-        },
-        {
-          "code": "RBRK US",
-          "name": "Rubrik公司",
-          "shares": 40000,
-          "weight": "1.445%",
-          "lot_size": null,
-          "reported_quantity": 40000.0,
-          "quantity_unit": "股",
-          "previous_shares": 27000,
-          "delta_shares": 13000,
-          "delta_lots": null
-        },
-        {
-          "code": "FTNT US",
-          "name": "防特網公司",
-          "shares": 22000,
-          "weight": "1.276%",
-          "lot_size": null,
-          "reported_quantity": 22000.0,
-          "quantity_unit": "股",
-          "previous_shares": 10000,
-          "delta_shares": 12000,
-          "delta_lots": null
-        },
-        {
-          "code": "TSM US",
-          "name": "台灣積體電路製造股份有限公司",
-          "shares": 7000,
-          "weight": "0.788%",
-          "lot_size": null,
-          "reported_quantity": 7000.0,
-          "quantity_unit": "股",
-          "previous_shares": 14000,
-          "delta_shares": -7000,
-          "delta_lots": null
-        },
-        {
-          "code": "WPM US",
-          "name": "惠頓貴金屬公司",
-          "shares": 6000,
-          "weight": "0.284%",
-          "lot_size": null,
-          "reported_quantity": 6000.0,
-          "quantity_unit": "股",
-          "previous_shares": 0,
-          "delta_shares": 6000,
-          "delta_lots": null
-        },
-        {
-          "code": "IBM US",
-          "name": "國際商業機器公司",
-          "shares": 5000,
-          "weight": "0.468%",
-          "lot_size": null,
-          "reported_quantity": 5000.0,
-          "quantity_unit": "股",
-          "previous_shares": 0,
-          "delta_shares": 5000,
-          "delta_lots": null
-        },
-        {
-          "code": "META US",
-          "name": "Meta平台公司",
-          "shares": 13500,
-          "weight": "2.899%",
-          "lot_size": null,
-          "reported_quantity": 13500.0,
-          "quantity_unit": "股",
-          "previous_shares": 9500,
-          "delta_shares": 4000,
-          "delta_lots": null
-        },
-        {
-          "code": "000660 KS",
-          "name": "愛思開海力士公司",
-          "shares": 0,
-          "weight": "0.933%",
-          "lot_size": null,
-          "reported_quantity": 3000.0,
-          "quantity_unit": "股",
-          "previous_shares": 3000,
-          "delta_shares": -3000,
-          "delta_lots": null
-        },
-        {
-          "code": "REGN US",
-          "name": "Regeneron Pharmaceuticals In",
-          "shares": 6200,
-          "weight": "2.151%",
-          "lot_size": null,
-          "reported_quantity": 6200.0,
-          "quantity_unit": "股",
-          "previous_shares": 4400,
-          "delta_shares": 1800,
-          "delta_lots": null
-        }
-      ]
     }
   ],
-  "previous_date": "20261222",
+  "previous_date": "20261223",
   "official_url": "https://www.twse.com.tw/zh/products/securities/etf/products/active-list.html",
   "holdings": [
     {
       "code": "SPCX US",
       "name": "太空探索科技公司",
       "shares": 191000,
-      "weight": "9.344%",
+      "weight": "9.277%",
       "lot_size": null,
       "reported_quantity": 191000.0,
       "quantity_unit": "股"
@@ -1389,7 +1341,7 @@
       "code": "PLTR US",
       "name": "帕蘭提爾科技公司",
       "shares": 131500,
-      "weight": "8.631%",
+      "weight": "8.569%",
       "lot_size": null,
       "reported_quantity": 131500.0,
       "quantity_unit": "股"
@@ -1397,17 +1349,17 @@
     {
       "code": "ANT US",
       "name": "Anthropic公司",
-      "shares": 139000,
-      "weight": "6.712%",
+      "shares": 150000,
+      "weight": "7.375%",
       "lot_size": null,
-      "reported_quantity": 139000.0,
+      "reported_quantity": 150000.0,
       "quantity_unit": "股"
     },
     {
       "code": "NET US",
       "name": "Cloudflare公司",
       "shares": 44592,
-      "weight": "5.568%",
+      "weight": "5.541%",
       "lot_size": null,
       "reported_quantity": 44592.0,
       "quantity_unit": "股"
@@ -1416,7 +1368,7 @@
       "code": "PANW US",
       "name": "Palo Alto Networks Inc",
       "shares": 33600,
-      "weight": "5.27%",
+      "weight": "5.269%",
       "lot_size": null,
       "reported_quantity": 33600.0,
       "quantity_unit": "股"
@@ -1425,16 +1377,25 @@
       "code": "CRWD US",
       "name": "Crowdstrike控股公司",
       "shares": 55000,
-      "weight": "4.465%",
+      "weight": "4.47%",
       "lot_size": null,
       "reported_quantity": 55000.0,
+      "quantity_unit": "股"
+    },
+    {
+      "code": "ANET US",
+      "name": "Arista網路公司",
+      "shares": 53880,
+      "weight": "3.956%",
+      "lot_size": null,
+      "reported_quantity": 53880.0,
       "quantity_unit": "股"
     },
     {
       "code": "NTSK US",
       "name": "Netskope Inc",
       "shares": 307283,
-      "weight": "3.787%",
+      "weight": "3.849%",
       "lot_size": null,
       "reported_quantity": 307283.0,
       "quantity_unit": "股"
@@ -1443,43 +1404,34 @@
       "code": "META US",
       "name": "Meta平台公司",
       "shares": 15300,
-      "weight": "3.528%",
+      "weight": "3.529%",
       "lot_size": null,
       "reported_quantity": 15300.0,
       "quantity_unit": "股"
     },
     {
-      "code": "ANET US",
-      "name": "Arista網路公司",
-      "shares": 48000,
-      "weight": "3.514%",
+      "code": "BE US",
+      "name": "布魯姆能源公司",
+      "shares": 44300,
+      "weight": "2.946%",
       "lot_size": null,
-      "reported_quantity": 48000.0,
+      "reported_quantity": 44300.0,
       "quantity_unit": "股"
     },
     {
       "code": "AMZN US",
       "name": "亞馬遜公司",
       "shares": 30500,
-      "weight": "2.632%",
+      "weight": "2.618%",
       "lot_size": null,
       "reported_quantity": 30500.0,
-      "quantity_unit": "股"
-    },
-    {
-      "code": "BE US",
-      "name": "布魯姆能源公司",
-      "shares": 38000,
-      "weight": "2.61%",
-      "lot_size": null,
-      "reported_quantity": 38000.0,
       "quantity_unit": "股"
     },
     {
       "code": "FROG US",
       "name": "JFrog有限公司",
       "shares": 68500,
-      "weight": "2.541%",
+      "weight": "2.519%",
       "lot_size": null,
       "reported_quantity": 68500.0,
       "quantity_unit": "股"
@@ -1488,7 +1440,7 @@
       "code": "LSCC US",
       "name": "萊迪斯半導體公司",
       "shares": 42000,
-      "weight": "2.439%",
+      "weight": "2.438%",
       "lot_size": null,
       "reported_quantity": 42000.0,
       "quantity_unit": "股"
@@ -1497,7 +1449,7 @@
       "code": "SHOP US",
       "name": "Shopify公司",
       "shares": 42000,
-      "weight": "2.367%",
+      "weight": "2.366%",
       "lot_size": null,
       "reported_quantity": 42000.0,
       "quantity_unit": "股"
@@ -1506,7 +1458,7 @@
       "code": "CSCO US",
       "name": "思科",
       "shares": 56000,
-      "weight": "2.318%",
+      "weight": "2.336%",
       "lot_size": null,
       "reported_quantity": 56000.0,
       "quantity_unit": "股"
@@ -1515,16 +1467,25 @@
       "code": "MRNA US",
       "name": "莫德納公司",
       "shares": 27000,
-      "weight": "2.15%",
+      "weight": "2.12%",
       "lot_size": null,
       "reported_quantity": 27000.0,
+      "quantity_unit": "股"
+    },
+    {
+      "code": "FTNT US",
+      "name": "防特網公司",
+      "shares": 33500,
+      "weight": "2.12%",
+      "lot_size": null,
+      "reported_quantity": 33500.0,
       "quantity_unit": "股"
     },
     {
       "code": "RBRK US",
       "name": "Rubrik公司",
       "shares": 46000,
-      "weight": "2.052%",
+      "weight": "2.057%",
       "lot_size": null,
       "reported_quantity": 46000.0,
       "quantity_unit": "股"
@@ -1533,7 +1494,7 @@
       "code": "REGN US",
       "name": "Regeneron Pharmaceuticals In",
       "shares": 6200,
-      "weight": "2.043%",
+      "weight": "2.037%",
       "lot_size": null,
       "reported_quantity": 6200.0,
       "quantity_unit": "股"
@@ -1542,7 +1503,7 @@
       "code": "AVGO US",
       "name": "博通公司",
       "shares": 16000,
-      "weight": "2.019%",
+      "weight": "1.995%",
       "lot_size": null,
       "reported_quantity": 16000.0,
       "quantity_unit": "股"
@@ -1551,7 +1512,7 @@
       "code": "GOOGL US",
       "name": "Alphabet公司",
       "shares": 20000,
-      "weight": "1.828%",
+      "weight": "1.834%",
       "lot_size": null,
       "reported_quantity": 20000.0,
       "quantity_unit": "股"
@@ -1560,25 +1521,16 @@
       "code": "LYC AU",
       "name": "萊納斯稀土有限公司",
       "shares": 530000,
-      "weight": "1.773%",
+      "weight": "1.742%",
       "lot_size": null,
       "reported_quantity": 530000.0,
-      "quantity_unit": "股"
-    },
-    {
-      "code": "FTNT US",
-      "name": "防特網公司",
-      "shares": 28000,
-      "weight": "1.763%",
-      "lot_size": null,
-      "reported_quantity": 28000.0,
       "quantity_unit": "股"
     },
     {
       "code": "AMD US",
       "name": "超微半導體公司",
       "shares": 9500,
-      "weight": "1.463%",
+      "weight": "1.431%",
       "lot_size": null,
       "reported_quantity": 9500.0,
       "quantity_unit": "股"
@@ -1587,7 +1539,7 @@
       "code": "COHR US",
       "name": "高意公司",
       "shares": 17200,
-      "weight": "1.422%",
+      "weight": "1.386%",
       "lot_size": null,
       "reported_quantity": 17200.0,
       "quantity_unit": "股"
@@ -1596,7 +1548,7 @@
       "code": "ZS US",
       "name": "Zscaler公司",
       "shares": 15000,
-      "weight": "1.361%",
+      "weight": "1.359%",
       "lot_size": null,
       "reported_quantity": 15000.0,
       "quantity_unit": "股"
@@ -1605,7 +1557,7 @@
       "code": "OKTA US",
       "name": "Okta公司",
       "shares": 18000,
-      "weight": "1.314%",
+      "weight": "1.299%",
       "lot_size": null,
       "reported_quantity": 18000.0,
       "quantity_unit": "股"
@@ -1614,7 +1566,7 @@
       "code": "2383",
       "name": "台光電",
       "shares": 40000,
-      "weight": "1.179%",
+      "weight": "1.231%",
       "lot_size": 1000,
       "reported_quantity": 40000.0,
       "quantity_unit": "股"
@@ -1623,7 +1575,7 @@
       "code": "3017",
       "name": "奇鋐",
       "shares": 54000,
-      "weight": "1.089%",
+      "weight": "1.189%",
       "lot_size": 1000,
       "reported_quantity": 54000.0,
       "quantity_unit": "股"
@@ -1632,7 +1584,7 @@
       "code": "CBRS US",
       "name": "Cerebras系統公司",
       "shares": 26000,
-      "weight": "1.07%",
+      "weight": "1.069%",
       "lot_size": null,
       "reported_quantity": 26000.0,
       "quantity_unit": "股"
@@ -1641,7 +1593,7 @@
       "code": "SEI US",
       "name": "索拉羅斯能源基礎設施公司",
       "shares": 47000,
-      "weight": "1.054%",
+      "weight": "1.045%",
       "lot_size": null,
       "reported_quantity": 47000.0,
       "quantity_unit": "股"
@@ -1650,7 +1602,7 @@
       "code": "APP US",
       "name": "AppLovin公司",
       "shares": 6000,
-      "weight": "0.941%",
+      "weight": "0.95%",
       "lot_size": null,
       "reported_quantity": 6000.0,
       "quantity_unit": "股"
@@ -1659,52 +1611,43 @@
       "code": "3653",
       "name": "健策",
       "shares": 20000,
-      "weight": "0.855%",
+      "weight": "0.933%",
       "lot_size": 1000,
       "reported_quantity": 20000.0,
-      "quantity_unit": "股"
-    },
-    {
-      "code": "ESLT US",
-      "name": "埃爾比系統公司",
-      "shares": 3000,
-      "weight": "0.8%",
-      "lot_size": null,
-      "reported_quantity": 3000.0,
-      "quantity_unit": "股"
-    },
-    {
-      "code": "NTRA US",
-      "name": "那提拉公司",
-      "shares": 8000,
-      "weight": "0.792%",
-      "lot_size": null,
-      "reported_quantity": 8000.0,
       "quantity_unit": "股"
     },
     {
       "code": "6324 JP",
       "name": "諧波驅動系統公司",
       "shares": 63000,
-      "weight": "0.783%",
+      "weight": "0.838%",
       "lot_size": null,
       "reported_quantity": 63000.0,
       "quantity_unit": "股"
     },
     {
-      "code": "3661",
-      "name": "世芯-KY",
-      "shares": 19000,
-      "weight": "0.761%",
-      "lot_size": 1000,
-      "reported_quantity": 19000.0,
+      "code": "NTRA US",
+      "name": "那提拉公司",
+      "shares": 8000,
+      "weight": "0.786%",
+      "lot_size": null,
+      "reported_quantity": 8000.0,
+      "quantity_unit": "股"
+    },
+    {
+      "code": "ESLT US",
+      "name": "埃爾比系統公司",
+      "shares": 3000,
+      "weight": "0.783%",
+      "lot_size": null,
+      "reported_quantity": 3000.0,
       "quantity_unit": "股"
     },
     {
       "code": "U US",
       "name": "Unity軟體公司",
       "shares": 30006,
-      "weight": "0.487%",
+      "weight": "0.502%",
       "lot_size": null,
       "reported_quantity": 30006.0,
       "quantity_unit": "股"
@@ -1713,7 +1656,7 @@
       "code": "SNOW US",
       "name": "Snowflake公司",
       "shares": 5000,
-      "weight": "0.463%",
+      "weight": "0.467%",
       "lot_size": null,
       "reported_quantity": 5000.0,
       "quantity_unit": "股"
@@ -1722,7 +1665,7 @@
       "code": "IBM US",
       "name": "國際商業機器公司",
       "shares": 5000,
-      "weight": "0.442%",
+      "weight": "0.445%",
       "lot_size": null,
       "reported_quantity": 5000.0,
       "quantity_unit": "股"
@@ -1731,7 +1674,7 @@
       "code": "SPOT US",
       "name": "聲破天科技有限責任公司",
       "shares": 1500,
-      "weight": "0.29%",
+      "weight": "0.292%",
       "lot_size": null,
       "reported_quantity": 1500.0,
       "quantity_unit": "股"
@@ -1749,7 +1692,7 @@
       "code": "NEE US",
       "name": "新紀元能源公司",
       "shares": 10000,
-      "weight": "0.264%",
+      "weight": "0.263%",
       "lot_size": null,
       "reported_quantity": 10000.0,
       "quantity_unit": "股"
@@ -1758,7 +1701,7 @@
       "code": "MANE US",
       "name": "VeraDermics公司",
       "shares": 5000,
-      "weight": "0.242%",
+      "weight": "0.237%",
       "lot_size": null,
       "reported_quantity": 5000.0,
       "quantity_unit": "股"
@@ -1767,7 +1710,7 @@
       "code": "TWST US",
       "name": "Twist Bioscience Corp",
       "shares": 6000,
-      "weight": "0.237%",
+      "weight": "0.229%",
       "lot_size": null,
       "reported_quantity": 6000.0,
       "quantity_unit": "股"
@@ -1776,7 +1719,7 @@
       "code": "TXN US",
       "name": "德州儀器公司",
       "shares": 2000,
-      "weight": "0.186%",
+      "weight": "0.184%",
       "lot_size": null,
       "reported_quantity": 2000.0,
       "quantity_unit": "股"
@@ -1785,16 +1728,25 @@
       "code": "MSFT US",
       "name": "微軟公司",
       "shares": 1000,
-      "weight": "0.145%",
+      "weight": "0.146%",
       "lot_size": null,
       "reported_quantity": 1000.0,
+      "quantity_unit": "股"
+    },
+    {
+      "code": "P US",
+      "name": "愛惠浦公司",
+      "shares": 3000,
+      "weight": "0.132%",
+      "lot_size": null,
+      "reported_quantity": 3000.0,
       "quantity_unit": "股"
     },
     {
       "code": "LLY US",
       "name": "禮來公司",
       "shares": 300,
-      "weight": "0.126%",
+      "weight": "0.127%",
       "lot_size": null,
       "reported_quantity": 300.0,
       "quantity_unit": "股"
@@ -1812,7 +1764,7 @@
       "code": "AVAV US",
       "name": "宇航環境公司",
       "shares": 1000,
-      "weight": "0.043%",
+      "weight": "0.042%",
       "lot_size": null,
       "reported_quantity": 1000.0,
       "quantity_unit": "股"
@@ -1829,177 +1781,81 @@
   ],
   "changes": [
     {
-      "code": "LYC AU",
-      "name": "萊納斯稀土有限公司",
-      "shares": 530000,
-      "weight": "1.773%",
-      "lot_size": null,
-      "reported_quantity": 530000.0,
-      "quantity_unit": "股",
-      "previous_shares": 200000,
-      "delta_shares": 330000,
-      "delta_lots": null
-    },
-    {
-      "code": "2345",
-      "name": "智邦",
+      "code": "3661",
+      "name": "世芯-KY",
       "shares": 0,
-      "weight": "2.11%",
+      "weight": "0.761%",
       "lot_size": 1000,
-      "reported_quantity": 132000.0,
+      "reported_quantity": 19000.0,
       "quantity_unit": "股",
-      "previous_shares": 132000,
-      "delta_shares": -132000,
-      "delta_lots": -132.0
+      "previous_shares": 19000,
+      "delta_shares": -19000,
+      "delta_lots": -19.0
     },
     {
-      "code": "3017",
-      "name": "奇鋐",
-      "shares": 54000,
-      "weight": "1.089%",
-      "lot_size": 1000,
-      "reported_quantity": 54000.0,
-      "quantity_unit": "股",
-      "previous_shares": 84000,
-      "delta_shares": -30000,
-      "delta_lots": -30.0
-    },
-    {
-      "code": "3653",
-      "name": "健策",
-      "shares": 20000,
-      "weight": "0.855%",
-      "lot_size": 1000,
-      "reported_quantity": 20000.0,
-      "quantity_unit": "股",
-      "previous_shares": 36000,
-      "delta_shares": -16000,
-      "delta_lots": -16.0
-    },
-    {
-      "code": "COHR US",
-      "name": "高意公司",
-      "shares": 17200,
-      "weight": "1.422%",
+      "code": "ANT US",
+      "name": "Anthropic公司",
+      "shares": 150000,
+      "weight": "7.375%",
       "lot_size": null,
-      "reported_quantity": 17200.0,
+      "reported_quantity": 150000.0,
       "quantity_unit": "股",
-      "previous_shares": 29200,
-      "delta_shares": -12000,
+      "previous_shares": 139000,
+      "delta_shares": 11000,
       "delta_lots": null
     },
     {
-      "code": "AMZN US",
-      "name": "亞馬遜公司",
-      "shares": 30500,
-      "weight": "2.632%",
+      "code": "BE US",
+      "name": "布魯姆能源公司",
+      "shares": 44300,
+      "weight": "2.946%",
       "lot_size": null,
-      "reported_quantity": 30500.0,
+      "reported_quantity": 44300.0,
       "quantity_unit": "股",
-      "previous_shares": 20500,
-      "delta_shares": 10000,
+      "previous_shares": 38000,
+      "delta_shares": 6300,
       "delta_lots": null
     },
     {
-      "code": "GOOGL US",
-      "name": "Alphabet公司",
-      "shares": 20000,
-      "weight": "1.828%",
+      "code": "ANET US",
+      "name": "Arista網路公司",
+      "shares": 53880,
+      "weight": "3.956%",
       "lot_size": null,
-      "reported_quantity": 20000.0,
+      "reported_quantity": 53880.0,
       "quantity_unit": "股",
-      "previous_shares": 10000,
-      "delta_shares": 10000,
+      "previous_shares": 48000,
+      "delta_shares": 5880,
       "delta_lots": null
     },
     {
-      "code": "SHOP US",
-      "name": "Shopify公司",
-      "shares": 42000,
-      "weight": "2.367%",
+      "code": "FTNT US",
+      "name": "防特網公司",
+      "shares": 33500,
+      "weight": "2.12%",
       "lot_size": null,
-      "reported_quantity": 42000.0,
+      "reported_quantity": 33500.0,
       "quantity_unit": "股",
-      "previous_shares": 34000,
-      "delta_shares": 8000,
+      "previous_shares": 28000,
+      "delta_shares": 5500,
       "delta_lots": null
     },
     {
-      "code": "CSCO US",
-      "name": "思科",
-      "shares": 56000,
-      "weight": "2.318%",
+      "code": "P US",
+      "name": "愛惠浦公司",
+      "shares": 3000,
+      "weight": "0.132%",
       "lot_size": null,
-      "reported_quantity": 56000.0,
-      "quantity_unit": "股",
-      "previous_shares": 49000,
-      "delta_shares": 7000,
-      "delta_lots": null
-    },
-    {
-      "code": "MRNA US",
-      "name": "莫德納公司",
-      "shares": 27000,
-      "weight": "2.15%",
-      "lot_size": null,
-      "reported_quantity": 27000.0,
-      "quantity_unit": "股",
-      "previous_shares": 20000,
-      "delta_shares": 7000,
-      "delta_lots": null
-    },
-    {
-      "code": "RBRK US",
-      "name": "Rubrik公司",
-      "shares": 46000,
-      "weight": "2.052%",
-      "lot_size": null,
-      "reported_quantity": 46000.0,
-      "quantity_unit": "股",
-      "previous_shares": 40000,
-      "delta_shares": 6000,
-      "delta_lots": null
-    },
-    {
-      "code": "MANE US",
-      "name": "VeraDermics公司",
-      "shares": 5000,
-      "weight": "0.242%",
-      "lot_size": null,
-      "reported_quantity": 5000.0,
+      "reported_quantity": 3000.0,
       "quantity_unit": "股",
       "previous_shares": 0,
-      "delta_shares": 5000,
-      "delta_lots": null
-    },
-    {
-      "code": "APP US",
-      "name": "AppLovin公司",
-      "shares": 6000,
-      "weight": "0.941%",
-      "lot_size": null,
-      "reported_quantity": 6000.0,
-      "quantity_unit": "股",
-      "previous_shares": 3000,
       "delta_shares": 3000,
-      "delta_lots": null
-    },
-    {
-      "code": "META US",
-      "name": "Meta平台公司",
-      "shares": 15300,
-      "weight": "3.528%",
-      "lot_size": null,
-      "reported_quantity": 15300.0,
-      "quantity_unit": "股",
-      "previous_shares": 13500,
-      "delta_shares": 1800,
       "delta_lots": null
     }
   ],
   "comparable": true,
-  "added_shares": 387800,
-  "reduced_shares": 190000,
+  "added_shares": 31680,
+  "reduced_shares": 19000,
   "comparison_note": "持股快照差異不是實際成交紀錄，可能包含申贖、分割或資料修正；海外持股不換算台股張數。",
   "profit_note": "基金及成分股實際買進成本未提供，無法由持股快照計算基金目前獲利。可另外輸入個人持倉成本試算。"
 }

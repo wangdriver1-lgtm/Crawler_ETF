@@ -1,14 +1,34 @@
 {
   "code": "00980A",
   "name": "主動野村臺灣優選",
-  "asof": "20261228",
+  "asof": "20261229",
   "data_status": "fresh",
   "source_kind": "official",
   "source_name": "投信官方持股頁",
   "source_url": "https://www.nomurafunds.com.tw/ETFWEB/product-description?fundNo=00980A&tab=Shareholding",
   "date_basis": "crawl_date",
-  "unchanged": true,
+  "unchanged": false,
   "history": [
+    {
+      "date": "20261229",
+      "previous_date": "20261228",
+      "status": "changed",
+      "comparable": true,
+      "changes": [
+        {
+          "code": "TX",
+          "name": "台灣證交所加權股價指數",
+          "shares": 52,
+          "weight": "",
+          "lot_size": null,
+          "reported_quantity": null,
+          "quantity_unit": null,
+          "previous_shares": 30,
+          "delta_shares": 22,
+          "delta_lots": null
+        }
+      ]
+    },
     {
       "date": "20261228",
       "previous_date": "20261227",
@@ -71,16 +91,9 @@
       "status": "unchanged",
       "comparable": false,
       "changes": []
-    },
-    {
-      "date": "20261219",
-      "previous_date": "20261218",
-      "status": "unchanged",
-      "comparable": false,
-      "changes": []
     }
   ],
-  "previous_date": "20261227",
+  "previous_date": "20261228",
   "official_url": "https://www.nomurafunds.com.tw/ETFWEB/product-description?fundNo=00980A&tab=Shareholding",
   "holdings": [
     {
@@ -120,9 +133,9 @@
       "quantity_unit": null
     },
     {
-      "code": "2317",
-      "name": "鴻海精密工業",
-      "shares": 2108000,
+      "code": "2059",
+      "name": "川湖科技",
+      "shares": 84000,
       "weight": "",
       "lot_size": 1000,
       "reported_quantity": null,
@@ -138,9 +151,9 @@
       "quantity_unit": null
     },
     {
-      "code": "2059",
-      "name": "川湖科技",
-      "shares": 84000,
+      "code": "2317",
+      "name": "鴻海精密工業",
+      "shares": 2108000,
       "weight": "",
       "lot_size": 1000,
       "reported_quantity": null,
@@ -183,9 +196,9 @@
       "quantity_unit": null
     },
     {
-      "code": "3443",
-      "name": "創意電子",
-      "shares": 59000,
+      "code": "3017",
+      "name": "奇鋐科技",
+      "shares": 157000,
       "weight": "",
       "lot_size": 1000,
       "reported_quantity": null,
@@ -201,18 +214,9 @@
       "quantity_unit": null
     },
     {
-      "code": "3017",
-      "name": "奇鋐科技",
-      "shares": 157000,
-      "weight": "",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null
-    },
-    {
-      "code": "2408",
-      "name": "南亞科技",
-      "shares": 1028000,
+      "code": "3443",
+      "name": "創意電子",
+      "shares": 59000,
       "weight": "",
       "lot_size": 1000,
       "reported_quantity": null,
@@ -222,6 +226,15 @@
       "code": "3008",
       "name": "大立光電",
       "shares": 69000,
+      "weight": "",
+      "lot_size": 1000,
+      "reported_quantity": null,
+      "quantity_unit": null
+    },
+    {
+      "code": "2408",
+      "name": "南亞科技",
+      "shares": 1028000,
       "weight": "",
       "lot_size": 1000,
       "reported_quantity": null,
@@ -246,18 +259,18 @@
       "quantity_unit": null
     },
     {
-      "code": "2891",
-      "name": "中國信託金融控股",
-      "shares": 4151000,
+      "code": "2382",
+      "name": "廣達電腦",
+      "shares": 791000,
       "weight": "",
       "lot_size": 1000,
       "reported_quantity": null,
       "quantity_unit": null
     },
     {
-      "code": "2382",
-      "name": "廣達電腦",
-      "shares": 791000,
+      "code": "2891",
+      "name": "中國信託金融控股",
+      "shares": 4151000,
       "weight": "",
       "lot_size": 1000,
       "reported_quantity": null,
@@ -282,15 +295,6 @@
       "quantity_unit": null
     },
     {
-      "code": "2344",
-      "name": "華邦電子",
-      "shares": 2057000,
-      "weight": "",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null
-    },
-    {
       "code": "3036",
       "name": "文曄科技",
       "shares": 906000,
@@ -300,9 +304,9 @@
       "quantity_unit": null
     },
     {
-      "code": "2884",
-      "name": "玉山金融控股",
-      "shares": 5156622,
+      "code": "2344",
+      "name": "華邦電子",
+      "shares": 2057000,
       "weight": "",
       "lot_size": 1000,
       "reported_quantity": null,
@@ -318,9 +322,9 @@
       "quantity_unit": null
     },
     {
-      "code": "7769",
-      "name": "鴻勁精密",
-      "shares": 75000,
+      "code": "2884",
+      "name": "玉山金融控股",
+      "shares": 5156622,
       "weight": "",
       "lot_size": 1000,
       "reported_quantity": null,
@@ -336,9 +340,9 @@
       "quantity_unit": null
     },
     {
-      "code": "6274",
-      "name": "台燿科技",
-      "shares": 314000,
+      "code": "7769",
+      "name": "鴻勁精密",
+      "shares": 75000,
       "weight": "",
       "lot_size": 1000,
       "reported_quantity": null,
@@ -348,6 +352,24 @@
       "code": "2345",
       "name": "智邦科技",
       "shares": 100000,
+      "weight": "",
+      "lot_size": 1000,
+      "reported_quantity": null,
+      "quantity_unit": null
+    },
+    {
+      "code": "6274",
+      "name": "台燿科技",
+      "shares": 314000,
+      "weight": "",
+      "lot_size": 1000,
+      "reported_quantity": null,
+      "quantity_unit": null
+    },
+    {
+      "code": "3529",
+      "name": "力旺電子",
+      "shares": 39000,
       "weight": "",
       "lot_size": 1000,
       "reported_quantity": null,
@@ -366,15 +388,6 @@
       "code": "6223",
       "name": "旺矽科技",
       "shares": 49000,
-      "weight": "",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null
-    },
-    {
-      "code": "3529",
-      "name": "力旺電子",
-      "shares": 39000,
       "weight": "",
       "lot_size": 1000,
       "reported_quantity": null,
@@ -509,17 +522,30 @@
     {
       "code": "TX",
       "name": "台灣證交所加權股價指數",
-      "shares": 30,
+      "shares": 52,
       "weight": "",
       "lot_size": null,
       "reported_quantity": null,
       "quantity_unit": null
     }
   ],
-  "changes": [],
-  "comparable": false,
-  "added_shares": null,
-  "reduced_shares": null,
+  "changes": [
+    {
+      "code": "TX",
+      "name": "台灣證交所加權股價指數",
+      "shares": 52,
+      "weight": "",
+      "lot_size": null,
+      "reported_quantity": null,
+      "quantity_unit": null,
+      "previous_shares": 30,
+      "delta_shares": 22,
+      "delta_lots": null
+    }
+  ],
+  "comparable": true,
+  "added_shares": 22,
+  "reduced_shares": 0,
   "comparison_note": "持股快照差異不是實際成交紀錄，可能包含申贖、分割或資料修正；海外持股不換算台股張數。",
   "profit_note": "基金及成分股實際買進成本未提供，無法由持股快照計算基金目前獲利。可另外輸入個人持倉成本試算。"
 }

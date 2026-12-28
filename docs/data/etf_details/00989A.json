@@ -1,7 +1,7 @@
 {
   "code": "00989A",
   "name": "主動摩根美國科技",
-  "asof": "20261223",
+  "asof": "20261224",
   "data_status": "fresh",
   "source_kind": "backup",
   "source_name": "ETF資訊網（公開持股備援）",
@@ -9,6 +9,13 @@
   "date_basis": "issuer",
   "unchanged": false,
   "history": [
+    {
+      "date": "20261224",
+      "previous_date": "20261223",
+      "status": "changed",
+      "comparable": true,
+      "changes": []
+    },
     {
       "date": "20261223",
       "previous_date": "20261222",
@@ -832,36 +839,16 @@
       "status": "changed",
       "comparable": true,
       "changes": []
-    },
-    {
-      "date": "20261209",
-      "previous_date": "20261208",
-      "status": "changed",
-      "comparable": true,
-      "changes": [
-        {
-          "code": "ALAB",
-          "name": "ASTERA LABS INC",
-          "shares": 0,
-          "weight": "0.269%",
-          "lot_size": null,
-          "reported_quantity": 406.0,
-          "quantity_unit": "股",
-          "previous_shares": 406,
-          "delta_shares": -406,
-          "delta_lots": null
-        }
-      ]
     }
   ],
-  "previous_date": "20261222",
+  "previous_date": "20261223",
   "official_url": "https://www.twse.com.tw/zh/products/securities/etf/products/active-list.html",
   "holdings": [
     {
       "code": "ANT",
       "name": "ANTHROPIC PBC-CL A",
       "shares": 9179,
-      "weight": "4.8771%",
+      "weight": "4.987%",
       "lot_size": null,
       "reported_quantity": 9179.0,
       "quantity_unit": "股"
@@ -870,7 +857,7 @@
       "code": "PANW",
       "name": "PALO ALTO NETWORKS INC",
       "shares": 2478,
-      "weight": "4.276%",
+      "weight": "4.2944%",
       "lot_size": null,
       "reported_quantity": 2478.0,
       "quantity_unit": "股"
@@ -879,7 +866,7 @@
       "code": "AVGO",
       "name": "BROADCOM INC",
       "shares": 2844,
-      "weight": "3.9495%",
+      "weight": "3.9195%",
       "lot_size": null,
       "reported_quantity": 2844.0,
       "quantity_unit": "股"
@@ -888,7 +875,7 @@
       "code": "META",
       "name": "META PLATFORMS INC-CLASS A",
       "shares": 1504,
-      "weight": "3.8162%",
+      "weight": "3.834%",
       "lot_size": null,
       "reported_quantity": 1504.0,
       "quantity_unit": "股"
@@ -897,7 +884,7 @@
       "code": "CRWD",
       "name": "CROWDSTRIKE HOLDINGS INC - A",
       "shares": 3776,
-      "weight": "3.373%",
+      "weight": "3.3916%",
       "lot_size": null,
       "reported_quantity": 3776.0,
       "quantity_unit": "股"
@@ -906,7 +893,7 @@
       "code": "TTWO",
       "name": "TAKE-TWO INTERACTIVE SOFTWRE",
       "shares": 4491,
-      "weight": "3.2974%",
+      "weight": "3.282%",
       "lot_size": null,
       "reported_quantity": 4491.0,
       "quantity_unit": "股"
@@ -915,7 +902,7 @@
       "code": "TSLA",
       "name": "TESLA INC",
       "shares": 2240,
-      "weight": "3.0669%",
+      "weight": "3.0494%",
       "lot_size": null,
       "reported_quantity": 2240.0,
       "quantity_unit": "股"
@@ -924,7 +911,7 @@
       "code": "NET",
       "name": "CLOUDFLARE INC - CLASS A",
       "shares": 2216,
-      "weight": "3.0444%",
+      "weight": "3.0428%",
       "lot_size": null,
       "reported_quantity": 2216.0,
       "quantity_unit": "股"
@@ -933,7 +920,7 @@
       "code": "SHOP",
       "name": "SHOPIFY INC - CLASS A",
       "shares": 4757,
-      "weight": "2.9502%",
+      "weight": "2.962%",
       "lot_size": null,
       "reported_quantity": 4757.0,
       "quantity_unit": "股"
@@ -942,7 +929,7 @@
       "code": "SNOW",
       "name": "SNOWFLAKE INC-CLASS A",
       "shares": 2818,
-      "weight": "2.8686%",
+      "weight": "2.9095%",
       "lot_size": null,
       "reported_quantity": 2818.0,
       "quantity_unit": "股"
@@ -951,7 +938,7 @@
       "code": "GOOG",
       "name": "ALPHABET INC-CL C",
       "shares": 2770,
-      "weight": "2.748%",
+      "weight": "2.7713%",
       "lot_size": null,
       "reported_quantity": 2770.0,
       "quantity_unit": "股"
@@ -960,70 +947,70 @@
       "code": "AMD",
       "name": "ADVANCED MICRO DEVICES",
       "shares": 1547,
-      "weight": "2.6212%",
+      "weight": "2.5747%",
       "lot_size": null,
       "reported_quantity": 1547.0,
-      "quantity_unit": "股"
-    },
-    {
-      "code": "ASML",
-      "name": "ASML HOLDING NV-NY REG SHS",
-      "shares": 508,
-      "weight": "2.4095%",
-      "lot_size": null,
-      "reported_quantity": 508.0,
-      "quantity_unit": "股"
-    },
-    {
-      "code": "TSM",
-      "name": "TAIWAN SEMICONDUCTOR-SP ADR",
-      "shares": 1964,
-      "weight": "2.3875%",
-      "lot_size": null,
-      "reported_quantity": 1964.0,
       "quantity_unit": "股"
     },
     {
       "code": "NVDA",
       "name": "NVIDIA CORP",
       "shares": 4844,
-      "weight": "2.3701%",
+      "weight": "2.3767%",
       "lot_size": null,
       "reported_quantity": 4844.0,
+      "quantity_unit": "股"
+    },
+    {
+      "code": "TSM",
+      "name": "TAIWAN SEMICONDUCTOR-SP ADR",
+      "shares": 1964,
+      "weight": "2.3652%",
+      "lot_size": null,
+      "reported_quantity": 1964.0,
+      "quantity_unit": "股"
+    },
+    {
+      "code": "ASML",
+      "name": "ASML HOLDING NV-NY REG SHS",
+      "shares": 508,
+      "weight": "2.3629%",
+      "lot_size": null,
+      "reported_quantity": 508.0,
       "quantity_unit": "股"
     },
     {
       "code": "MSFT",
       "name": "MICROSOFT CORP",
       "shares": 1309,
-      "weight": "2.0933%",
+      "weight": "2.1131%",
       "lot_size": null,
       "reported_quantity": 1309.0,
-      "quantity_unit": "股"
-    },
-    {
-      "code": "TXN",
-      "name": "TEXAS INSTRUMENTS INC",
-      "shares": 2037,
-      "weight": "2.0789%",
-      "lot_size": null,
-      "reported_quantity": 2037.0,
       "quantity_unit": "股"
     },
     {
       "code": "IBM",
       "name": "INTL BUSINESS MACHINES CORP",
       "shares": 2106,
-      "weight": "2.0496%",
+      "weight": "2.0729%",
       "lot_size": null,
       "reported_quantity": 2106.0,
+      "quantity_unit": "股"
+    },
+    {
+      "code": "TXN",
+      "name": "TEXAS INSTRUMENTS INC",
+      "shares": 2037,
+      "weight": "2.0696%",
+      "lot_size": null,
+      "reported_quantity": 2037.0,
       "quantity_unit": "股"
     },
     {
       "code": "AMZN",
       "name": "AMAZON.COM INC",
       "shares": 2081,
-      "weight": "1.9758%",
+      "weight": "1.974%",
       "lot_size": null,
       "reported_quantity": 2081.0,
       "quantity_unit": "股"
@@ -1032,7 +1019,7 @@
       "code": "PLTR",
       "name": "PALANTIR TECHNOLOGIES INC-A",
       "shares": 2584,
-      "weight": "1.8661%",
+      "weight": "1.8608%",
       "lot_size": null,
       "reported_quantity": 2584.0,
       "quantity_unit": "股"
@@ -1041,7 +1028,7 @@
       "code": "CRM",
       "name": "SALESFORCE INC",
       "shares": 3417,
-      "weight": "1.8261%",
+      "weight": "1.852%",
       "lot_size": null,
       "reported_quantity": 3417.0,
       "quantity_unit": "股"
@@ -1050,7 +1037,7 @@
       "code": "ADI",
       "name": "ANALOG DEVICES INC",
       "shares": 1341,
-      "weight": "1.6897%",
+      "weight": "1.6669%",
       "lot_size": null,
       "reported_quantity": 1341.0,
       "quantity_unit": "股"
@@ -1059,7 +1046,7 @@
       "code": "MPWR",
       "name": "MONOLITHIC POWER SYSTEMS INC",
       "shares": 329,
-      "weight": "1.6572%",
+      "weight": "1.6335%",
       "lot_size": null,
       "reported_quantity": 329.0,
       "quantity_unit": "股"
@@ -1068,7 +1055,7 @@
       "code": "U",
       "name": "UNITY SOFTWARE INC",
       "shares": 8668,
-      "weight": "1.5475%",
+      "weight": "1.604%",
       "lot_size": null,
       "reported_quantity": 8668.0,
       "quantity_unit": "股"
@@ -1077,34 +1064,34 @@
       "code": "ACN",
       "name": "ACCENTURE PLC-CL A",
       "shares": 1861,
-      "weight": "1.4478%",
+      "weight": "1.4534%",
       "lot_size": null,
       "reported_quantity": 1861.0,
-      "quantity_unit": "股"
-    },
-    {
-      "code": "LRCX",
-      "name": "LAM RESEARCH CORP",
-      "shares": 2065,
-      "weight": "1.3008%",
-      "lot_size": null,
-      "reported_quantity": 2065.0,
       "quantity_unit": "股"
     },
     {
       "code": "TWLO",
       "name": "TWILIO INC - A",
       "shares": 2137,
-      "weight": "1.2943%",
+      "weight": "1.3028%",
       "lot_size": null,
       "reported_quantity": 2137.0,
+      "quantity_unit": "股"
+    },
+    {
+      "code": "LRCX",
+      "name": "LAM RESEARCH CORP",
+      "shares": 2065,
+      "weight": "1.2791%",
+      "lot_size": null,
+      "reported_quantity": 2065.0,
       "quantity_unit": "股"
     },
     {
       "code": "SPCX",
       "name": "SPACE EXPLORATION TECHN-CL A",
       "shares": 2330,
-      "weight": "1.2542%",
+      "weight": "1.2506%",
       "lot_size": null,
       "reported_quantity": 2330.0,
       "quantity_unit": "股"
@@ -1113,16 +1100,25 @@
       "code": "RIVN",
       "name": "RIVIAN AUTOMOTIVE INC-A",
       "shares": 27110,
-      "weight": "1.2322%",
+      "weight": "1.2333%",
       "lot_size": null,
       "reported_quantity": 27110.0,
+      "quantity_unit": "股"
+    },
+    {
+      "code": "DDOG",
+      "name": "DATADOG INC - CLASS A",
+      "shares": 1726,
+      "weight": "1.1753%",
+      "lot_size": null,
+      "reported_quantity": 1726.0,
       "quantity_unit": "股"
     },
     {
       "code": "TEM",
       "name": "TEMPUS AI INC",
       "shares": 5049,
-      "weight": "1.1786%",
+      "weight": "1.1627%",
       "lot_size": null,
       "reported_quantity": 5049.0,
       "quantity_unit": "股"
@@ -1131,25 +1127,16 @@
       "code": "INTC",
       "name": "INTEL CORP",
       "shares": 5833,
-      "weight": "1.1756%",
+      "weight": "1.1516%",
       "lot_size": null,
       "reported_quantity": 5833.0,
-      "quantity_unit": "股"
-    },
-    {
-      "code": "DDOG",
-      "name": "DATADOG INC - CLASS A",
-      "shares": 1726,
-      "weight": "1.1707%",
-      "lot_size": null,
-      "reported_quantity": 1726.0,
       "quantity_unit": "股"
     },
     {
       "code": "VEEV",
       "name": "VEEVA SYSTEMS INC-CLASS A",
       "shares": 1206,
-      "weight": "1.141%",
+      "weight": "1.1447%",
       "lot_size": null,
       "reported_quantity": 1206.0,
       "quantity_unit": "股"
@@ -1158,7 +1145,7 @@
       "code": "HOOD",
       "name": "ROBINHOOD MARKETS INC - A",
       "shares": 4310,
-      "weight": "1.1346%",
+      "weight": "1.1427%",
       "lot_size": null,
       "reported_quantity": 4310.0,
       "quantity_unit": "股"
@@ -1167,7 +1154,7 @@
       "code": "ILMN",
       "name": "ILLUMINA INC",
       "shares": 1404,
-      "weight": "1.1314%",
+      "weight": "1.1305%",
       "lot_size": null,
       "reported_quantity": 1404.0,
       "quantity_unit": "股"
@@ -1176,34 +1163,34 @@
       "code": "SWKS",
       "name": "SKYWORKS SOLUTIONS INC",
       "shares": 3786,
-      "weight": "1.0277%",
+      "weight": "1.0274%",
       "lot_size": null,
       "reported_quantity": 3786.0,
-      "quantity_unit": "股"
-    },
-    {
-      "code": "OKTA",
-      "name": "OKTA INC",
-      "shares": 1228,
-      "weight": "0.986%",
-      "lot_size": null,
-      "reported_quantity": 1228.0,
       "quantity_unit": "股"
     },
     {
       "code": "HUBS",
       "name": "HUBSPOT INC",
       "shares": 1776,
-      "weight": "0.9683%",
+      "weight": "0.9891%",
       "lot_size": null,
       "reported_quantity": 1776.0,
+      "quantity_unit": "股"
+    },
+    {
+      "code": "OKTA",
+      "name": "OKTA INC",
+      "shares": 1228,
+      "weight": "0.9791%",
+      "lot_size": null,
+      "reported_quantity": 1228.0,
       "quantity_unit": "股"
     },
     {
       "code": "ZM",
       "name": "ZOOM COMMUNICATIONS INC",
       "shares": 2994,
-      "weight": "0.92%",
+      "weight": "0.9159%",
       "lot_size": null,
       "reported_quantity": 2994.0,
       "quantity_unit": "股"
@@ -1212,7 +1199,7 @@
       "code": "TEAM",
       "name": "ATLASSIAN CORP PLC-CLASS A",
       "shares": 2033,
-      "weight": "0.8854%",
+      "weight": "0.905%",
       "lot_size": null,
       "reported_quantity": 2033.0,
       "quantity_unit": "股"
@@ -1221,7 +1208,7 @@
       "code": "SNPS",
       "name": "SYNOPSYS INC",
       "shares": 599,
-      "weight": "0.8792%",
+      "weight": "0.8822%",
       "lot_size": null,
       "reported_quantity": 599.0,
       "quantity_unit": "股"
@@ -1230,7 +1217,7 @@
       "code": "ROK",
       "name": "ROCKWELL AUTOMATION INC",
       "shares": 585,
-      "weight": "0.819%",
+      "weight": "0.8183%",
       "lot_size": null,
       "reported_quantity": 585.0,
       "quantity_unit": "股"
@@ -1239,70 +1226,70 @@
       "code": "TXG",
       "name": "10X GENOMICS INC-CLASS A",
       "shares": 3262,
-      "weight": "0.7976%",
+      "weight": "0.7992%",
       "lot_size": null,
       "reported_quantity": 3262.0,
-      "quantity_unit": "股"
-    },
-    {
-      "code": "LITE",
-      "name": "LUMENTUM HOLDINGS INC",
-      "shares": 322,
-      "weight": "0.7205%",
-      "lot_size": null,
-      "reported_quantity": 322.0,
-      "quantity_unit": "股"
-    },
-    {
-      "code": "TWST",
-      "name": "TWIST BIOSCIENCE CORP",
-      "shares": 1647,
-      "weight": "0.7149%",
-      "lot_size": null,
-      "reported_quantity": 1647.0,
       "quantity_unit": "股"
     },
     {
       "code": "ESTC",
       "name": "ELASTIC NV",
       "shares": 2633,
-      "weight": "0.7082%",
+      "weight": "0.7119%",
       "lot_size": null,
       "reported_quantity": 2633.0,
+      "quantity_unit": "股"
+    },
+    {
+      "code": "LITE",
+      "name": "LUMENTUM HOLDINGS INC",
+      "shares": 322,
+      "weight": "0.7044%",
+      "lot_size": null,
+      "reported_quantity": 322.0,
       "quantity_unit": "股"
     },
     {
       "code": "CDNS",
       "name": "CADENCE DESIGN SYS INC",
       "shares": 720,
-      "weight": "0.6972%",
+      "weight": "0.6965%",
       "lot_size": null,
       "reported_quantity": 720.0,
-      "quantity_unit": "股"
-    },
-    {
-      "code": "COHR",
-      "name": "Coherent Corp",
-      "shares": 759,
-      "weight": "0.6903%",
-      "lot_size": null,
-      "reported_quantity": 759.0,
       "quantity_unit": "股"
     },
     {
       "code": "GWRE",
       "name": "GUIDEWIRE SOFTWARE INC",
       "shares": 1513,
-      "weight": "0.6897%",
+      "weight": "0.6962%",
       "lot_size": null,
       "reported_quantity": 1513.0,
+      "quantity_unit": "股"
+    },
+    {
+      "code": "TWST",
+      "name": "TWIST BIOSCIENCE CORP",
+      "shares": 1647,
+      "weight": "0.6959%",
+      "lot_size": null,
+      "reported_quantity": 1647.0,
+      "quantity_unit": "股"
+    },
+    {
+      "code": "COHR",
+      "name": "Coherent Corp",
+      "shares": 759,
+      "weight": "0.6759%",
+      "lot_size": null,
+      "reported_quantity": 759.0,
       "quantity_unit": "股"
     },
     {
       "code": "MDB",
       "name": "MONGODB INC",
       "shares": 657,
-      "weight": "0.6442%",
+      "weight": "0.6412%",
       "lot_size": null,
       "reported_quantity": 657.0,
       "quantity_unit": "股"
@@ -1311,7 +1298,7 @@
       "code": "LMND",
       "name": "LEMONADE INC",
       "shares": 4146,
-      "weight": "0.6242%",
+      "weight": "0.6218%",
       "lot_size": null,
       "reported_quantity": 4146.0,
       "quantity_unit": "股"
@@ -1320,34 +1307,34 @@
       "code": "CIEN",
       "name": "CIENA CORP",
       "shares": 620,
-      "weight": "0.5911%",
+      "weight": "0.5734%",
       "lot_size": null,
       "reported_quantity": 620.0,
-      "quantity_unit": "股"
-    },
-    {
-      "code": "MTSI",
-      "name": "MACOM TECHNOLOGY SOLUTIONS H",
-      "shares": 624,
-      "weight": "0.543%",
-      "lot_size": null,
-      "reported_quantity": 624.0,
       "quantity_unit": "股"
     },
     {
       "code": "WRBY",
       "name": "WARBY PARKER INC-CLASS A",
       "shares": 8004,
-      "weight": "0.5393%",
+      "weight": "0.5327%",
       "lot_size": null,
       "reported_quantity": 8004.0,
+      "quantity_unit": "股"
+    },
+    {
+      "code": "MTSI",
+      "name": "MACOM TECHNOLOGY SOLUTIONS H",
+      "shares": 624,
+      "weight": "0.5298%",
+      "lot_size": null,
+      "reported_quantity": 624.0,
       "quantity_unit": "股"
     },
     {
       "code": "LSCC",
       "name": "LATTICE SEMICONDUCTOR CORP",
       "shares": 809,
-      "weight": "0.517%",
+      "weight": "0.5189%",
       "lot_size": null,
       "reported_quantity": 809.0,
       "quantity_unit": "股"
@@ -1356,34 +1343,34 @@
       "code": "JBL",
       "name": "JABIL INC",
       "shares": 465,
-      "weight": "0.489%",
+      "weight": "0.4841%",
       "lot_size": null,
       "reported_quantity": 465.0,
-      "quantity_unit": "股"
-    },
-    {
-      "code": "CRDO",
-      "name": "CREDO TECHNOLOGY GROUP HOLDI",
-      "shares": 1432,
-      "weight": "0.4826%",
-      "lot_size": null,
-      "reported_quantity": 1432.0,
       "quantity_unit": "股"
     },
     {
       "code": "CRWV",
       "name": "COREWEAVE INC",
       "shares": 2444,
-      "weight": "0.4734%",
+      "weight": "0.4823%",
       "lot_size": null,
       "reported_quantity": 2444.0,
+      "quantity_unit": "股"
+    },
+    {
+      "code": "CRDO",
+      "name": "CREDO TECHNOLOGY GROUP HOLDI",
+      "shares": 1432,
+      "weight": "0.4664%",
+      "lot_size": null,
+      "reported_quantity": 1432.0,
       "quantity_unit": "股"
     },
     {
       "code": "MRVL",
       "name": "MARVELL TECHNOLOGY INC",
       "shares": 793,
-      "weight": "0.4535%",
+      "weight": "0.4406%",
       "lot_size": null,
       "reported_quantity": 793.0,
       "quantity_unit": "股"
@@ -1392,7 +1379,7 @@
       "code": "CBRS",
       "name": "CEREBRAS SYSTEMS INC - A",
       "shares": 961,
-      "weight": "0.4351%",
+      "weight": "0.4365%",
       "lot_size": null,
       "reported_quantity": 961.0,
       "quantity_unit": "股"
@@ -1401,7 +1388,7 @@
       "code": "SYM",
       "name": "SYMBOTIC INC",
       "shares": 3600,
-      "weight": "0.4206%",
+      "weight": "0.4243%",
       "lot_size": null,
       "reported_quantity": 3600.0,
       "quantity_unit": "股"
@@ -1410,7 +1397,7 @@
       "code": "ANET",
       "name": "ARISTA NETWORKS INC",
       "shares": 510,
-      "weight": "0.4108%",
+      "weight": "0.4138%",
       "lot_size": null,
       "reported_quantity": 510.0,
       "quantity_unit": "股"
@@ -1419,7 +1406,7 @@
       "code": "NU",
       "name": "NU HOLDINGS LTD/CAYMAN ISL-A",
       "shares": 7564,
-      "weight": "0.348%",
+      "weight": "0.3509%",
       "lot_size": null,
       "reported_quantity": 7564.0,
       "quantity_unit": "股"
@@ -1428,7 +1415,7 @@
       "code": "ENTG",
       "name": "ENTEGRIS INC",
       "shares": 658,
-      "weight": "0.3343%",
+      "weight": "0.3276%",
       "lot_size": null,
       "reported_quantity": 658.0,
       "quantity_unit": "股"
@@ -1437,7 +1424,7 @@
       "code": "GTLB",
       "name": "GITLAB INC-CL A",
       "shares": 1672,
-      "weight": "0.3065%",
+      "weight": "0.3066%",
       "lot_size": null,
       "reported_quantity": 1672.0,
       "quantity_unit": "股"
@@ -1446,7 +1433,7 @@
       "code": "TTMI",
       "name": "TTM TECHNOLOGIES",
       "shares": 1135,
-      "weight": "0.274%",
+      "weight": "0.2699%",
       "lot_size": null,
       "reported_quantity": 1135.0,
       "quantity_unit": "股"
@@ -1455,7 +1442,7 @@
       "code": "TER",
       "name": "TERADYNE INC",
       "shares": 337,
-      "weight": "0.2651%",
+      "weight": "0.2569%",
       "lot_size": null,
       "reported_quantity": 337.0,
       "quantity_unit": "股"
@@ -1464,280 +1451,15 @@
       "code": "GENB",
       "name": "GENERATE BIOMEDICINES INC",
       "shares": 2245,
-      "weight": "0.0999%",
+      "weight": "0.0947%",
       "lot_size": null,
       "reported_quantity": 2245.0,
       "quantity_unit": "股"
     }
   ],
-  "changes": [
-    {
-      "code": "U",
-      "name": "UNITY SOFTWARE INC",
-      "shares": 8668,
-      "weight": "1.5475%",
-      "lot_size": null,
-      "reported_quantity": 8668.0,
-      "quantity_unit": "股",
-      "previous_shares": 8502,
-      "delta_shares": 166,
-      "delta_lots": null
-    },
-    {
-      "code": "ANT",
-      "name": "ANTHROPIC PBC-CL A",
-      "shares": 9179,
-      "weight": "4.8771%",
-      "lot_size": null,
-      "reported_quantity": 9179.0,
-      "quantity_unit": "股",
-      "previous_shares": 9030,
-      "delta_shares": 149,
-      "delta_lots": null
-    },
-    {
-      "code": "LSCC",
-      "name": "LATTICE SEMICONDUCTOR CORP",
-      "shares": 809,
-      "weight": "0.517%",
-      "lot_size": null,
-      "reported_quantity": 809.0,
-      "quantity_unit": "股",
-      "previous_shares": 687,
-      "delta_shares": 122,
-      "delta_lots": null
-    },
-    {
-      "code": "IBM",
-      "name": "INTL BUSINESS MACHINES CORP",
-      "shares": 2106,
-      "weight": "2.0496%",
-      "lot_size": null,
-      "reported_quantity": 2106.0,
-      "quantity_unit": "股",
-      "previous_shares": 2025,
-      "delta_shares": 81,
-      "delta_lots": null
-    },
-    {
-      "code": "NVDA",
-      "name": "NVIDIA CORP",
-      "shares": 4844,
-      "weight": "2.3701%",
-      "lot_size": null,
-      "reported_quantity": 4844.0,
-      "quantity_unit": "股",
-      "previous_shares": 4765,
-      "delta_shares": 79,
-      "delta_lots": null
-    },
-    {
-      "code": "SNOW",
-      "name": "SNOWFLAKE INC-CLASS A",
-      "shares": 2818,
-      "weight": "2.8686%",
-      "lot_size": null,
-      "reported_quantity": 2818.0,
-      "quantity_unit": "股",
-      "previous_shares": 2741,
-      "delta_shares": 77,
-      "delta_lots": null
-    },
-    {
-      "code": "CRWD",
-      "name": "CROWDSTRIKE HOLDINGS INC - A",
-      "shares": 3776,
-      "weight": "3.373%",
-      "lot_size": null,
-      "reported_quantity": 3776.0,
-      "quantity_unit": "股",
-      "previous_shares": 3715,
-      "delta_shares": 61,
-      "delta_lots": null
-    },
-    {
-      "code": "CRM",
-      "name": "SALESFORCE INC",
-      "shares": 3417,
-      "weight": "1.8261%",
-      "lot_size": null,
-      "reported_quantity": 3417.0,
-      "quantity_unit": "股",
-      "previous_shares": 3362,
-      "delta_shares": 55,
-      "delta_lots": null
-    },
-    {
-      "code": "AVGO",
-      "name": "BROADCOM INC",
-      "shares": 2844,
-      "weight": "3.9495%",
-      "lot_size": null,
-      "reported_quantity": 2844.0,
-      "quantity_unit": "股",
-      "previous_shares": 2798,
-      "delta_shares": 46,
-      "delta_lots": null
-    },
-    {
-      "code": "GOOG",
-      "name": "ALPHABET INC-CL C",
-      "shares": 2770,
-      "weight": "2.748%",
-      "lot_size": null,
-      "reported_quantity": 2770.0,
-      "quantity_unit": "股",
-      "previous_shares": 2725,
-      "delta_shares": 45,
-      "delta_lots": null
-    },
-    {
-      "code": "PLTR",
-      "name": "PALANTIR TECHNOLOGIES INC-A",
-      "shares": 2584,
-      "weight": "1.8661%",
-      "lot_size": null,
-      "reported_quantity": 2584.0,
-      "quantity_unit": "股",
-      "previous_shares": 2542,
-      "delta_shares": 42,
-      "delta_lots": null
-    },
-    {
-      "code": "ADI",
-      "name": "ANALOG DEVICES INC",
-      "shares": 1341,
-      "weight": "1.6897%",
-      "lot_size": null,
-      "reported_quantity": 1341.0,
-      "quantity_unit": "股",
-      "previous_shares": 1301,
-      "delta_shares": 40,
-      "delta_lots": null
-    },
-    {
-      "code": "TSLA",
-      "name": "TESLA INC",
-      "shares": 2240,
-      "weight": "3.0669%",
-      "lot_size": null,
-      "reported_quantity": 2240.0,
-      "quantity_unit": "股",
-      "previous_shares": 2204,
-      "delta_shares": 36,
-      "delta_lots": null
-    },
-    {
-      "code": "AMZN",
-      "name": "AMAZON.COM INC",
-      "shares": 2081,
-      "weight": "1.9758%",
-      "lot_size": null,
-      "reported_quantity": 2081.0,
-      "quantity_unit": "股",
-      "previous_shares": 2047,
-      "delta_shares": 34,
-      "delta_lots": null
-    },
-    {
-      "code": "TXN",
-      "name": "TEXAS INSTRUMENTS INC",
-      "shares": 2037,
-      "weight": "2.0789%",
-      "lot_size": null,
-      "reported_quantity": 2037.0,
-      "quantity_unit": "股",
-      "previous_shares": 2004,
-      "delta_shares": 33,
-      "delta_lots": null
-    },
-    {
-      "code": "TSM",
-      "name": "TAIWAN SEMICONDUCTOR-SP ADR",
-      "shares": 1964,
-      "weight": "2.3875%",
-      "lot_size": null,
-      "reported_quantity": 1964.0,
-      "quantity_unit": "股",
-      "previous_shares": 1932,
-      "delta_shares": 32,
-      "delta_lots": null
-    },
-    {
-      "code": "AMD",
-      "name": "ADVANCED MICRO DEVICES",
-      "shares": 1547,
-      "weight": "2.6212%",
-      "lot_size": null,
-      "reported_quantity": 1547.0,
-      "quantity_unit": "股",
-      "previous_shares": 1522,
-      "delta_shares": 25,
-      "delta_lots": null
-    },
-    {
-      "code": "MSFT",
-      "name": "MICROSOFT CORP",
-      "shares": 1309,
-      "weight": "2.0933%",
-      "lot_size": null,
-      "reported_quantity": 1309.0,
-      "quantity_unit": "股",
-      "previous_shares": 1288,
-      "delta_shares": 21,
-      "delta_lots": null
-    },
-    {
-      "code": "PANW",
-      "name": "PALO ALTO NETWORKS INC",
-      "shares": 2478,
-      "weight": "4.276%",
-      "lot_size": null,
-      "reported_quantity": 2478.0,
-      "quantity_unit": "股",
-      "previous_shares": 2461,
-      "delta_shares": 17,
-      "delta_lots": null
-    },
-    {
-      "code": "META",
-      "name": "META PLATFORMS INC-CLASS A",
-      "shares": 1504,
-      "weight": "3.8162%",
-      "lot_size": null,
-      "reported_quantity": 1504.0,
-      "quantity_unit": "股",
-      "previous_shares": 1492,
-      "delta_shares": 12,
-      "delta_lots": null
-    },
-    {
-      "code": "ASML",
-      "name": "ASML HOLDING NV-NY REG SHS",
-      "shares": 508,
-      "weight": "2.4095%",
-      "lot_size": null,
-      "reported_quantity": 508.0,
-      "quantity_unit": "股",
-      "previous_shares": 500,
-      "delta_shares": 8,
-      "delta_lots": null
-    },
-    {
-      "code": "MPWR",
-      "name": "MONOLITHIC POWER SYSTEMS INC",
-      "shares": 329,
-      "weight": "1.6572%",
-      "lot_size": null,
-      "reported_quantity": 329.0,
-      "quantity_unit": "股",
-      "previous_shares": 323,
-      "delta_shares": 6,
-      "delta_lots": null
-    }
-  ],
+  "changes": [],
   "comparable": true,
-  "added_shares": 1187,
+  "added_shares": 0,
   "reduced_shares": 0,
   "comparison_note": "持股快照差異不是實際成交紀錄，可能包含申贖、分割或資料修正；海外持股不換算台股張數。",
   "profit_note": "基金及成分股實際買進成本未提供，無法由持股快照計算基金目前獲利。可另外輸入個人持倉成本試算。"
