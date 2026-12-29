@@ -1,7 +1,7 @@
 {
   "code": "00988A",
   "name": "主動統一全球創新",
-  "asof": "20261224",
+  "asof": "20261228",
   "data_status": "fresh",
   "source_kind": "backup",
   "source_name": "ETF資訊網（公開持股備援）",
@@ -9,6 +9,50 @@
   "date_basis": "issuer",
   "unchanged": false,
   "history": [
+    {
+      "date": "20261228",
+      "previous_date": "20261224",
+      "status": "changed",
+      "comparable": true,
+      "changes": [
+        {
+          "code": "6324 JP",
+          "name": "HARMONIC DRIVE SYSTEMS INC.6324jp",
+          "shares": 405000,
+          "weight": "1.51%",
+          "lot_size": null,
+          "reported_quantity": 405000.0,
+          "quantity_unit": "股",
+          "previous_shares": 274100,
+          "delta_shares": 130900,
+          "delta_lots": null
+        },
+        {
+          "code": "MSFT US",
+          "name": "MICROSOFT CORP(微軟公司)",
+          "shares": 60000,
+          "weight": "2.5%",
+          "lot_size": null,
+          "reported_quantity": 60000.0,
+          "quantity_unit": "股",
+          "previous_shares": 30000,
+          "delta_shares": 30000,
+          "delta_lots": null
+        },
+        {
+          "code": "009150 KS",
+          "name": "Samsung Electro-Mechanics co(009150 ks)",
+          "shares": 9000,
+          "weight": "0.56%",
+          "lot_size": null,
+          "reported_quantity": 9000.0,
+          "quantity_unit": "股",
+          "previous_shares": 18000,
+          "delta_shares": -9000,
+          "delta_lots": null
+        }
+      ]
+    },
     {
       "date": "20261224",
       "previous_date": "20261223",
@@ -704,36 +748,16 @@
           "delta_lots": null
         }
       ]
-    },
-    {
-      "date": "20261210",
-      "previous_date": "20261209",
-      "status": "changed",
-      "comparable": true,
-      "changes": [
-        {
-          "code": "TSLA US",
-          "name": "TESLA INC(特斯拉公司)",
-          "shares": 0,
-          "weight": "1.93%",
-          "lot_size": null,
-          "reported_quantity": 60000.0,
-          "quantity_unit": "股",
-          "previous_shares": 60000,
-          "delta_shares": -60000,
-          "delta_lots": null
-        }
-      ]
     }
   ],
-  "previous_date": "20261223",
+  "previous_date": "20261224",
   "official_url": "https://www.twse.com.tw/zh/products/securities/etf/products/active-list.html",
   "holdings": [
     {
       "code": "SPCX US",
       "name": "SPACE EXPLORATION TECHN-CL A",
       "shares": 665000,
-      "weight": "9.19%",
+      "weight": "9.24%",
       "lot_size": null,
       "reported_quantity": 665000.0,
       "quantity_unit": "股"
@@ -742,7 +766,7 @@
       "code": "ANT US",
       "name": "ANTHROPIC PBC-CL A",
       "shares": 585157,
-      "weight": "8.19%",
+      "weight": "8.11%",
       "lot_size": null,
       "reported_quantity": 585157.0,
       "quantity_unit": "股"
@@ -751,7 +775,7 @@
       "code": "PLTR US",
       "name": "PALANTIR TECHNOLOGIES INC-A",
       "shares": 410000,
-      "weight": "7.6%",
+      "weight": "7.63%",
       "lot_size": null,
       "reported_quantity": 410000.0,
       "quantity_unit": "股"
@@ -760,7 +784,7 @@
       "code": "PANW US",
       "name": "PALO ALTO NETWORKS INC",
       "shares": 160000,
-      "weight": "7.14%",
+      "weight": "7.2%",
       "lot_size": null,
       "reported_quantity": 160000.0,
       "quantity_unit": "股"
@@ -769,7 +793,7 @@
       "code": "NTSK US",
       "name": "NETSKOPE INC-CL A",
       "shares": 1700000,
-      "weight": "6.06%",
+      "weight": "6.17%",
       "lot_size": null,
       "reported_quantity": 1700000.0,
       "quantity_unit": "股"
@@ -778,25 +802,16 @@
       "code": "NET US",
       "name": "CLOUDFLARE INC - CLASS A",
       "shares": 120000,
-      "weight": "4.24%",
+      "weight": "4.25%",
       "lot_size": null,
       "reported_quantity": 120000.0,
-      "quantity_unit": "股"
-    },
-    {
-      "code": "3443",
-      "name": "創意",
-      "shares": 240000,
-      "weight": "4.17%",
-      "lot_size": 1000,
-      "reported_quantity": 240000.0,
       "quantity_unit": "股"
     },
     {
       "code": "BE US",
       "name": "BLOOM ENERGY CORP- A",
       "shares": 210000,
-      "weight": "3.97%",
+      "weight": "4.04%",
       "lot_size": null,
       "reported_quantity": 210000.0,
       "quantity_unit": "股"
@@ -805,7 +820,7 @@
       "code": "APP US",
       "name": "APPLOVIN CORP-CLASS A",
       "shares": 88000,
-      "weight": "3.96%",
+      "weight": "3.95%",
       "lot_size": null,
       "reported_quantity": 88000.0,
       "quantity_unit": "股"
@@ -814,16 +829,25 @@
       "code": "OKTA US",
       "name": "OKTA INC",
       "shares": 190000,
-      "weight": "3.9%",
+      "weight": "3.95%",
       "lot_size": null,
       "reported_quantity": 190000.0,
+      "quantity_unit": "股"
+    },
+    {
+      "code": "3443",
+      "name": "創意",
+      "shares": 240000,
+      "weight": "3.94%",
+      "lot_size": 1000,
+      "reported_quantity": 240000.0,
       "quantity_unit": "股"
     },
     {
       "code": "CRWD US",
       "name": "CROWDSTRIKE HOLDINGS INC - A",
       "shares": 130000,
-      "weight": "3.01%",
+      "weight": "3.03%",
       "lot_size": null,
       "reported_quantity": 130000.0,
       "quantity_unit": "股"
@@ -832,7 +856,7 @@
       "code": "3697 JP",
       "name": "SHIFT INC",
       "shares": 4000000,
-      "weight": "2.86%",
+      "weight": "2.89%",
       "lot_size": null,
       "reported_quantity": 4000000.0,
       "quantity_unit": "股"
@@ -841,25 +865,25 @@
       "code": "ZS US",
       "name": "ZSCALER INC",
       "shares": 100145,
-      "weight": "2.58%",
+      "weight": "2.61%",
       "lot_size": null,
       "reported_quantity": 100145.0,
+      "quantity_unit": "股"
+    },
+    {
+      "code": "MSFT US",
+      "name": "MICROSOFT CORP(微軟公司)",
+      "shares": 60000,
+      "weight": "2.5%",
+      "lot_size": null,
+      "reported_quantity": 60000.0,
       "quantity_unit": "股"
     },
     {
       "code": "AMZN US",
       "name": "AMAZON.COM INC(亞馬遜公司)",
       "shares": 100000,
-      "weight": "2.44%",
-      "lot_size": null,
-      "reported_quantity": 100000.0,
-      "quantity_unit": "股"
-    },
-    {
-      "code": "MRNA US",
-      "name": "MODERNA INC",
-      "shares": 100000,
-      "weight": "2.24%",
+      "weight": "2.46%",
       "lot_size": null,
       "reported_quantity": 100000.0,
       "quantity_unit": "股"
@@ -868,16 +892,34 @@
       "code": "SNOW US",
       "name": "SNOWFLAKE INC-CLASS A(Snowflake公司)",
       "shares": 80000,
-      "weight": "2.13%",
+      "weight": "2.17%",
       "lot_size": null,
       "reported_quantity": 80000.0,
+      "quantity_unit": "股"
+    },
+    {
+      "code": "MRNA US",
+      "name": "MODERNA INC",
+      "shares": 100000,
+      "weight": "2.11%",
+      "lot_size": null,
+      "reported_quantity": 100000.0,
+      "quantity_unit": "股"
+    },
+    {
+      "code": "3017",
+      "name": "奇鋐",
+      "shares": 310000,
+      "weight": "2.06%",
+      "lot_size": 1000,
+      "reported_quantity": 310000.0,
       "quantity_unit": "股"
     },
     {
       "code": "3711",
       "name": "日月光投控",
       "shares": 1500000,
-      "weight": "2.05%",
+      "weight": "2.03%",
       "lot_size": 1000,
       "reported_quantity": 1500000.0,
       "quantity_unit": "股"
@@ -892,21 +934,21 @@
       "quantity_unit": "股"
     },
     {
-      "code": "3017",
-      "name": "奇鋐",
-      "shares": 310000,
-      "weight": "1.94%",
-      "lot_size": 1000,
-      "reported_quantity": 310000.0,
-      "quantity_unit": "股"
-    },
-    {
       "code": "SAIL US",
       "name": "SAILPOINT INC",
       "shares": 750000,
-      "weight": "1.87%",
+      "weight": "1.89%",
       "lot_size": null,
       "reported_quantity": 750000.0,
+      "quantity_unit": "股"
+    },
+    {
+      "code": "6324 JP",
+      "name": "HARMONIC DRIVE SYSTEMS INC.6324jp",
+      "shares": 405000,
+      "weight": "1.51%",
+      "lot_size": null,
+      "reported_quantity": 405000.0,
       "quantity_unit": "股"
     },
     {
@@ -922,25 +964,16 @@
       "code": "COHR US",
       "name": "COHERENT INC",
       "shares": 64569,
-      "weight": "1.48%",
+      "weight": "1.46%",
       "lot_size": null,
       "reported_quantity": 64569.0,
-      "quantity_unit": "股"
-    },
-    {
-      "code": "MSFT US",
-      "name": "MICROSOFT CORP(微軟公司)",
-      "shares": 30000,
-      "weight": "1.25%",
-      "lot_size": null,
-      "reported_quantity": 30000.0,
       "quantity_unit": "股"
     },
     {
       "code": "AMD US",
       "name": "ADVANCED MICRO DEVICES.amd us(超微半導體公司)",
       "shares": 27000,
-      "weight": "1.16%",
+      "weight": "1.18%",
       "lot_size": null,
       "reported_quantity": 27000.0,
       "quantity_unit": "股"
@@ -955,39 +988,21 @@
       "quantity_unit": "股"
     },
     {
-      "code": "009150 KS",
-      "name": "Samsung Electro-Mechanics co(009150 ks)",
-      "shares": 18000,
-      "weight": "1.13%",
+      "code": "ATEN US",
+      "name": "A10 NETWORKS INC",
+      "shares": 160000,
+      "weight": "0.67%",
       "lot_size": null,
-      "reported_quantity": 18000.0,
-      "quantity_unit": "股"
-    },
-    {
-      "code": "6324 JP",
-      "name": "HARMONIC DRIVE SYSTEMS INC.6324jp",
-      "shares": 274100,
-      "weight": "1.04%",
-      "lot_size": null,
-      "reported_quantity": 274100.0,
+      "reported_quantity": 160000.0,
       "quantity_unit": "股"
     },
     {
       "code": "CBRS US",
       "name": "CEREBRAS SYSTEMS INC - A",
       "shares": 60000,
-      "weight": "0.7%",
+      "weight": "0.67%",
       "lot_size": null,
       "reported_quantity": 60000.0,
-      "quantity_unit": "股"
-    },
-    {
-      "code": "ATEN US",
-      "name": "A10 NETWORKS INC",
-      "shares": 160000,
-      "weight": "0.66%",
-      "lot_size": null,
-      "reported_quantity": 160000.0,
       "quantity_unit": "股"
     },
     {
@@ -997,6 +1012,15 @@
       "weight": "0.61%",
       "lot_size": 1000,
       "reported_quantity": 70000.0,
+      "quantity_unit": "股"
+    },
+    {
+      "code": "009150 KS",
+      "name": "Samsung Electro-Mechanics co(009150 ks)",
+      "shares": 9000,
+      "weight": "0.56%",
+      "lot_size": null,
+      "reported_quantity": 9000.0,
       "quantity_unit": "股"
     },
     {
@@ -1020,69 +1044,45 @@
   ],
   "changes": [
     {
-      "code": "3697 JP",
-      "name": "SHIFT INC",
-      "shares": 4000000,
-      "weight": "2.86%",
-      "lot_size": null,
-      "reported_quantity": 4000000.0,
-      "quantity_unit": "股",
-      "previous_shares": 3500000,
-      "delta_shares": 500000,
-      "delta_lots": null
-    },
-    {
-      "code": "ATEN US",
-      "name": "A10 NETWORKS INC",
-      "shares": 160000,
-      "weight": "0.66%",
-      "lot_size": null,
-      "reported_quantity": 160000.0,
-      "quantity_unit": "股",
-      "previous_shares": 0,
-      "delta_shares": 160000,
-      "delta_lots": null
-    },
-    {
-      "code": "2454",
-      "name": "聯發科",
-      "shares": 157000,
-      "weight": "1.49%",
-      "lot_size": 1000,
-      "reported_quantity": 157000.0,
-      "quantity_unit": "股",
-      "previous_shares": 207000,
-      "delta_shares": -50000,
-      "delta_lots": -50.0
-    },
-    {
       "code": "6324 JP",
       "name": "HARMONIC DRIVE SYSTEMS INC.6324jp",
-      "shares": 274100,
-      "weight": "1.04%",
+      "shares": 405000,
+      "weight": "1.51%",
       "lot_size": null,
-      "reported_quantity": 274100.0,
+      "reported_quantity": 405000.0,
       "quantity_unit": "股",
-      "previous_shares": 225800,
-      "delta_shares": 48300,
+      "previous_shares": 274100,
+      "delta_shares": 130900,
       "delta_lots": null
     },
     {
-      "code": "APP US",
-      "name": "APPLOVIN CORP-CLASS A",
-      "shares": 88000,
-      "weight": "3.96%",
+      "code": "MSFT US",
+      "name": "MICROSOFT CORP(微軟公司)",
+      "shares": 60000,
+      "weight": "2.5%",
       "lot_size": null,
-      "reported_quantity": 88000.0,
+      "reported_quantity": 60000.0,
       "quantity_unit": "股",
-      "previous_shares": 78000,
-      "delta_shares": 10000,
+      "previous_shares": 30000,
+      "delta_shares": 30000,
+      "delta_lots": null
+    },
+    {
+      "code": "009150 KS",
+      "name": "Samsung Electro-Mechanics co(009150 ks)",
+      "shares": 9000,
+      "weight": "0.56%",
+      "lot_size": null,
+      "reported_quantity": 9000.0,
+      "quantity_unit": "股",
+      "previous_shares": 18000,
+      "delta_shares": -9000,
       "delta_lots": null
     }
   ],
   "comparable": true,
-  "added_shares": 718300,
-  "reduced_shares": 50000,
+  "added_shares": 160900,
+  "reduced_shares": 9000,
   "comparison_note": "持股快照差異不是實際成交紀錄，可能包含申贖、分割或資料修正；海外持股不換算台股張數。",
   "profit_note": "基金及成分股實際買進成本未提供，無法由持股快照計算基金目前獲利。可另外輸入個人持倉成本試算。"
 }
