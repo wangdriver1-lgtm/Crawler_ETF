@@ -1,7 +1,7 @@
 {
   "code": "00990A",
   "name": "主動元大AI新經濟",
-  "asof": "20261228",
+  "asof": "20261229",
   "data_status": "fresh",
   "source_kind": "backup",
   "source_name": "ETF資訊網（公開持股備援）",
@@ -9,6 +9,50 @@
   "date_basis": "issuer",
   "unchanged": false,
   "history": [
+    {
+      "date": "20261229",
+      "previous_date": "20261228",
+      "status": "changed",
+      "comparable": true,
+      "changes": [
+        {
+          "code": "CBRS US",
+          "name": "CEREBRAS SYSTEMS INC - A",
+          "shares": 45600,
+          "weight": "0.67%",
+          "lot_size": null,
+          "reported_quantity": 45600.0,
+          "quantity_unit": "股",
+          "previous_shares": 0,
+          "delta_shares": 45600,
+          "delta_lots": null
+        },
+        {
+          "code": "U US",
+          "name": "UNITY SOFTWARE INC",
+          "shares": 199600,
+          "weight": "1.31%",
+          "lot_size": null,
+          "reported_quantity": 199600.0,
+          "quantity_unit": "股",
+          "previous_shares": 154400,
+          "delta_shares": 45200,
+          "delta_lots": null
+        },
+        {
+          "code": "RBLX US",
+          "name": "ROBLOX CORP -CLASS A",
+          "shares": 310100,
+          "weight": "3.01%",
+          "lot_size": null,
+          "reported_quantity": 310100.0,
+          "quantity_unit": "股",
+          "previous_shares": 279100,
+          "delta_shares": 31000,
+          "delta_lots": null
+        }
+      ]
+    },
     {
       "date": "20261228",
       "previous_date": "20261224",
@@ -739,312 +783,16 @@
           "delta_lots": null
         }
       ]
-    },
-    {
-      "date": "20261214",
-      "previous_date": "20261210",
-      "status": "changed",
-      "comparable": true,
-      "changes": [
-        {
-          "code": "3711",
-          "name": "日月光投控",
-          "shares": 0,
-          "weight": "0.74%",
-          "lot_size": 1000,
-          "reported_quantity": 357000.0,
-          "quantity_unit": "股",
-          "previous_shares": 357000,
-          "delta_shares": -357000,
-          "delta_lots": -357.0
-        },
-        {
-          "code": "4062 JP",
-          "name": "IBIDEN CO LTD",
-          "shares": 0,
-          "weight": "1.11%",
-          "lot_size": null,
-          "reported_quantity": 238100.0,
-          "quantity_unit": "股",
-          "previous_shares": 238100,
-          "delta_shares": -238100,
-          "delta_lots": null
-        },
-        {
-          "code": "NTSK US",
-          "name": "NETSKOPE INC-CL A",
-          "shares": 466300,
-          "weight": "2.02%",
-          "lot_size": null,
-          "reported_quantity": 466300.0,
-          "quantity_unit": "股",
-          "previous_shares": 236400,
-          "delta_shares": 229900,
-          "delta_lots": null
-        },
-        {
-          "code": "6787 JP",
-          "name": "MEIKO ELECTRONICS CO LTD",
-          "shares": 0,
-          "weight": "0.89%",
-          "lot_size": null,
-          "reported_quantity": 111900.0,
-          "quantity_unit": "股",
-          "previous_shares": 111900,
-          "delta_shares": -111900,
-          "delta_lots": null
-        },
-        {
-          "code": "4004 JP",
-          "name": "RESONAC HOLDINGS CORP",
-          "shares": 0,
-          "weight": "1.13%",
-          "lot_size": null,
-          "reported_quantity": 100200.0,
-          "quantity_unit": "股",
-          "previous_shares": 100200,
-          "delta_shares": -100200,
-          "delta_lots": null
-        },
-        {
-          "code": "RPRX US",
-          "name": "ROYALTY PHARMA PLC- CL A",
-          "shares": 88800,
-          "weight": "0.81%",
-          "lot_size": null,
-          "reported_quantity": 88800.0,
-          "quantity_unit": "股",
-          "previous_shares": 0,
-          "delta_shares": 88800,
-          "delta_lots": null
-        },
-        {
-          "code": "2454",
-          "name": "聯發科",
-          "shares": 81000,
-          "weight": "1.12%",
-          "lot_size": 1000,
-          "reported_quantity": 81000.0,
-          "quantity_unit": "股",
-          "previous_shares": 156000,
-          "delta_shares": -75000,
-          "delta_lots": -75.0
-        },
-        {
-          "code": "U US",
-          "name": "UNITY SOFTWARE INC",
-          "shares": 325100,
-          "weight": "2.13%",
-          "lot_size": null,
-          "reported_quantity": 325100.0,
-          "quantity_unit": "股",
-          "previous_shares": 252100,
-          "delta_shares": 73000,
-          "delta_lots": null
-        },
-        {
-          "code": "SMTC US",
-          "name": "SEMTECH CORP",
-          "shares": 0,
-          "weight": "0.91%",
-          "lot_size": null,
-          "reported_quantity": 71600.0,
-          "quantity_unit": "股",
-          "previous_shares": 71600,
-          "delta_shares": -71600,
-          "delta_lots": null
-        },
-        {
-          "code": "2383",
-          "name": "台光電",
-          "shares": 0,
-          "weight": "0.92%",
-          "lot_size": 1000,
-          "reported_quantity": 60000.0,
-          "quantity_unit": "股",
-          "previous_shares": 60000,
-          "delta_shares": -60000,
-          "delta_lots": -60.0
-        },
-        {
-          "code": "ANT US",
-          "name": "ANTHROPIC PBC-CL A",
-          "shares": 358600,
-          "weight": "5.84%",
-          "lot_size": null,
-          "reported_quantity": 358600.0,
-          "quantity_unit": "股",
-          "previous_shares": 311200,
-          "delta_shares": 47400,
-          "delta_lots": null
-        },
-        {
-          "code": "DDOG US",
-          "name": "DATADOG INC - CLASS A",
-          "shares": 0,
-          "weight": "1.05%",
-          "lot_size": null,
-          "reported_quantity": 47200.0,
-          "quantity_unit": "股",
-          "previous_shares": 47200,
-          "delta_shares": -47200,
-          "delta_lots": null
-        },
-        {
-          "code": "RBLX US",
-          "name": "ROBLOX CORP -CLASS A",
-          "shares": 382900,
-          "weight": "3.57%",
-          "lot_size": null,
-          "reported_quantity": 382900.0,
-          "quantity_unit": "股",
-          "previous_shares": 349900,
-          "delta_shares": 33000,
-          "delta_lots": null
-        },
-        {
-          "code": "COHR US",
-          "name": "COHERENT CORP",
-          "shares": 0,
-          "weight": "0.96%",
-          "lot_size": null,
-          "reported_quantity": 31500.0,
-          "quantity_unit": "股",
-          "previous_shares": 31500,
-          "delta_shares": -31500,
-          "delta_lots": null
-        },
-        {
-          "code": "SHOP US",
-          "name": "SHOPIFY INC - CLASS A",
-          "shares": 214000,
-          "weight": "4.64%",
-          "lot_size": null,
-          "reported_quantity": 214000.0,
-          "quantity_unit": "股",
-          "previous_shares": 190200,
-          "delta_shares": 23800,
-          "delta_lots": null
-        },
-        {
-          "code": "AMD US",
-          "name": "ADVANCED MICRO DEVICES",
-          "shares": 19659,
-          "weight": "1.06%",
-          "lot_size": null,
-          "reported_quantity": 19659.0,
-          "quantity_unit": "股",
-          "previous_shares": 42699,
-          "delta_shares": -23040,
-          "delta_lots": null
-        },
-        {
-          "code": "NET US",
-          "name": "CLOUDFLARE INC - CLASS A",
-          "shares": 108860,
-          "weight": "4.48%",
-          "lot_size": null,
-          "reported_quantity": 108860.0,
-          "quantity_unit": "股",
-          "previous_shares": 90220,
-          "delta_shares": 18640,
-          "delta_lots": null
-        },
-        {
-          "code": "META US",
-          "name": "META PLATFORMS INC-CLASS A",
-          "shares": 75040,
-          "weight": "6.53%",
-          "lot_size": null,
-          "reported_quantity": 75040.0,
-          "quantity_unit": "股",
-          "previous_shares": 63840,
-          "delta_shares": 11200,
-          "delta_lots": null
-        },
-        {
-          "code": "AVGO US",
-          "name": "BROADCOM INC",
-          "shares": 84680,
-          "weight": "3.89%",
-          "lot_size": null,
-          "reported_quantity": 84680.0,
-          "quantity_unit": "股",
-          "previous_shares": 73720,
-          "delta_shares": 10960,
-          "delta_lots": null
-        },
-        {
-          "code": "STX US",
-          "name": "SEAGATE TECHNOLOGY HOLDINGS",
-          "shares": 0,
-          "weight": "0.67%",
-          "lot_size": null,
-          "reported_quantity": 10440.0,
-          "quantity_unit": "股",
-          "previous_shares": 10440,
-          "delta_shares": -10440,
-          "delta_lots": null
-        },
-        {
-          "code": "OKTA US",
-          "name": "OKTA INC",
-          "shares": 70844,
-          "weight": "1.84%",
-          "lot_size": null,
-          "reported_quantity": 70844.0,
-          "quantity_unit": "股",
-          "previous_shares": 61044,
-          "delta_shares": 9800,
-          "delta_lots": null
-        },
-        {
-          "code": "PANW US",
-          "name": "PALO ALTO NETWORKS INC",
-          "shares": 94440,
-          "weight": "5.37%",
-          "lot_size": null,
-          "reported_quantity": 94440.0,
-          "quantity_unit": "股",
-          "previous_shares": 85720,
-          "delta_shares": 8720,
-          "delta_lots": null
-        },
-        {
-          "code": "APP US",
-          "name": "APPLOVIN CORP-CLASS A",
-          "shares": 70480,
-          "weight": "4.02%",
-          "lot_size": null,
-          "reported_quantity": 70480.0,
-          "quantity_unit": "股",
-          "previous_shares": 61920,
-          "delta_shares": 8560,
-          "delta_lots": null
-        },
-        {
-          "code": "CSCO US",
-          "name": "CISCO SYSTEMS INC",
-          "shares": 73800,
-          "weight": "1.16%",
-          "lot_size": null,
-          "reported_quantity": 73800.0,
-          "quantity_unit": "股",
-          "previous_shares": 67200,
-          "delta_shares": 6600,
-          "delta_lots": null
-        }
-      ]
     }
   ],
-  "previous_date": "20261224",
+  "previous_date": "20261228",
   "official_url": "https://www.twse.com.tw/zh/products/securities/etf/products/active-list.html",
   "holdings": [
     {
       "code": "ANT US",
       "name": "ANTHROPIC PBC-CL A",
       "shares": 387800,
-      "weight": "7.37%",
+      "weight": "7.17%",
       "lot_size": null,
       "reported_quantity": 387800.0,
       "quantity_unit": "股"
@@ -1053,7 +801,7 @@
       "code": "META US",
       "name": "META PLATFORMS INC-CLASS A",
       "shares": 77800,
-      "weight": "6.99%",
+      "weight": "6.91%",
       "lot_size": null,
       "reported_quantity": 77800.0,
       "quantity_unit": "股"
@@ -1062,34 +810,34 @@
       "code": "PLTR US",
       "name": "PALANTIR TECHNOLOGIES INC-A",
       "shares": 230642,
-      "weight": "5.88%",
+      "weight": "5.92%",
       "lot_size": null,
       "reported_quantity": 230642.0,
-      "quantity_unit": "股"
-    },
-    {
-      "code": "NET US",
-      "name": "CLOUDFLARE INC - CLASS A",
-      "shares": 119820,
-      "weight": "5.82%",
-      "lot_size": null,
-      "reported_quantity": 119820.0,
       "quantity_unit": "股"
     },
     {
       "code": "PANW US",
       "name": "PALO ALTO NETWORKS INC",
       "shares": 94440,
-      "weight": "5.82%",
+      "weight": "5.9%",
       "lot_size": null,
       "reported_quantity": 94440.0,
+      "quantity_unit": "股"
+    },
+    {
+      "code": "NET US",
+      "name": "CLOUDFLARE INC - CLASS A",
+      "shares": 119820,
+      "weight": "5.86%",
+      "lot_size": null,
+      "reported_quantity": 119820.0,
       "quantity_unit": "股"
     },
     {
       "code": "GOOGL US",
       "name": "ALPHABET INC-CL A",
       "shares": 159480,
-      "weight": "5.7%",
+      "weight": "5.6%",
       "lot_size": null,
       "reported_quantity": 159480.0,
       "quantity_unit": "股"
@@ -1098,7 +846,7 @@
       "code": "APP US",
       "name": "APPLOVIN CORP-CLASS A",
       "shares": 81120,
-      "weight": "4.99%",
+      "weight": "4.93%",
       "lot_size": null,
       "reported_quantity": 81120.0,
       "quantity_unit": "股"
@@ -1107,7 +855,7 @@
       "code": "CRWD US",
       "name": "CROWDSTRIKE HOLDINGS INC - A",
       "shares": 147063,
-      "weight": "4.7%",
+      "weight": "4.76%",
       "lot_size": null,
       "reported_quantity": 147063.0,
       "quantity_unit": "股"
@@ -1116,7 +864,7 @@
       "code": "BE US",
       "name": "BLOOM ENERGY CORP- A",
       "shares": 177407,
-      "weight": "4.68%",
+      "weight": "4.55%",
       "lot_size": null,
       "reported_quantity": 177407.0,
       "quantity_unit": "股"
@@ -1125,7 +873,7 @@
       "code": "AVGO US",
       "name": "BROADCOM INC",
       "shares": 84680,
-      "weight": "4.22%",
+      "weight": "4.15%",
       "lot_size": null,
       "reported_quantity": 84680.0,
       "quantity_unit": "股"
@@ -1134,7 +882,7 @@
       "code": "AMZN US",
       "name": "AMAZON.COM INC",
       "shares": 118980,
-      "weight": "4.02%",
+      "weight": "4.01%",
       "lot_size": null,
       "reported_quantity": 118980.0,
       "quantity_unit": "股"
@@ -1143,7 +891,7 @@
       "code": "ANET US",
       "name": "ARISTA NETWORKS INC",
       "shares": 119300,
-      "weight": "3.45%",
+      "weight": "3.42%",
       "lot_size": null,
       "reported_quantity": 119300.0,
       "quantity_unit": "股"
@@ -1152,7 +900,7 @@
       "code": "2330",
       "name": "台積電",
       "shares": 385000,
-      "weight": "3.04%",
+      "weight": "3.07%",
       "lot_size": 1000,
       "reported_quantity": 385000.0,
       "quantity_unit": "股"
@@ -1160,17 +908,17 @@
     {
       "code": "RBLX US",
       "name": "ROBLOX CORP -CLASS A",
-      "shares": 279100,
-      "weight": "2.7%",
+      "shares": 310100,
+      "weight": "3.01%",
       "lot_size": null,
-      "reported_quantity": 279100.0,
+      "reported_quantity": 310100.0,
       "quantity_unit": "股"
     },
     {
       "code": "SHOP US",
       "name": "SHOPIFY INC - CLASS A",
       "shares": 123600,
-      "weight": "2.67%",
+      "weight": "2.7%",
       "lot_size": null,
       "reported_quantity": 123600.0,
       "quantity_unit": "股"
@@ -1179,7 +927,7 @@
       "code": "NTSK US",
       "name": "NETSKOPE INC-CL A",
       "shares": 521700,
-      "weight": "2.6%",
+      "weight": "2.66%",
       "lot_size": null,
       "reported_quantity": 521700.0,
       "quantity_unit": "股"
@@ -1188,7 +936,7 @@
       "code": "OKTA US",
       "name": "OKTA INC",
       "shares": 88844,
-      "weight": "2.53%",
+      "weight": "2.65%",
       "lot_size": null,
       "reported_quantity": 88844.0,
       "quantity_unit": "股"
@@ -1197,7 +945,7 @@
       "code": "FROG US",
       "name": "JFROG LTD",
       "shares": 170308,
-      "weight": "2.44%",
+      "weight": "2.53%",
       "lot_size": null,
       "reported_quantity": 170308.0,
       "quantity_unit": "股"
@@ -1206,7 +954,7 @@
       "code": "MSFT US",
       "name": "MICROSOFT CORP",
       "shares": 36160,
-      "weight": "2.07%",
+      "weight": "2.05%",
       "lot_size": null,
       "reported_quantity": 36160.0,
       "quantity_unit": "股"
@@ -1215,7 +963,7 @@
       "code": "CSCO US",
       "name": "CISCO SYSTEMS INC",
       "shares": 117996,
-      "weight": "1.92%",
+      "weight": "1.96%",
       "lot_size": null,
       "reported_quantity": 117996.0,
       "quantity_unit": "股"
@@ -1224,7 +972,7 @@
       "code": "FFIV US",
       "name": "F5 INC",
       "shares": 31640,
-      "weight": "1.75%",
+      "weight": "1.78%",
       "lot_size": null,
       "reported_quantity": 31640.0,
       "quantity_unit": "股"
@@ -1239,37 +987,37 @@
       "quantity_unit": "股"
     },
     {
-      "code": "AMD US",
-      "name": "ADVANCED MICRO DEVICES",
-      "shares": 18099,
-      "weight": "1.08%",
+      "code": "U US",
+      "name": "UNITY SOFTWARE INC",
+      "shares": 199600,
+      "weight": "1.31%",
       "lot_size": null,
-      "reported_quantity": 18099.0,
+      "reported_quantity": 199600.0,
       "quantity_unit": "股"
     },
     {
       "code": "2454",
       "name": "聯發科",
       "shares": 81000,
-      "weight": "1.05%",
+      "weight": "1.11%",
       "lot_size": 1000,
       "reported_quantity": 81000.0,
       "quantity_unit": "股"
     },
     {
-      "code": "U US",
-      "name": "UNITY SOFTWARE INC",
-      "shares": 154400,
-      "weight": "1.02%",
+      "code": "AMD US",
+      "name": "ADVANCED MICRO DEVICES",
+      "shares": 18099,
+      "weight": "1.06%",
       "lot_size": null,
-      "reported_quantity": 154400.0,
+      "reported_quantity": 18099.0,
       "quantity_unit": "股"
     },
     {
       "code": "ZS US",
       "name": "ZSCALER INC",
       "shares": 28400,
-      "weight": "1.01%",
+      "weight": "1.03%",
       "lot_size": null,
       "reported_quantity": 28400.0,
       "quantity_unit": "股"
@@ -1278,7 +1026,7 @@
       "code": "6324 JP",
       "name": "HARMONIC DRIVE SYSTEMS INC",
       "shares": 163600,
-      "weight": "0.84%",
+      "weight": "0.88%",
       "lot_size": null,
       "reported_quantity": 163600.0,
       "quantity_unit": "股"
@@ -1287,16 +1035,25 @@
       "code": "8996",
       "name": "高力",
       "shares": 184000,
-      "weight": "0.78%",
+      "weight": "0.85%",
       "lot_size": 1000,
       "reported_quantity": 184000.0,
+      "quantity_unit": "股"
+    },
+    {
+      "code": "CBRS US",
+      "name": "CEREBRAS SYSTEMS INC - A",
+      "shares": 45600,
+      "weight": "0.67%",
+      "lot_size": null,
+      "reported_quantity": 45600.0,
       "quantity_unit": "股"
     },
     {
       "code": "6787 JP",
       "name": "MEIKO ELECTRONICS CO LTD",
       "shares": 69400,
-      "weight": "0.55%",
+      "weight": "0.58%",
       "lot_size": null,
       "reported_quantity": 69400.0,
       "quantity_unit": "股"
@@ -1305,7 +1062,7 @@
       "code": "3443",
       "name": "創意",
       "shares": 22000,
-      "weight": "0.49%",
+      "weight": "0.54%",
       "lot_size": 1000,
       "reported_quantity": 22000.0,
       "quantity_unit": "股"
@@ -1322,93 +1079,45 @@
   ],
   "changes": [
     {
-      "code": "8996",
-      "name": "高力",
-      "shares": 184000,
-      "weight": "0.78%",
-      "lot_size": 1000,
-      "reported_quantity": 184000.0,
-      "quantity_unit": "股",
-      "previous_shares": 306000,
-      "delta_shares": -122000,
-      "delta_lots": -122.0
-    },
-    {
-      "code": "2330",
-      "name": "台積電",
-      "shares": 385000,
-      "weight": "3.04%",
-      "lot_size": 1000,
-      "reported_quantity": 385000.0,
-      "quantity_unit": "股",
-      "previous_shares": 451000,
-      "delta_shares": -66000,
-      "delta_lots": -66.0
-    },
-    {
-      "code": "SMTC US",
-      "name": "SEMTECH CORP",
-      "shares": 0,
-      "weight": "0.9%",
+      "code": "CBRS US",
+      "name": "CEREBRAS SYSTEMS INC - A",
+      "shares": 45600,
+      "weight": "0.67%",
       "lot_size": null,
-      "reported_quantity": 65800.0,
+      "reported_quantity": 45600.0,
       "quantity_unit": "股",
-      "previous_shares": 65800,
-      "delta_shares": -65800,
-      "delta_lots": null
-    },
-    {
-      "code": "ANET US",
-      "name": "ARISTA NETWORKS INC",
-      "shares": 119300,
-      "weight": "3.45%",
-      "lot_size": null,
-      "reported_quantity": 119300.0,
-      "quantity_unit": "股",
-      "previous_shares": 154100,
-      "delta_shares": -34800,
-      "delta_lots": null
-    },
-    {
-      "code": "3443",
-      "name": "創意",
-      "shares": 22000,
-      "weight": "0.49%",
-      "lot_size": 1000,
-      "reported_quantity": 22000.0,
-      "quantity_unit": "股",
-      "previous_shares": 45000,
-      "delta_shares": -23000,
-      "delta_lots": -23.0
-    },
-    {
-      "code": "AMD US",
-      "name": "ADVANCED MICRO DEVICES",
-      "shares": 18099,
-      "weight": "1.08%",
-      "lot_size": null,
-      "reported_quantity": 18099.0,
-      "quantity_unit": "股",
-      "previous_shares": 29979,
-      "delta_shares": -11880,
+      "previous_shares": 0,
+      "delta_shares": 45600,
       "delta_lots": null
     },
     {
       "code": "U US",
       "name": "UNITY SOFTWARE INC",
-      "shares": 154400,
-      "weight": "1.02%",
+      "shares": 199600,
+      "weight": "1.31%",
       "lot_size": null,
-      "reported_quantity": 154400.0,
+      "reported_quantity": 199600.0,
       "quantity_unit": "股",
-      "previous_shares": 151100,
-      "delta_shares": 3300,
+      "previous_shares": 154400,
+      "delta_shares": 45200,
+      "delta_lots": null
+    },
+    {
+      "code": "RBLX US",
+      "name": "ROBLOX CORP -CLASS A",
+      "shares": 310100,
+      "weight": "3.01%",
+      "lot_size": null,
+      "reported_quantity": 310100.0,
+      "quantity_unit": "股",
+      "previous_shares": 279100,
+      "delta_shares": 31000,
       "delta_lots": null
     }
   ],
   "comparable": true,
-  "added_shares": 3300,
-  "reduced_shares": 323480,
+  "added_shares": 121800,
+  "reduced_shares": 0,
   "comparison_note": "持股快照差異不是實際成交紀錄，可能包含申贖、分割或資料修正；海外持股不換算台股張數。",
   "profit_note": "基金及成分股實際買進成本未提供，無法由持股快照計算基金目前獲利。可另外輸入個人持倉成本試算。"
 }

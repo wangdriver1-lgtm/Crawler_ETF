@@ -1,7 +1,7 @@
 {
   "code": "00985A",
   "name": "主動野村台灣50",
-  "asof": "20261230",
+  "asof": "20261231",
   "data_status": "fresh",
   "source_kind": "official",
   "source_name": "投信官方持股頁",
@@ -9,6 +9,134 @@
   "date_basis": "crawl_date",
   "unchanged": false,
   "history": [
+    {
+      "date": "20261231",
+      "previous_date": "20261230",
+      "status": "changed",
+      "comparable": true,
+      "changes": [
+        {
+          "code": "4938",
+          "name": "和碩聯合科技",
+          "shares": 3347000,
+          "weight": "",
+          "lot_size": 1000,
+          "reported_quantity": null,
+          "quantity_unit": null,
+          "previous_shares": 0,
+          "delta_shares": 3347000,
+          "delta_lots": 3347.0
+        },
+        {
+          "code": "1605",
+          "name": "華新麗華",
+          "shares": 10864000,
+          "weight": "",
+          "lot_size": 1000,
+          "reported_quantity": null,
+          "quantity_unit": null,
+          "previous_shares": 8295000,
+          "delta_shares": 2569000,
+          "delta_lots": 2569.0
+        },
+        {
+          "code": "2353",
+          "name": "宏碁",
+          "shares": 11656000,
+          "weight": "",
+          "lot_size": 1000,
+          "reported_quantity": null,
+          "quantity_unit": null,
+          "previous_shares": 9877000,
+          "delta_shares": 1779000,
+          "delta_lots": 1779.0
+        },
+        {
+          "code": "3702",
+          "name": "大聯大控股",
+          "shares": 2153000,
+          "weight": "",
+          "lot_size": 1000,
+          "reported_quantity": null,
+          "quantity_unit": null,
+          "previous_shares": 3839000,
+          "delta_shares": -1686000,
+          "delta_lots": -1686.0
+        },
+        {
+          "code": "3036",
+          "name": "文曄科技",
+          "shares": 2661000,
+          "weight": "",
+          "lot_size": 1000,
+          "reported_quantity": null,
+          "quantity_unit": null,
+          "previous_shares": 3618000,
+          "delta_shares": -957000,
+          "delta_lots": -957.0
+        },
+        {
+          "code": "2327",
+          "name": "國巨",
+          "shares": 1842000,
+          "weight": "",
+          "lot_size": 1000,
+          "reported_quantity": null,
+          "quantity_unit": null,
+          "previous_shares": 1334000,
+          "delta_shares": 508000,
+          "delta_lots": 508.0
+        },
+        {
+          "code": "3711",
+          "name": "日月光投資控股",
+          "shares": 1444000,
+          "weight": "",
+          "lot_size": 1000,
+          "reported_quantity": null,
+          "quantity_unit": null,
+          "previous_shares": 1889000,
+          "delta_shares": -445000,
+          "delta_lots": -445.0
+        },
+        {
+          "code": "6488",
+          "name": "環球晶圓",
+          "shares": 1050000,
+          "weight": "",
+          "lot_size": 1000,
+          "reported_quantity": null,
+          "quantity_unit": null,
+          "previous_shares": 689000,
+          "delta_shares": 361000,
+          "delta_lots": 361.0
+        },
+        {
+          "code": "2376",
+          "name": "技嘉科技",
+          "shares": 2218000,
+          "weight": "",
+          "lot_size": 1000,
+          "reported_quantity": null,
+          "quantity_unit": null,
+          "previous_shares": 2129000,
+          "delta_shares": 89000,
+          "delta_lots": 89.0
+        },
+        {
+          "code": "6446",
+          "name": "藥華醫藥",
+          "shares": 0,
+          "weight": "",
+          "lot_size": 1000,
+          "reported_quantity": null,
+          "quantity_unit": null,
+          "previous_shares": 84000,
+          "delta_shares": -84000,
+          "delta_lots": -84.0
+        }
+      ]
+    },
     {
       "date": "20261230",
       "previous_date": "20261229",
@@ -326,16 +454,9 @@
       "status": "unchanged",
       "comparable": false,
       "changes": []
-    },
-    {
-      "date": "20261221",
-      "previous_date": "20261220",
-      "status": "unchanged",
-      "comparable": false,
-      "changes": []
     }
   ],
-  "previous_date": "20261229",
+  "previous_date": "20261230",
   "official_url": "https://www.nomurafunds.com.tw/ETFWEB/product-description?fundNo=00985A&tab=Shareholding",
   "holdings": [
     {
@@ -357,45 +478,9 @@
       "quantity_unit": null
     },
     {
-      "code": "3711",
-      "name": "日月光投資控股",
-      "shares": 1889000,
-      "weight": "",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null
-    },
-    {
       "code": "3189",
       "name": "景碩科技",
       "shares": 2368000,
-      "weight": "",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null
-    },
-    {
-      "code": "2383",
-      "name": "台光電子材料",
-      "shares": 236000,
-      "weight": "",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null
-    },
-    {
-      "code": "3036",
-      "name": "文曄科技",
-      "shares": 3618000,
-      "weight": "",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null
-    },
-    {
-      "code": "8046",
-      "name": "南亞電路板",
-      "shares": 1582000,
       "weight": "",
       "lot_size": 1000,
       "reported_quantity": null,
@@ -411,9 +496,36 @@
       "quantity_unit": null
     },
     {
+      "code": "2383",
+      "name": "台光電子材料",
+      "shares": 236000,
+      "weight": "",
+      "lot_size": 1000,
+      "reported_quantity": null,
+      "quantity_unit": null
+    },
+    {
+      "code": "8046",
+      "name": "南亞電路板",
+      "shares": 1582000,
+      "weight": "",
+      "lot_size": 1000,
+      "reported_quantity": null,
+      "quantity_unit": null
+    },
+    {
       "code": "2059",
       "name": "川湖科技",
       "shares": 121000,
+      "weight": "",
+      "lot_size": 1000,
+      "reported_quantity": null,
+      "quantity_unit": null
+    },
+    {
+      "code": "3711",
+      "name": "日月光投資控股",
+      "shares": 1444000,
       "weight": "",
       "lot_size": 1000,
       "reported_quantity": null,
@@ -474,6 +586,33 @@
       "quantity_unit": null
     },
     {
+      "code": "2327",
+      "name": "國巨",
+      "shares": 1842000,
+      "weight": "",
+      "lot_size": 1000,
+      "reported_quantity": null,
+      "quantity_unit": null
+    },
+    {
+      "code": "6488",
+      "name": "環球晶圓",
+      "shares": 1050000,
+      "weight": "",
+      "lot_size": 1000,
+      "reported_quantity": null,
+      "quantity_unit": null
+    },
+    {
+      "code": "2376",
+      "name": "技嘉科技",
+      "shares": 2218000,
+      "weight": "",
+      "lot_size": 1000,
+      "reported_quantity": null,
+      "quantity_unit": null
+    },
+    {
       "code": "3017",
       "name": "奇鋐科技",
       "shares": 226000,
@@ -483,9 +622,9 @@
       "quantity_unit": null
     },
     {
-      "code": "2376",
-      "name": "技嘉科技",
-      "shares": 2129000,
+      "code": "3036",
+      "name": "文曄科技",
+      "shares": 2661000,
       "weight": "",
       "lot_size": 1000,
       "reported_quantity": null,
@@ -510,15 +649,6 @@
       "quantity_unit": null
     },
     {
-      "code": "7769",
-      "name": "鴻勁精密",
-      "shares": 191000,
-      "weight": "",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null
-    },
-    {
       "code": "2454",
       "name": "聯發科技",
       "shares": 132000,
@@ -528,9 +658,9 @@
       "quantity_unit": null
     },
     {
-      "code": "2317",
-      "name": "鴻海精密工業",
-      "shares": 2047000,
+      "code": "7769",
+      "name": "鴻勁精密",
+      "shares": 191000,
       "weight": "",
       "lot_size": 1000,
       "reported_quantity": null,
@@ -546,18 +676,18 @@
       "quantity_unit": null
     },
     {
-      "code": "1802",
-      "name": "台灣玻璃工業",
-      "shares": 8854000,
+      "code": "2317",
+      "name": "鴻海精密工業",
+      "shares": 2047000,
       "weight": "",
       "lot_size": 1000,
       "reported_quantity": null,
       "quantity_unit": null
     },
     {
-      "code": "2327",
-      "name": "國巨",
-      "shares": 1334000,
+      "code": "1802",
+      "name": "台灣玻璃工業",
+      "shares": 8854000,
       "weight": "",
       "lot_size": 1000,
       "reported_quantity": null,
@@ -576,15 +706,6 @@
       "code": "2368",
       "name": "金像電子（股）公司",
       "shares": 643000,
-      "weight": "",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null
-    },
-    {
-      "code": "6488",
-      "name": "環球晶圓",
-      "shares": 689000,
       "weight": "",
       "lot_size": 1000,
       "reported_quantity": null,
@@ -618,9 +739,9 @@
       "quantity_unit": null
     },
     {
-      "code": "3702",
-      "name": "大聯大控股",
-      "shares": 3839000,
+      "code": "2353",
+      "name": "宏碁",
+      "shares": 11656000,
       "weight": "",
       "lot_size": 1000,
       "reported_quantity": null,
@@ -645,9 +766,18 @@
       "quantity_unit": null
     },
     {
-      "code": "2353",
-      "name": "宏碁",
-      "shares": 9877000,
+      "code": "1605",
+      "name": "華新麗華",
+      "shares": 10864000,
+      "weight": "",
+      "lot_size": 1000,
+      "reported_quantity": null,
+      "quantity_unit": null
+    },
+    {
+      "code": "4938",
+      "name": "和碩聯合科技",
+      "shares": 3347000,
       "weight": "",
       "lot_size": 1000,
       "reported_quantity": null,
@@ -672,18 +802,18 @@
       "quantity_unit": null
     },
     {
-      "code": "1605",
-      "name": "華新麗華",
-      "shares": 8295000,
+      "code": "2408",
+      "name": "南亞科技",
+      "shares": 726000,
       "weight": "",
       "lot_size": 1000,
       "reported_quantity": null,
       "quantity_unit": null
     },
     {
-      "code": "2408",
-      "name": "南亞科技",
-      "shares": 726000,
+      "code": "3702",
+      "name": "大聯大控股",
+      "shares": 2153000,
       "weight": "",
       "lot_size": 1000,
       "reported_quantity": null,
@@ -702,15 +832,6 @@
       "code": "3491",
       "name": "昇達科技",
       "shares": 93000,
-      "weight": "",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null
-    },
-    {
-      "code": "6446",
-      "name": "藥華醫藥",
-      "shares": 84000,
       "weight": "",
       "lot_size": 1000,
       "reported_quantity": null,
@@ -791,93 +912,129 @@
   ],
   "changes": [
     {
-      "code": "2353",
-      "name": "宏碁",
-      "shares": 9877000,
+      "code": "4938",
+      "name": "和碩聯合科技",
+      "shares": 3347000,
       "weight": "",
       "lot_size": 1000,
       "reported_quantity": null,
       "quantity_unit": null,
       "previous_shares": 0,
-      "delta_shares": 9877000,
-      "delta_lots": 9877.0
+      "delta_shares": 3347000,
+      "delta_lots": 3347.0
+    },
+    {
+      "code": "1605",
+      "name": "華新麗華",
+      "shares": 10864000,
+      "weight": "",
+      "lot_size": 1000,
+      "reported_quantity": null,
+      "quantity_unit": null,
+      "previous_shares": 8295000,
+      "delta_shares": 2569000,
+      "delta_lots": 2569.0
+    },
+    {
+      "code": "2353",
+      "name": "宏碁",
+      "shares": 11656000,
+      "weight": "",
+      "lot_size": 1000,
+      "reported_quantity": null,
+      "quantity_unit": null,
+      "previous_shares": 9877000,
+      "delta_shares": 1779000,
+      "delta_lots": 1779.0
     },
     {
       "code": "3702",
       "name": "大聯大控股",
-      "shares": 3839000,
+      "shares": 2153000,
       "weight": "",
       "lot_size": 1000,
       "reported_quantity": null,
       "quantity_unit": null,
-      "previous_shares": 5459000,
-      "delta_shares": -1620000,
-      "delta_lots": -1620.0
+      "previous_shares": 3839000,
+      "delta_shares": -1686000,
+      "delta_lots": -1686.0
     },
     {
-      "code": "8046",
-      "name": "南亞電路板",
-      "shares": 1582000,
+      "code": "3036",
+      "name": "文曄科技",
+      "shares": 2661000,
       "weight": "",
       "lot_size": 1000,
       "reported_quantity": null,
       "quantity_unit": null,
-      "previous_shares": 558000,
-      "delta_shares": 1024000,
-      "delta_lots": 1024.0
+      "previous_shares": 3618000,
+      "delta_shares": -957000,
+      "delta_lots": -957.0
     },
     {
-      "code": "3189",
-      "name": "景碩科技",
-      "shares": 2368000,
+      "code": "2327",
+      "name": "國巨",
+      "shares": 1842000,
       "weight": "",
       "lot_size": 1000,
       "reported_quantity": null,
       "quantity_unit": null,
-      "previous_shares": 1563000,
-      "delta_shares": 805000,
-      "delta_lots": 805.0
+      "previous_shares": 1334000,
+      "delta_shares": 508000,
+      "delta_lots": 508.0
     },
     {
-      "code": "2027",
-      "name": "大成不銹鋼工業",
+      "code": "3711",
+      "name": "日月光投資控股",
+      "shares": 1444000,
+      "weight": "",
+      "lot_size": 1000,
+      "reported_quantity": null,
+      "quantity_unit": null,
+      "previous_shares": 1889000,
+      "delta_shares": -445000,
+      "delta_lots": -445.0
+    },
+    {
+      "code": "6488",
+      "name": "環球晶圓",
+      "shares": 1050000,
+      "weight": "",
+      "lot_size": 1000,
+      "reported_quantity": null,
+      "quantity_unit": null,
+      "previous_shares": 689000,
+      "delta_shares": 361000,
+      "delta_lots": 361.0
+    },
+    {
+      "code": "2376",
+      "name": "技嘉科技",
+      "shares": 2218000,
+      "weight": "",
+      "lot_size": 1000,
+      "reported_quantity": null,
+      "quantity_unit": null,
+      "previous_shares": 2129000,
+      "delta_shares": 89000,
+      "delta_lots": 89.0
+    },
+    {
+      "code": "6446",
+      "name": "藥華醫藥",
       "shares": 0,
       "weight": "",
       "lot_size": 1000,
       "reported_quantity": null,
       "quantity_unit": null,
-      "previous_shares": 249000,
-      "delta_shares": -249000,
-      "delta_lots": -249.0
-    },
-    {
-      "code": "3665",
-      "name": "貿聯控股（BizLink Holding In",
-      "shares": 520000,
-      "weight": "",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null,
-      "previous_shares": 354000,
-      "delta_shares": 166000,
-      "delta_lots": 166.0
-    },
-    {
-      "code": "3036",
-      "name": "文曄科技",
-      "shares": 3618000,
-      "weight": "",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null,
-      "previous_shares": 3701000,
-      "delta_shares": -83000,
-      "delta_lots": -83.0
+      "previous_shares": 84000,
+      "delta_shares": -84000,
+      "delta_lots": -84.0
     }
   ],
   "comparable": true,
-  "added_shares": 11872000,
-  "reduced_shares": 1952000,
+  "added_shares": 8653000,
+  "reduced_shares": 3172000,
   "comparison_note": "持股快照差異不是實際成交紀錄，可能包含申贖、分割或資料修正；海外持股不換算台股張數。",
   "profit_note": "基金及成分股實際買進成本未提供，無法由持股快照計算基金目前獲利。可另外輸入個人持倉成本試算。"
 }
