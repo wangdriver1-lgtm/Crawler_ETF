@@ -1,7 +1,7 @@
 {
   "code": "00983A",
   "name": "主動中信ARK創新",
-  "asof": "20261229",
+  "asof": "20261230",
   "data_status": "fresh",
   "source_kind": "backup",
   "source_name": "ETF資訊網（公開持股備援）",
@@ -9,6 +9,50 @@
   "date_basis": "source",
   "unchanged": false,
   "history": [
+    {
+      "date": "20261230",
+      "previous_date": "20261229",
+      "status": "changed",
+      "comparable": true,
+      "changes": [
+        {
+          "code": "RXRX US",
+          "name": "利可迅生技公司",
+          "shares": 46808,
+          "weight": "0.58%",
+          "lot_size": null,
+          "reported_quantity": 46808.0,
+          "quantity_unit": "股",
+          "previous_shares": 72553,
+          "delta_shares": -25745,
+          "delta_lots": null
+        },
+        {
+          "code": "SHOP US",
+          "name": "Shopify公司",
+          "shares": 7472,
+          "weight": "5.59%",
+          "lot_size": null,
+          "reported_quantity": 7472.0,
+          "quantity_unit": "股",
+          "previous_shares": 7686,
+          "delta_shares": -214,
+          "delta_lots": null
+        },
+        {
+          "code": "SPCX US",
+          "name": "太空探索科技公司",
+          "shares": 13757,
+          "weight": "8.85%",
+          "lot_size": null,
+          "reported_quantity": 13757.0,
+          "quantity_unit": "股",
+          "previous_shares": 13788,
+          "delta_shares": -31,
+          "delta_lots": null
+        }
+      ]
+    },
     {
       "date": "20261229",
       "previous_date": "20261228",
@@ -604,141 +648,25 @@
           "delta_lots": null
         }
       ]
-    },
-    {
-      "date": "20261215",
-      "previous_date": "20261214",
-      "status": "changed",
-      "comparable": true,
-      "changes": [
-        {
-          "code": "BEAM US",
-          "name": "光束治療公司",
-          "shares": 14034,
-          "weight": "1.7%",
-          "lot_size": null,
-          "reported_quantity": 14034.0,
-          "quantity_unit": "股",
-          "previous_shares": 15480,
-          "delta_shares": -1446,
-          "delta_lots": null
-        },
-        {
-          "code": "CRSP US",
-          "name": "CRISPR治療公司",
-          "shares": 11143,
-          "weight": "1.9%",
-          "lot_size": null,
-          "reported_quantity": 11143.0,
-          "quantity_unit": "股",
-          "previous_shares": 12194,
-          "delta_shares": -1051,
-          "delta_lots": null
-        },
-        {
-          "code": "ANT US",
-          "name": "Anthropic PBC",
-          "shares": 1867,
-          "weight": "1.04%",
-          "lot_size": null,
-          "reported_quantity": 1867.0,
-          "quantity_unit": "股",
-          "previous_shares": 1131,
-          "delta_shares": 736,
-          "delta_lots": null
-        },
-        {
-          "code": "RKLB US",
-          "name": "火箭實驗室美國公司",
-          "shares": 6879,
-          "weight": "1.7%",
-          "lot_size": null,
-          "reported_quantity": 6879.0,
-          "quantity_unit": "股",
-          "previous_shares": 6312,
-          "delta_shares": 567,
-          "delta_lots": null
-        },
-        {
-          "code": "CRWD US",
-          "name": "Crowdstrike控股公司",
-          "shares": 1014,
-          "weight": "1.02%",
-          "lot_size": null,
-          "reported_quantity": 1014.0,
-          "quantity_unit": "股",
-          "previous_shares": 1512,
-          "delta_shares": -498,
-          "delta_lots": null
-        },
-        {
-          "code": "TWST US",
-          "name": "Twist Bioscience Corp",
-          "shares": 6896,
-          "weight": "3.02%",
-          "lot_size": null,
-          "reported_quantity": 6896.0,
-          "quantity_unit": "股",
-          "previous_shares": 7108,
-          "delta_shares": -212,
-          "delta_lots": null
-        },
-        {
-          "code": "TSM US",
-          "name": "台積電",
-          "shares": 2117,
-          "weight": "2.91%",
-          "lot_size": null,
-          "reported_quantity": 2117.0,
-          "quantity_unit": "股",
-          "previous_shares": 1955,
-          "delta_shares": 162,
-          "delta_lots": null
-        },
-        {
-          "code": "SPCX US",
-          "name": "太空探索科技公司",
-          "shares": 14334,
-          "weight": "9.27%",
-          "lot_size": null,
-          "reported_quantity": 14334.0,
-          "quantity_unit": "股",
-          "previous_shares": 14491,
-          "delta_shares": -157,
-          "delta_lots": null
-        },
-        {
-          "code": "MSFT US",
-          "name": "微軟",
-          "shares": 2153,
-          "weight": "3.93%",
-          "lot_size": null,
-          "reported_quantity": 2153.0,
-          "quantity_unit": "股",
-          "previous_shares": 2229,
-          "delta_shares": -76,
-          "delta_lots": null
-        }
-      ]
     }
   ],
-  "previous_date": "20261228",
+  "previous_date": "20261229",
   "official_url": "https://www.twse.com.tw/zh/products/securities/etf/products/active-list.html",
   "holdings": [
     {
       "code": "SPCX US",
       "name": "太空探索科技公司",
-      "shares": 13788,
-      "weight": "9.01%",
+      "shares": 13757,
+      "weight": "8.85%",
       "lot_size": null,
-      "reported_quantity": 13788.0,
+      "reported_quantity": 13757.0,
       "quantity_unit": "股"
     },
     {
       "code": "TSLA US",
       "name": "特斯拉公司",
       "shares": 5342,
-      "weight": "8.69%",
+      "weight": "8.8%",
       "lot_size": null,
       "reported_quantity": 5342.0,
       "quantity_unit": "股"
@@ -746,17 +674,17 @@
     {
       "code": "SHOP US",
       "name": "Shopify公司",
-      "shares": 7686,
-      "weight": "5.77%",
+      "shares": 7472,
+      "weight": "5.59%",
       "lot_size": null,
-      "reported_quantity": 7686.0,
+      "reported_quantity": 7472.0,
       "quantity_unit": "股"
     },
     {
       "code": "AMZN US",
       "name": "亞馬遜公司",
       "shares": 4823,
-      "weight": "5.6%",
+      "weight": "5.58%",
       "lot_size": null,
       "reported_quantity": 4823.0,
       "quantity_unit": "股"
@@ -765,34 +693,34 @@
       "code": "META US",
       "name": "Meta平台公司",
       "shares": 1716,
-      "weight": "5.25%",
+      "weight": "5.15%",
       "lot_size": null,
       "reported_quantity": 1716.0,
-      "quantity_unit": "股"
-    },
-    {
-      "code": "AMD US",
-      "name": "超微半導體公司",
-      "shares": 2523,
-      "weight": "5.1%",
-      "lot_size": null,
-      "reported_quantity": 2523.0,
       "quantity_unit": "股"
     },
     {
       "code": "PLTR US",
       "name": "帕蘭提爾科技公司",
       "shares": 5649,
-      "weight": "4.99%",
+      "weight": "5.11%",
       "lot_size": null,
       "reported_quantity": 5649.0,
+      "quantity_unit": "股"
+    },
+    {
+      "code": "AMD US",
+      "name": "超微半導體公司",
+      "shares": 2523,
+      "weight": "5.08%",
+      "lot_size": null,
+      "reported_quantity": 2523.0,
       "quantity_unit": "股"
     },
     {
       "code": "TEM US",
       "name": "Tempus AI Inc",
       "shares": 16411,
-      "weight": "4.51%",
+      "weight": "4.52%",
       "lot_size": null,
       "reported_quantity": 16411.0,
       "quantity_unit": "股"
@@ -801,7 +729,7 @@
       "code": "TSM US",
       "name": "台積電",
       "shares": 2974,
-      "weight": "4.31%",
+      "weight": "4.32%",
       "lot_size": null,
       "reported_quantity": 2974.0,
       "quantity_unit": "股"
@@ -810,7 +738,7 @@
       "code": "MSFT US",
       "name": "微軟",
       "shares": 2153,
-      "weight": "4.21%",
+      "weight": "4.23%",
       "lot_size": null,
       "reported_quantity": 2153.0,
       "quantity_unit": "股"
@@ -819,7 +747,7 @@
       "code": "GOOG US",
       "name": "Alphabet公司 Class C",
       "shares": 3073,
-      "weight": "3.67%",
+      "weight": "3.64%",
       "lot_size": null,
       "reported_quantity": 3073.0,
       "quantity_unit": "股"
@@ -828,7 +756,7 @@
       "code": "TWST US",
       "name": "Twist Bioscience Corp",
       "shares": 6671,
-      "weight": "3.48%",
+      "weight": "3.41%",
       "lot_size": null,
       "reported_quantity": 6671.0,
       "quantity_unit": "股"
@@ -837,7 +765,7 @@
       "code": "NET US",
       "name": "Cloudflare公司",
       "shares": 1771,
-      "weight": "2.98%",
+      "weight": "3.14%",
       "lot_size": null,
       "reported_quantity": 1771.0,
       "quantity_unit": "股"
@@ -846,7 +774,7 @@
       "code": "TXG US",
       "name": "10X Genomics Inc",
       "shares": 9347,
-      "weight": "2.88%",
+      "weight": "2.86%",
       "lot_size": null,
       "reported_quantity": 9347.0,
       "quantity_unit": "股"
@@ -855,7 +783,7 @@
       "code": "ANT US",
       "name": "Anthropic PBC",
       "shares": 3835,
-      "weight": "2.44%",
+      "weight": "2.5%",
       "lot_size": null,
       "reported_quantity": 3835.0,
       "quantity_unit": "股"
@@ -864,7 +792,7 @@
       "code": "HOOD US",
       "name": "羅賓漢市場公司",
       "shares": 7037,
-      "weight": "2.15%",
+      "weight": "2.1%",
       "lot_size": null,
       "reported_quantity": 7037.0,
       "quantity_unit": "股"
@@ -873,7 +801,7 @@
       "code": "AVGO US",
       "name": "博通公司",
       "shares": 1216,
-      "weight": "2.05%",
+      "weight": "2.04%",
       "lot_size": null,
       "reported_quantity": 1216.0,
       "quantity_unit": "股"
@@ -882,7 +810,7 @@
       "code": "ESLT US",
       "name": "埃爾比系統公司",
       "shares": 535,
-      "weight": "1.9%",
+      "weight": "1.94%",
       "lot_size": null,
       "reported_quantity": 535.0,
       "quantity_unit": "股"
@@ -909,7 +837,7 @@
       "code": "BEAM US",
       "name": "光束治療公司",
       "shares": 10908,
-      "weight": "1.25%",
+      "weight": "1.23%",
       "lot_size": null,
       "reported_quantity": 10908.0,
       "quantity_unit": "股"
@@ -918,7 +846,7 @@
       "code": "CRWD US",
       "name": "Crowdstrike控股公司",
       "shares": 1014,
-      "weight": "1.13%",
+      "weight": "1.17%",
       "lot_size": null,
       "reported_quantity": 1014.0,
       "quantity_unit": "股"
@@ -927,7 +855,7 @@
       "code": "CRSP US",
       "name": "CRISPR治療公司",
       "shares": 6386,
-      "weight": "1.08%",
+      "weight": "1.06%",
       "lot_size": null,
       "reported_quantity": 6386.0,
       "quantity_unit": "股"
@@ -936,7 +864,7 @@
       "code": "NTRA US",
       "name": "那提拉公司",
       "shares": 806,
-      "weight": "1.05%",
+      "weight": "1.06%",
       "lot_size": null,
       "reported_quantity": 806.0,
       "quantity_unit": "股"
@@ -954,25 +882,16 @@
       "code": "HEI US",
       "name": "HEICO公司",
       "shares": 644,
-      "weight": "0.94%",
+      "weight": "0.95%",
       "lot_size": null,
       "reported_quantity": 644.0,
-      "quantity_unit": "股"
-    },
-    {
-      "code": "RXRX US",
-      "name": "利可迅生技公司",
-      "shares": 72553,
-      "weight": "0.93%",
-      "lot_size": null,
-      "reported_quantity": 72553.0,
       "quantity_unit": "股"
     },
     {
       "code": "BWXT US",
       "name": "BWX科技股份有限公司",
       "shares": 1437,
-      "weight": "0.85%",
+      "weight": "0.84%",
       "lot_size": null,
       "reported_quantity": 1437.0,
       "quantity_unit": "股"
@@ -981,34 +900,43 @@
       "code": "NTLA US",
       "name": "英特利亞治療公司",
       "shares": 18701,
-      "weight": "0.76%",
+      "weight": "0.75%",
       "lot_size": null,
       "reported_quantity": 18701.0,
-      "quantity_unit": "股"
-    },
-    {
-      "code": "GOOGL US",
-      "name": "Alphabet公司 Class A",
-      "shares": 509,
-      "weight": "0.62%",
-      "lot_size": null,
-      "reported_quantity": 509.0,
       "quantity_unit": "股"
     },
     {
       "code": "SNOW US",
       "name": "Snowflake公司",
       "shares": 476,
-      "weight": "0.61%",
+      "weight": "0.62%",
       "lot_size": null,
       "reported_quantity": 476.0,
+      "quantity_unit": "股"
+    },
+    {
+      "code": "GOOGL US",
+      "name": "Alphabet公司 Class A",
+      "shares": 509,
+      "weight": "0.61%",
+      "lot_size": null,
+      "reported_quantity": 509.0,
+      "quantity_unit": "股"
+    },
+    {
+      "code": "RXRX US",
+      "name": "利可迅生技公司",
+      "shares": 46808,
+      "weight": "0.58%",
+      "lot_size": null,
+      "reported_quantity": 46808.0,
       "quantity_unit": "股"
     },
     {
       "code": "BLSH US",
       "name": "Bullish",
       "shares": 5634,
-      "weight": "0.57%",
+      "weight": "0.55%",
       "lot_size": null,
       "reported_quantity": 5634.0,
       "quantity_unit": "股"
@@ -1026,7 +954,7 @@
       "code": "DE US",
       "name": "迪爾",
       "shares": 181,
-      "weight": "0.49%",
+      "weight": "0.48%",
       "lot_size": null,
       "reported_quantity": 181.0,
       "quantity_unit": "股"
@@ -1035,7 +963,7 @@
       "code": "WGS US",
       "name": "GeneDx控股公司",
       "shares": 2064,
-      "weight": "0.44%",
+      "weight": "0.43%",
       "lot_size": null,
       "reported_quantity": 2064.0,
       "quantity_unit": "股"
@@ -1044,16 +972,53 @@
       "code": "ABSI US",
       "name": "Absci公司",
       "shares": 8233,
-      "weight": "0.28%",
+      "weight": "0.27%",
       "lot_size": null,
       "reported_quantity": 8233.0,
       "quantity_unit": "股"
     }
   ],
-  "changes": [],
+  "changes": [
+    {
+      "code": "RXRX US",
+      "name": "利可迅生技公司",
+      "shares": 46808,
+      "weight": "0.58%",
+      "lot_size": null,
+      "reported_quantity": 46808.0,
+      "quantity_unit": "股",
+      "previous_shares": 72553,
+      "delta_shares": -25745,
+      "delta_lots": null
+    },
+    {
+      "code": "SHOP US",
+      "name": "Shopify公司",
+      "shares": 7472,
+      "weight": "5.59%",
+      "lot_size": null,
+      "reported_quantity": 7472.0,
+      "quantity_unit": "股",
+      "previous_shares": 7686,
+      "delta_shares": -214,
+      "delta_lots": null
+    },
+    {
+      "code": "SPCX US",
+      "name": "太空探索科技公司",
+      "shares": 13757,
+      "weight": "8.85%",
+      "lot_size": null,
+      "reported_quantity": 13757.0,
+      "quantity_unit": "股",
+      "previous_shares": 13788,
+      "delta_shares": -31,
+      "delta_lots": null
+    }
+  ],
   "comparable": true,
   "added_shares": 0,
-  "reduced_shares": 0,
+  "reduced_shares": 25990,
   "comparison_note": "持股快照差異不是實際成交紀錄，可能包含申贖、分割或資料修正；海外持股不換算台股張數。",
   "profit_note": "基金及成分股實際買進成本未提供，無法由持股快照計算基金目前獲利。可另外輸入個人持倉成本試算。"
 }

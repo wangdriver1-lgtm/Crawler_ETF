@@ -1,7 +1,7 @@
 {
   "code": "00980A",
   "name": "主動野村臺灣優選",
-  "asof": "20261231",
+  "asof": "20270101",
   "data_status": "fresh",
   "source_kind": "official",
   "source_name": "投信官方持股頁",
@@ -9,6 +9,13 @@
   "date_basis": "crawl_date",
   "unchanged": true,
   "history": [
+    {
+      "date": "20270101",
+      "previous_date": "20261231",
+      "status": "unchanged",
+      "comparable": false,
+      "changes": []
+    },
     {
       "date": "20261231",
       "previous_date": "20261230",
@@ -84,16 +91,9 @@
       "status": "unchanged",
       "comparable": false,
       "changes": []
-    },
-    {
-      "date": "20261222",
-      "previous_date": "20261221",
-      "status": "unchanged",
-      "comparable": false,
-      "changes": []
     }
   ],
-  "previous_date": "20261230",
+  "previous_date": "20261231",
   "official_url": "https://www.nomurafunds.com.tw/ETFWEB/product-description?fundNo=00980A&tab=Shareholding",
   "holdings": [
     {
@@ -223,18 +223,18 @@
       "quantity_unit": null
     },
     {
-      "code": "2408",
-      "name": "南亞科技",
-      "shares": 1028000,
+      "code": "3008",
+      "name": "大立光電",
+      "shares": 69000,
       "weight": "",
       "lot_size": 1000,
       "reported_quantity": null,
       "quantity_unit": null
     },
     {
-      "code": "3008",
-      "name": "大立光電",
-      "shares": 69000,
+      "code": "2408",
+      "name": "南亞科技",
+      "shares": 1028000,
       "weight": "",
       "lot_size": 1000,
       "reported_quantity": null,
@@ -286,15 +286,6 @@
       "quantity_unit": null
     },
     {
-      "code": "2344",
-      "name": "華邦電子",
-      "shares": 2057000,
-      "weight": "",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null
-    },
-    {
       "code": "5274",
       "name": "信驊科技",
       "shares": 21300,
@@ -304,18 +295,9 @@
       "quantity_unit": null
     },
     {
-      "code": "2303",
-      "name": "聯華電子",
-      "shares": 2279000,
-      "weight": "",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null
-    },
-    {
-      "code": "2376",
-      "name": "技嘉科技",
-      "shares": 739000,
+      "code": "2344",
+      "name": "華邦電子",
+      "shares": 2057000,
       "weight": "",
       "lot_size": 1000,
       "reported_quantity": null,
@@ -331,9 +313,36 @@
       "quantity_unit": null
     },
     {
+      "code": "2376",
+      "name": "技嘉科技",
+      "shares": 739000,
+      "weight": "",
+      "lot_size": 1000,
+      "reported_quantity": null,
+      "quantity_unit": null
+    },
+    {
+      "code": "2303",
+      "name": "聯華電子",
+      "shares": 2279000,
+      "weight": "",
+      "lot_size": 1000,
+      "reported_quantity": null,
+      "quantity_unit": null
+    },
+    {
       "code": "7769",
       "name": "鴻勁精密",
       "shares": 75000,
+      "weight": "",
+      "lot_size": 1000,
+      "reported_quantity": null,
+      "quantity_unit": null
+    },
+    {
+      "code": "2345",
+      "name": "智邦科技",
+      "shares": 100000,
       "weight": "",
       "lot_size": 1000,
       "reported_quantity": null,
@@ -352,15 +361,6 @@
       "code": "6274",
       "name": "台燿科技",
       "shares": 314000,
-      "weight": "",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null
-    },
-    {
-      "code": "2345",
-      "name": "智邦科技",
-      "shares": 100000,
       "weight": "",
       "lot_size": 1000,
       "reported_quantity": null,
@@ -412,18 +412,18 @@
       "quantity_unit": null
     },
     {
-      "code": "3026",
-      "name": "禾伸堂企業",
-      "shares": 381000,
+      "code": "8299",
+      "name": "群聯電子",
+      "shares": 66000,
       "weight": "",
       "lot_size": 1000,
       "reported_quantity": null,
       "quantity_unit": null
     },
     {
-      "code": "8299",
-      "name": "群聯電子",
-      "shares": 66000,
+      "code": "3026",
+      "name": "禾伸堂企業",
+      "shares": 381000,
       "weight": "",
       "lot_size": 1000,
       "reported_quantity": null,

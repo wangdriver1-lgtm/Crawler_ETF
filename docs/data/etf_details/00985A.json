@@ -1,14 +1,21 @@
 {
   "code": "00985A",
   "name": "主動野村台灣50",
-  "asof": "20261231",
+  "asof": "20270101",
   "data_status": "fresh",
   "source_kind": "official",
   "source_name": "投信官方持股頁",
   "source_url": "https://www.nomurafunds.com.tw/ETFWEB/product-description?fundNo=00985A&tab=Shareholding",
   "date_basis": "crawl_date",
-  "unchanged": false,
+  "unchanged": true,
   "history": [
+    {
+      "date": "20270101",
+      "previous_date": "20261231",
+      "status": "unchanged",
+      "comparable": false,
+      "changes": []
+    },
     {
       "date": "20261231",
       "previous_date": "20261230",
@@ -447,16 +454,9 @@
           "delta_lots": -135.0
         }
       ]
-    },
-    {
-      "date": "20261222",
-      "previous_date": "20261221",
-      "status": "unchanged",
-      "comparable": false,
-      "changes": []
     }
   ],
-  "previous_date": "20261230",
+  "previous_date": "20261231",
   "official_url": "https://www.nomurafunds.com.tw/ETFWEB/product-description?fundNo=00985A&tab=Shareholding",
   "holdings": [
     {
@@ -523,6 +523,15 @@
       "quantity_unit": null
     },
     {
+      "code": "6285",
+      "name": "啟碁科技",
+      "shares": 2587000,
+      "weight": "",
+      "lot_size": 1000,
+      "reported_quantity": null,
+      "quantity_unit": null
+    },
+    {
       "code": "3711",
       "name": "日月光投資控股",
       "shares": 1444000,
@@ -541,9 +550,9 @@
       "quantity_unit": null
     },
     {
-      "code": "6285",
-      "name": "啟碁科技",
-      "shares": 2587000,
+      "code": "2345",
+      "name": "智邦科技",
+      "shares": 367000,
       "weight": "",
       "lot_size": 1000,
       "reported_quantity": null,
@@ -568,18 +577,18 @@
       "quantity_unit": null
     },
     {
-      "code": "3665",
-      "name": "貿聯控股（BizLink Holding In",
-      "shares": 520000,
+      "code": "6488",
+      "name": "環球晶圓",
+      "shares": 1050000,
       "weight": "",
       "lot_size": 1000,
       "reported_quantity": null,
       "quantity_unit": null
     },
     {
-      "code": "2345",
-      "name": "智邦科技",
-      "shares": 367000,
+      "code": "3665",
+      "name": "貿聯控股（BizLink Holding In",
+      "shares": 520000,
       "weight": "",
       "lot_size": 1000,
       "reported_quantity": null,
@@ -595,18 +604,18 @@
       "quantity_unit": null
     },
     {
-      "code": "6488",
-      "name": "環球晶圓",
-      "shares": 1050000,
+      "code": "2376",
+      "name": "技嘉科技",
+      "shares": 2218000,
       "weight": "",
       "lot_size": 1000,
       "reported_quantity": null,
       "quantity_unit": null
     },
     {
-      "code": "2376",
-      "name": "技嘉科技",
-      "shares": 2218000,
+      "code": "1402",
+      "name": "遠東新世紀",
+      "shares": 20602000,
       "weight": "",
       "lot_size": 1000,
       "reported_quantity": null,
@@ -640,15 +649,6 @@
       "quantity_unit": null
     },
     {
-      "code": "1402",
-      "name": "遠東新世紀",
-      "shares": 20602000,
-      "weight": "",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null
-    },
-    {
       "code": "2454",
       "name": "聯發科技",
       "shares": 132000,
@@ -658,18 +658,18 @@
       "quantity_unit": null
     },
     {
-      "code": "7769",
-      "name": "鴻勁精密",
-      "shares": 191000,
+      "code": "3008",
+      "name": "大立光電",
+      "shares": 110000,
       "weight": "",
       "lot_size": 1000,
       "reported_quantity": null,
       "quantity_unit": null
     },
     {
-      "code": "3008",
-      "name": "大立光電",
-      "shares": 110000,
+      "code": "7769",
+      "name": "鴻勁精密",
+      "shares": 191000,
       "weight": "",
       "lot_size": 1000,
       "reported_quantity": null,
@@ -721,18 +721,18 @@
       "quantity_unit": null
     },
     {
-      "code": "6442",
-      "name": "光紅建聖",
-      "shares": 375000,
+      "code": "7750",
+      "name": "新代科技",
+      "shares": 231000,
       "weight": "",
       "lot_size": 1000,
       "reported_quantity": null,
       "quantity_unit": null
     },
     {
-      "code": "7750",
-      "name": "新代科技",
-      "shares": 231000,
+      "code": "6442",
+      "name": "光紅建聖",
+      "shares": 375000,
       "weight": "",
       "lot_size": 1000,
       "reported_quantity": null,
@@ -757,18 +757,18 @@
       "quantity_unit": null
     },
     {
-      "code": "8996",
-      "name": "高力熱處理工業",
-      "shares": 264000,
+      "code": "1605",
+      "name": "華新麗華",
+      "shares": 10864000,
       "weight": "",
       "lot_size": 1000,
       "reported_quantity": null,
       "quantity_unit": null
     },
     {
-      "code": "1605",
-      "name": "華新麗華",
-      "shares": 10864000,
+      "code": "8996",
+      "name": "高力熱處理工業",
+      "shares": 264000,
       "weight": "",
       "lot_size": 1000,
       "reported_quantity": null,
@@ -820,18 +820,18 @@
       "quantity_unit": null
     },
     {
-      "code": "3105",
-      "name": "穩懋半導體",
-      "shares": 247000,
+      "code": "3491",
+      "name": "昇達科技",
+      "shares": 93000,
       "weight": "",
       "lot_size": 1000,
       "reported_quantity": null,
       "quantity_unit": null
     },
     {
-      "code": "3491",
-      "name": "昇達科技",
-      "shares": 93000,
+      "code": "3105",
+      "name": "穩懋半導體",
+      "shares": 247000,
       "weight": "",
       "lot_size": 1000,
       "reported_quantity": null,
@@ -910,131 +910,10 @@
       "quantity_unit": null
     }
   ],
-  "changes": [
-    {
-      "code": "4938",
-      "name": "和碩聯合科技",
-      "shares": 3347000,
-      "weight": "",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null,
-      "previous_shares": 0,
-      "delta_shares": 3347000,
-      "delta_lots": 3347.0
-    },
-    {
-      "code": "1605",
-      "name": "華新麗華",
-      "shares": 10864000,
-      "weight": "",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null,
-      "previous_shares": 8295000,
-      "delta_shares": 2569000,
-      "delta_lots": 2569.0
-    },
-    {
-      "code": "2353",
-      "name": "宏碁",
-      "shares": 11656000,
-      "weight": "",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null,
-      "previous_shares": 9877000,
-      "delta_shares": 1779000,
-      "delta_lots": 1779.0
-    },
-    {
-      "code": "3702",
-      "name": "大聯大控股",
-      "shares": 2153000,
-      "weight": "",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null,
-      "previous_shares": 3839000,
-      "delta_shares": -1686000,
-      "delta_lots": -1686.0
-    },
-    {
-      "code": "3036",
-      "name": "文曄科技",
-      "shares": 2661000,
-      "weight": "",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null,
-      "previous_shares": 3618000,
-      "delta_shares": -957000,
-      "delta_lots": -957.0
-    },
-    {
-      "code": "2327",
-      "name": "國巨",
-      "shares": 1842000,
-      "weight": "",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null,
-      "previous_shares": 1334000,
-      "delta_shares": 508000,
-      "delta_lots": 508.0
-    },
-    {
-      "code": "3711",
-      "name": "日月光投資控股",
-      "shares": 1444000,
-      "weight": "",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null,
-      "previous_shares": 1889000,
-      "delta_shares": -445000,
-      "delta_lots": -445.0
-    },
-    {
-      "code": "6488",
-      "name": "環球晶圓",
-      "shares": 1050000,
-      "weight": "",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null,
-      "previous_shares": 689000,
-      "delta_shares": 361000,
-      "delta_lots": 361.0
-    },
-    {
-      "code": "2376",
-      "name": "技嘉科技",
-      "shares": 2218000,
-      "weight": "",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null,
-      "previous_shares": 2129000,
-      "delta_shares": 89000,
-      "delta_lots": 89.0
-    },
-    {
-      "code": "6446",
-      "name": "藥華醫藥",
-      "shares": 0,
-      "weight": "",
-      "lot_size": 1000,
-      "reported_quantity": null,
-      "quantity_unit": null,
-      "previous_shares": 84000,
-      "delta_shares": -84000,
-      "delta_lots": -84.0
-    }
-  ],
-  "comparable": true,
-  "added_shares": 8653000,
-  "reduced_shares": 3172000,
+  "changes": [],
+  "comparable": false,
+  "added_shares": null,
+  "reduced_shares": null,
   "comparison_note": "持股快照差異不是實際成交紀錄，可能包含申贖、分割或資料修正；海外持股不換算台股張數。",
   "profit_note": "基金及成分股實際買進成本未提供，無法由持股快照計算基金目前獲利。可另外輸入個人持倉成本試算。"
 }

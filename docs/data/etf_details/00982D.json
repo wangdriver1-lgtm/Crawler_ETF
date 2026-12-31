@@ -1,7 +1,7 @@
 {
   "code": "00982D",
   "name": "主動富邦動態入息",
-  "asof": "20261229",
+  "asof": "20261230",
   "data_status": "fresh",
   "source_kind": "backup",
   "source_name": "ETF資訊網（公開持股備援）",
@@ -9,6 +9,13 @@
   "date_basis": "issuer",
   "unchanged": false,
   "history": [
+    {
+      "date": "20261230",
+      "previous_date": "20261229",
+      "status": "unavailable",
+      "comparable": false,
+      "changes": []
+    },
     {
       "date": "20261229",
       "previous_date": "20261228",
@@ -71,23 +78,16 @@
       "status": "unavailable",
       "comparable": false,
       "changes": []
-    },
-    {
-      "date": "20261215",
-      "previous_date": "20261214",
-      "status": "unavailable",
-      "comparable": false,
-      "changes": []
     }
   ],
-  "previous_date": "20261228",
+  "previous_date": "20261229",
   "official_url": "https://www.twse.com.tw/zh/products/securities/etf/products/active-list.html",
   "holdings": [
     {
       "code": "US06738ECE32",
       "name": "BACR 7.437 11/02/33",
       "shares": null,
-      "weight": "3.4478%",
+      "weight": "3.4555%",
       "lot_size": null,
       "reported_quantity": 600000.0,
       "quantity_unit": "面額"
@@ -96,7 +96,7 @@
       "code": "US260543BY86",
       "name": "DOW 9.4 05/15/39",
       "shares": null,
-      "weight": "3.3359%",
+      "weight": "3.3308%",
       "lot_size": null,
       "reported_quantity": 500000.0,
       "quantity_unit": "面額"
@@ -105,7 +105,7 @@
       "code": "US743263AE50",
       "name": "DUK 7 3/4 03/01/31",
       "shares": null,
-      "weight": "3.1361%",
+      "weight": "3.142%",
       "lot_size": null,
       "reported_quantity": 540000.0,
       "quantity_unit": "面額"
@@ -114,7 +114,7 @@
       "code": "US03523TBF49",
       "name": "ABIBB 8.2 01/15/39",
       "shares": null,
-      "weight": "3.0874%",
+      "weight": "3.097%",
       "lot_size": null,
       "reported_quantity": 480000.0,
       "quantity_unit": "面額"
@@ -123,7 +123,7 @@
       "code": "US172967EW71",
       "name": "C 8 1/8 07/15/39",
       "shares": null,
-      "weight": "3.0852%",
+      "weight": "3.0878%",
       "lot_size": null,
       "reported_quantity": 490000.0,
       "quantity_unit": "面額"
@@ -132,7 +132,7 @@
       "code": "US37045VAL45",
       "name": "GM 6 3/4 04/01/46",
       "shares": null,
-      "weight": "3.0179%",
+      "weight": "3.0198%",
       "lot_size": null,
       "reported_quantity": 570000.0,
       "quantity_unit": "面額"
@@ -141,7 +141,7 @@
       "code": "US06849RAC60",
       "name": "ABXCN 7 1/2 09/15/38",
       "shares": null,
-      "weight": "2.9729%",
+      "weight": "2.9756%",
       "lot_size": null,
       "reported_quantity": 500000.0,
       "quantity_unit": "面額"
@@ -150,7 +150,7 @@
       "code": "US054989AD07",
       "name": "BATSLN 7.081 08/02/53",
       "shares": null,
-      "weight": "2.8147%",
+      "weight": "2.8125%",
       "lot_size": null,
       "reported_quantity": 500000.0,
       "quantity_unit": "面額"
@@ -159,7 +159,7 @@
       "code": "US25156PAD50",
       "name": "DT 9 1/4 06/01/32",
       "shares": null,
-      "weight": "2.7131%",
+      "weight": "2.7191%",
       "lot_size": null,
       "reported_quantity": 430000.0,
       "quantity_unit": "面額"
@@ -168,7 +168,7 @@
       "code": "US13645RAD61",
       "name": "CP 7 1/8 10/15/31",
       "shares": null,
-      "weight": "2.6497%",
+      "weight": "2.6547%",
       "lot_size": null,
       "reported_quantity": 460000.0,
       "quantity_unit": "面額"
@@ -177,7 +177,7 @@
       "code": "US24703TAK25",
       "name": "DELL 8.35 07/15/46",
       "shares": null,
-      "weight": "2.3615%",
+      "weight": "2.3581%",
       "lot_size": null,
       "reported_quantity": 380000.0,
       "quantity_unit": "面額"
@@ -186,7 +186,7 @@
       "code": "US406216AY74",
       "name": "HAL 7.45 09/15/39",
       "shares": null,
-      "weight": "2.317%",
+      "weight": "2.3193%",
       "lot_size": null,
       "reported_quantity": 390000.0,
       "quantity_unit": "面額"
@@ -195,7 +195,7 @@
       "code": "US36962G4B75",
       "name": "GE 6 7/8 01/10/39",
       "shares": null,
-      "weight": "2.295%",
+      "weight": "2.297%",
       "lot_size": null,
       "reported_quantity": 390000.0,
       "quantity_unit": "面額"
@@ -204,7 +204,7 @@
       "code": "US694308KH99",
       "name": "PCG 6 3/4 01/15/53",
       "shares": null,
-      "weight": "1.9959%",
+      "weight": "1.9941%",
       "lot_size": null,
       "reported_quantity": 380000.0,
       "quantity_unit": "面額"
@@ -213,7 +213,7 @@
       "code": "US013716AQ81",
       "name": "RIOLN 7 1/4 03/15/31",
       "shares": null,
-      "weight": "1.961%",
+      "weight": "1.9666%",
       "lot_size": null,
       "reported_quantity": 340000.0,
       "quantity_unit": "面額"
@@ -222,7 +222,7 @@
       "code": "US969457BM15",
       "name": "WMB 8 3/4 03/15/32",
       "shares": null,
-      "weight": "1.8349%",
+      "weight": "1.8386%",
       "lot_size": null,
       "reported_quantity": 300000.0,
       "quantity_unit": "面額"
@@ -231,7 +231,7 @@
       "code": "US927804FG41",
       "name": "D 8 7/8 11/15/38",
       "shares": null,
-      "weight": "1.7916%",
+      "weight": "1.7936%",
       "lot_size": null,
       "reported_quantity": 270000.0,
       "quantity_unit": "面額"
@@ -240,7 +240,7 @@
       "code": "US233835AQ08",
       "name": "MBGGR 8 1/2 01/18/31",
       "shares": null,
-      "weight": "1.7755%",
+      "weight": "1.779%",
       "lot_size": null,
       "reported_quantity": 300000.0,
       "quantity_unit": "面額"
@@ -249,7 +249,7 @@
       "code": "US8935268Z94",
       "name": "TRPCN 7 5/8 01/15/39",
       "shares": null,
-      "weight": "1.7334%",
+      "weight": "1.7359%",
       "lot_size": null,
       "reported_quantity": 290000.0,
       "quantity_unit": "面額"
@@ -258,7 +258,7 @@
       "code": "US24703TAJ51",
       "name": "DELL 8.1 07/15/36",
       "shares": null,
-      "weight": "1.6853%",
+      "weight": "1.6881%",
       "lot_size": null,
       "reported_quantity": 280000.0,
       "quantity_unit": "面額"
@@ -267,7 +267,7 @@
       "code": "US852060AT99",
       "name": "S 8 3/4 03/15/32",
       "shares": null,
-      "weight": "1.6368%",
+      "weight": "1.6395%",
       "lot_size": null,
       "reported_quantity": 270000.0,
       "quantity_unit": "面額"
@@ -276,7 +276,7 @@
       "code": "US879385AD49",
       "name": "TELEFO 8 1/4 09/15/30",
       "shares": null,
-      "weight": "1.6316%",
+      "weight": "1.6353%",
       "lot_size": null,
       "reported_quantity": 280000.0,
       "quantity_unit": "面額"
@@ -285,7 +285,7 @@
       "code": "US694308KK29",
       "name": "PCG 6.7 04/01/53",
       "shares": null,
-      "weight": "1.5691%",
+      "weight": "1.5675%",
       "lot_size": null,
       "reported_quantity": 300000.0,
       "quantity_unit": "面額"
@@ -294,7 +294,7 @@
       "code": "US42824CAY57",
       "name": "HPE 6.35 10/15/45",
       "shares": null,
-      "weight": "1.5358%",
+      "weight": "1.5364%",
       "lot_size": null,
       "reported_quantity": 300000.0,
       "quantity_unit": "面額"
@@ -303,7 +303,7 @@
       "code": "US682680BN20",
       "name": "OKE 6 5/8 09/01/53",
       "shares": null,
-      "weight": "1.2858%",
+      "weight": "1.2828%",
       "lot_size": null,
       "reported_quantity": 240000.0,
       "quantity_unit": "面額"
@@ -312,7 +312,7 @@
       "code": "US054989AC24",
       "name": "BATSLN 7.079 08/02/43",
       "shares": null,
-      "weight": "1.2442%",
+      "weight": "1.2443%",
       "lot_size": null,
       "reported_quantity": 220000.0,
       "quantity_unit": "面額"
@@ -321,7 +321,7 @@
       "code": "US251799AA02",
       "name": "DVN 7.95 04/15/32",
       "shares": null,
-      "weight": "1.1855%",
+      "weight": "1.1882%",
       "lot_size": null,
       "reported_quantity": 200000.0,
       "quantity_unit": "面額"
@@ -330,7 +330,7 @@
       "code": "US548661CP07",
       "name": "LOW 6.65 09/15/37",
       "shares": null,
-      "weight": "1.1208%",
+      "weight": "1.1254%",
       "lot_size": null,
       "reported_quantity": 200000.0,
       "quantity_unit": "面額"
@@ -339,7 +339,7 @@
       "code": "US260543DH36",
       "name": "DOW 6.9 05/15/53",
       "shares": null,
-      "weight": "0.9374%",
+      "weight": "0.9356%",
       "lot_size": null,
       "reported_quantity": 174000.0,
       "quantity_unit": "面額"
@@ -348,7 +348,7 @@
       "code": "US111021AE12",
       "name": "BRITEL 9 5/8 12/15/30",
       "shares": null,
-      "weight": "0.9187%",
+      "weight": "0.9201%",
       "lot_size": null,
       "reported_quantity": 150000.0,
       "quantity_unit": "面額"
@@ -357,7 +357,7 @@
       "code": "USU8531HAE00",
       "name": "SPCX 6.65 07/15/56",
       "shares": null,
-      "weight": "0.8712%",
+      "weight": "0.8607%",
       "lot_size": null,
       "reported_quantity": 200000.0,
       "quantity_unit": "面額"
@@ -366,7 +366,7 @@
       "code": "US717081CY74",
       "name": "PFE 7.2 03/15/39",
       "shares": null,
-      "weight": "0.8386%",
+      "weight": "0.8398%",
       "lot_size": null,
       "reported_quantity": 140000.0,
       "quantity_unit": "面額"
@@ -375,7 +375,7 @@
       "code": "US30303MAQ50",
       "name": "META 7.35 11/15/46",
       "shares": null,
-      "weight": "0.8201%",
+      "weight": "0.8212%",
       "lot_size": null,
       "reported_quantity": 150000.0,
       "quantity_unit": "面額"
@@ -384,7 +384,7 @@
       "code": "US101137AL15",
       "name": "BSX 7 3/8 01/15/40",
       "shares": null,
-      "weight": "0.7222%",
+      "weight": "0.7238%",
       "lot_size": null,
       "reported_quantity": 120000.0,
       "quantity_unit": "面額"
@@ -393,7 +393,7 @@
       "code": "US617446HD43",
       "name": "MS 7 1/4 04/01/32",
       "shares": null,
-      "weight": "0.6992%",
+      "weight": "0.7002%",
       "lot_size": null,
       "reported_quantity": 120000.0,
       "quantity_unit": "面額"
@@ -402,7 +402,7 @@
       "code": "US02079KCT25",
       "name": "GOOGL 6 1/4 08/15/46",
       "shares": null,
-      "weight": "0.6851%",
+      "weight": "0.6847%",
       "lot_size": null,
       "reported_quantity": 130000.0,
       "quantity_unit": "面額"
@@ -411,7 +411,7 @@
       "code": "US023135EF90",
       "name": "AMZN 6 07/09/46",
       "shares": null,
-      "weight": "0.6609%",
+      "weight": "0.6603%",
       "lot_size": null,
       "reported_quantity": 130000.0,
       "quantity_unit": "面額"
@@ -420,7 +420,7 @@
       "code": "US50076QAR74",
       "name": "KHC 6 7/8 01/26/39",
       "shares": null,
-      "weight": "0.6232%",
+      "weight": "0.6235%",
       "lot_size": null,
       "reported_quantity": 110000.0,
       "quantity_unit": "面額"
@@ -429,7 +429,7 @@
       "code": "US36962GXZ26",
       "name": "GE 6 3/4 03/15/32",
       "shares": null,
-      "weight": "0.5725%",
+      "weight": "0.5733%",
       "lot_size": null,
       "reported_quantity": 100000.0,
       "quantity_unit": "面額"
@@ -438,7 +438,16 @@
       "code": "US494550AW68",
       "name": "KMI 6.95 01/15/38",
       "shares": null,
-      "weight": "0.572%",
+      "weight": "0.5729%",
+      "lot_size": null,
+      "reported_quantity": 100000.0,
+      "quantity_unit": "面額"
+    },
+    {
+      "code": "US87938WAC73",
+      "name": "TELEFONICA EMISIONES SAU 7.045 06/20/36",
+      "shares": null,
+      "weight": "0.5655%",
       "lot_size": null,
       "reported_quantity": 100000.0,
       "quantity_unit": "面額"
@@ -447,25 +456,16 @@
       "code": "US303901BR22",
       "name": "FFHCN 6.35 03/22/54",
       "shares": null,
-      "weight": "0.5653%",
+      "weight": "0.5643%",
       "lot_size": null,
       "reported_quantity": 110000.0,
-      "quantity_unit": "面額"
-    },
-    {
-      "code": "US87938WAC73",
-      "name": "TELEFONICA EMISIONES SAU 7.045 06/20/36",
-      "shares": null,
-      "weight": "0.565%",
-      "lot_size": null,
-      "reported_quantity": 100000.0,
       "quantity_unit": "面額"
     },
     {
       "code": "US20030NAV38",
       "name": "CMCSA 6.95 08/15/37",
       "shares": null,
-      "weight": "0.5586%",
+      "weight": "0.5592%",
       "lot_size": null,
       "reported_quantity": 100000.0,
       "quantity_unit": "面額"
@@ -474,7 +474,7 @@
       "code": "US37045VAK61",
       "name": "GM 6.6 04/01/36",
       "shares": null,
-      "weight": "0.5502%",
+      "weight": "0.5505%",
       "lot_size": null,
       "reported_quantity": 100000.0,
       "quantity_unit": "面額"
@@ -483,7 +483,7 @@
       "code": "US210385AE04",
       "name": "CEG 6 1/2 10/01/53",
       "shares": null,
-      "weight": "0.5388%",
+      "weight": "0.5383%",
       "lot_size": null,
       "reported_quantity": 100000.0,
       "quantity_unit": "面額"
@@ -492,7 +492,7 @@
       "code": "US67066GAU85",
       "name": "NVDA 5.55 06/15/46",
       "shares": null,
-      "weight": "0.4671%",
+      "weight": "0.4663%",
       "lot_size": null,
       "reported_quantity": 100000.0,
       "quantity_unit": "面額"
@@ -501,7 +501,7 @@
       "code": "USU8531HAD27",
       "name": "SPCX 6.6 07/15/46",
       "shares": null,
-      "weight": "0.4435%",
+      "weight": "0.442%",
       "lot_size": null,
       "reported_quantity": 100000.0,
       "quantity_unit": "面額"
@@ -510,7 +510,7 @@
       "code": "US641423BU11",
       "name": "BRKHEC 6 3/4 07/01/37",
       "shares": null,
-      "weight": "0.3401%",
+      "weight": "0.3404%",
       "lot_size": null,
       "reported_quantity": 60000.0,
       "quantity_unit": "面額"
@@ -519,7 +519,7 @@
       "code": "US00817YAF51",
       "name": "AET 6 5/8 06/15/36",
       "shares": null,
-      "weight": "0.3357%",
+      "weight": "0.3358%",
       "lot_size": null,
       "reported_quantity": 60000.0,
       "quantity_unit": "面額"
@@ -528,7 +528,7 @@
       "code": "US832696AY47",
       "name": "SJM 6 1/2 11/15/43",
       "shares": null,
-      "weight": "0.3271%",
+      "weight": "0.3273%",
       "lot_size": null,
       "reported_quantity": 60000.0,
       "quantity_unit": "面額"
@@ -537,7 +537,7 @@
       "code": "US832696AZ12",
       "name": "SJM 6 1/2 11/15/53",
       "shares": null,
-      "weight": "0.3261%",
+      "weight": "0.3259%",
       "lot_size": null,
       "reported_quantity": 60000.0,
       "quantity_unit": "面額"
@@ -546,7 +546,7 @@
       "code": "US871829BN62",
       "name": "SYY 6.6 04/01/50",
       "shares": null,
-      "weight": "0.3256%",
+      "weight": "0.3254%",
       "lot_size": null,
       "reported_quantity": 60000.0,
       "quantity_unit": "面額"
@@ -564,7 +564,7 @@
       "code": "US87612GAD34",
       "name": "TRGP 6 1/2 02/15/53",
       "shares": null,
-      "weight": "0.3164%",
+      "weight": "0.3163%",
       "lot_size": null,
       "reported_quantity": 60000.0,
       "quantity_unit": "面額"
@@ -573,7 +573,7 @@
       "code": "US92344GAM87",
       "name": "VZ 7 3/4 12/01/30",
       "shares": null,
-      "weight": "0.2911%",
+      "weight": "0.2916%",
       "lot_size": null,
       "reported_quantity": 50000.0,
       "quantity_unit": "面額"
@@ -582,7 +582,7 @@
       "code": "US91324PBK75",
       "name": "UNITEDHEALTH GROUP INC 6.875 02/15/38",
       "shares": null,
-      "weight": "0.2902%",
+      "weight": "0.2905%",
       "lot_size": null,
       "reported_quantity": 50000.0,
       "quantity_unit": "面額"
@@ -591,7 +591,7 @@
       "code": "US209111EU37",
       "name": "ED 6 3/4 04/01/38",
       "shares": null,
-      "weight": "0.2852%",
+      "weight": "0.2857%",
       "lot_size": null,
       "reported_quantity": 50000.0,
       "quantity_unit": "面額"
@@ -600,7 +600,7 @@
       "code": "US86722TAB89",
       "name": "SUCN 6.85 06/01/39",
       "shares": null,
-      "weight": "0.2805%",
+      "weight": "0.2808%",
       "lot_size": null,
       "reported_quantity": 50000.0,
       "quantity_unit": "面額"
@@ -609,7 +609,7 @@
       "code": "US29250NBZ78",
       "name": "ENBCN 6.7 11/15/53",
       "shares": null,
-      "weight": "0.2744%",
+      "weight": "0.2738%",
       "lot_size": null,
       "reported_quantity": 50000.0,
       "quantity_unit": "面額"
@@ -618,7 +618,7 @@
       "code": "US30303MAK80",
       "name": "META 6.3 05/15/56",
       "shares": null,
-      "weight": "0.2365%",
+      "weight": "0.2357%",
       "lot_size": null,
       "reported_quantity": 50000.0,
       "quantity_unit": "面額"
@@ -627,7 +627,7 @@
       "code": "US90353TAQ31",
       "name": "UBER 5.35 09/15/54",
       "shares": null,
-      "weight": "0.2302%",
+      "weight": "0.2295%",
       "lot_size": null,
       "reported_quantity": 50000.0,
       "quantity_unit": "面額"
@@ -636,7 +636,7 @@
       "code": "LQDW US",
       "name": "IShares LQD Premium Income+ ETF",
       "shares": 75000,
-      "weight": "9.1304%",
+      "weight": "9.053%",
       "lot_size": null,
       "reported_quantity": 75000.0,
       "quantity_unit": "股"
@@ -645,7 +645,7 @@
       "code": "TLTW US",
       "name": "iShares TLT Premium Income+ ETF",
       "shares": 72000,
-      "weight": "7.9994%",
+      "weight": "7.9129%",
       "lot_size": null,
       "reported_quantity": 72000.0,
       "quantity_unit": "股"
