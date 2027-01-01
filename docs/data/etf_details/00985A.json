@@ -1,7 +1,7 @@
 {
   "code": "00985A",
   "name": "主動野村台灣50",
-  "asof": "20270101",
+  "asof": "20270102",
   "data_status": "fresh",
   "source_kind": "official",
   "source_name": "投信官方持股頁",
@@ -9,6 +9,13 @@
   "date_basis": "crawl_date",
   "unchanged": true,
   "history": [
+    {
+      "date": "20270102",
+      "previous_date": "20270101",
+      "status": "unchanged",
+      "comparable": false,
+      "changes": []
+    },
     {
       "date": "20270101",
       "previous_date": "20261231",
@@ -350,113 +357,9 @@
           "delta_lots": 23.0
         }
       ]
-    },
-    {
-      "date": "20261223",
-      "previous_date": "20261222",
-      "status": "changed",
-      "comparable": true,
-      "changes": [
-        {
-          "code": "1402",
-          "name": "遠東新世紀",
-          "shares": 18177000,
-          "weight": "",
-          "lot_size": 1000,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 14141000,
-          "delta_shares": 4036000,
-          "delta_lots": 4036.0
-        },
-        {
-          "code": "3036",
-          "name": "文曄科技",
-          "shares": 4658000,
-          "weight": "",
-          "lot_size": 1000,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 7876000,
-          "delta_shares": -3218000,
-          "delta_lots": -3218.0
-        },
-        {
-          "code": "1802",
-          "name": "台灣玻璃工業",
-          "shares": 8854000,
-          "weight": "",
-          "lot_size": 1000,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 6945000,
-          "delta_shares": 1909000,
-          "delta_lots": 1909.0
-        },
-        {
-          "code": "6531",
-          "name": "愛普科技",
-          "shares": 2427000,
-          "weight": "",
-          "lot_size": 1000,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 1579000,
-          "delta_shares": 848000,
-          "delta_lots": 848.0
-        },
-        {
-          "code": "6285",
-          "name": "啟碁科技",
-          "shares": 2587000,
-          "weight": "",
-          "lot_size": 1000,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 1857000,
-          "delta_shares": 730000,
-          "delta_lots": 730.0
-        },
-        {
-          "code": "3105",
-          "name": "穩懋半導體",
-          "shares": 247000,
-          "weight": "",
-          "lot_size": 1000,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 536000,
-          "delta_shares": -289000,
-          "delta_lots": -289.0
-        },
-        {
-          "code": "7750",
-          "name": "新代科技",
-          "shares": 231000,
-          "weight": "",
-          "lot_size": 1000,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 80000,
-          "delta_shares": 151000,
-          "delta_lots": 151.0
-        },
-        {
-          "code": "6526",
-          "name": "達發科技",
-          "shares": 280000,
-          "weight": "",
-          "lot_size": 1000,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 415000,
-          "delta_shares": -135000,
-          "delta_lots": -135.0
-        }
-      ]
     }
   ],
-  "previous_date": "20261231",
+  "previous_date": "20270101",
   "official_url": "https://www.nomurafunds.com.tw/ETFWEB/product-description?fundNo=00985A&tab=Shareholding",
   "holdings": [
     {

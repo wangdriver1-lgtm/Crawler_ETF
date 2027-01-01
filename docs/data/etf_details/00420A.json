@@ -1,14 +1,21 @@
 {
   "code": "00420A",
   "name": "主動野村亞洲科技",
-  "asof": "20270101",
+  "asof": "20270102",
   "data_status": "fresh",
   "source_kind": "official",
   "source_name": "投信官方持股頁",
   "source_url": "https://www.nomurafunds.com.tw/ETFWEB/product-description?fundNo=00420A&tab=Shareholding",
   "date_basis": "crawl_date",
-  "unchanged": false,
+  "unchanged": true,
   "history": [
+    {
+      "date": "20270102",
+      "previous_date": "20270101",
+      "status": "unchanged",
+      "comparable": false,
+      "changes": []
+    },
     {
       "date": "20270101",
       "previous_date": "20261231",
@@ -194,16 +201,9 @@
           "delta_lots": null
         }
       ]
-    },
-    {
-      "date": "20261223",
-      "previous_date": "20261222",
-      "status": "unchanged",
-      "comparable": false,
-      "changes": []
     }
   ],
-  "previous_date": "20261231",
+  "previous_date": "20270101",
   "official_url": "https://www.nomurafunds.com.tw/ETFWEB/product-description?fundNo=00420A&tab=Shareholding",
   "holdings": [
     {
@@ -459,35 +459,10 @@
       "quantity_unit": null
     }
   ],
-  "changes": [
-    {
-      "code": "6701 JP",
-      "name": "日本電氣公司",
-      "shares": 17700,
-      "weight": "",
-      "lot_size": null,
-      "reported_quantity": null,
-      "quantity_unit": null,
-      "previous_shares": 18800,
-      "delta_shares": -1100,
-      "delta_lots": null
-    },
-    {
-      "code": "688072 C1",
-      "name": "拓荊科技",
-      "shares": 2600,
-      "weight": "",
-      "lot_size": null,
-      "reported_quantity": null,
-      "quantity_unit": null,
-      "previous_shares": 1902,
-      "delta_shares": 698,
-      "delta_lots": null
-    }
-  ],
-  "comparable": true,
-  "added_shares": 698,
-  "reduced_shares": 1100,
+  "changes": [],
+  "comparable": false,
+  "added_shares": null,
+  "reduced_shares": null,
   "comparison_note": "持股快照差異不是實際成交紀錄，可能包含申贖、分割或資料修正；海外持股不換算台股張數。",
   "profit_note": "基金及成分股實際買進成本未提供，無法由持股快照計算基金目前獲利。可另外輸入個人持倉成本試算。"
 }

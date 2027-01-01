@@ -1,7 +1,7 @@
 {
   "code": "00986A",
   "name": "主動台新龍頭成長",
-  "asof": "20270101",
+  "asof": "20270102",
   "data_status": "fresh",
   "source_kind": "official",
   "source_name": "投信官方持股頁",
@@ -9,6 +9,13 @@
   "date_basis": "crawl_date",
   "unchanged": true,
   "history": [
+    {
+      "date": "20270102",
+      "previous_date": "20270101",
+      "status": "unchanged",
+      "comparable": false,
+      "changes": []
+    },
     {
       "date": "20270101",
       "previous_date": "20261231",
@@ -181,101 +188,9 @@
       "status": "changed",
       "comparable": true,
       "changes": []
-    },
-    {
-      "date": "20261223",
-      "previous_date": "20261222",
-      "status": "changed",
-      "comparable": true,
-      "changes": [
-        {
-          "code": "NTSK US",
-          "name": "Netskope Inc",
-          "shares": 2500,
-          "weight": "0.6799%",
-          "lot_size": null,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 1500,
-          "delta_shares": 1000,
-          "delta_lots": null
-        },
-        {
-          "code": "COHR US",
-          "name": "連貫公司",
-          "shares": 322,
-          "weight": "0.6434%",
-          "lot_size": null,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 0,
-          "delta_shares": 322,
-          "delta_lots": null
-        },
-        {
-          "code": "SPCX US",
-          "name": "太空探索科技公司",
-          "shares": 1000,
-          "weight": "1.0657%",
-          "lot_size": null,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 825,
-          "delta_shares": 175,
-          "delta_lots": null
-        },
-        {
-          "code": "STX US",
-          "name": "希捷科技控股公開有限公司",
-          "shares": 113,
-          "weight": "0.4854%",
-          "lot_size": null,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 0,
-          "delta_shares": 113,
-          "delta_lots": null
-        },
-        {
-          "code": "PLTR US",
-          "name": "帕蘭提爾科技公司",
-          "shares": 2300,
-          "weight": "3.3438%",
-          "lot_size": null,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 2200,
-          "delta_shares": 100,
-          "delta_lots": null
-        },
-        {
-          "code": "TSLA US",
-          "name": "特斯拉公司",
-          "shares": 400,
-          "weight": "1.0998%",
-          "lot_size": null,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 350,
-          "delta_shares": 50,
-          "delta_lots": null
-        },
-        {
-          "code": "META US",
-          "name": "Meta平台公司",
-          "shares": 450,
-          "weight": "2.2830%",
-          "lot_size": null,
-          "reported_quantity": null,
-          "quantity_unit": null,
-          "previous_shares": 413,
-          "delta_shares": 37,
-          "delta_lots": null
-        }
-      ]
     }
   ],
-  "previous_date": "20261231",
+  "previous_date": "20270101",
   "official_url": "https://www.tsit.com.tw/ETF/Home/ETFSeriesDetail/00986A",
   "holdings": [
     {
